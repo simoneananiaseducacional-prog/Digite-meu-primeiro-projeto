@@ -12,7 +12,7 @@ from PIL import Image, ImageDraw
 from pathlib import Path
 
 W, H, FPS, T = 1080, 1920, 30, 16.0
-ENTRADAS = [0.2, 2.0, 3.8, 5.6, 7.4, 9.2]   # pilares 1 a 5 e a frase final
+ENTRADAS = [0.2, 2.0, 3.8, 5.6, 7.4, 9.2, 10.8]   # pilares 1 a 5, a frase final e a chamada para o desafio
 def cl(p): return max(0.0, min(1.0, p))
 def sv(p): p = cl(p); return p * p * (3 - 2 * p)
 
@@ -27,7 +27,7 @@ def fundo_com_foto(foto):
     som = Image.fromarray((np.maximum(lat, base) * 255).astype(np.uint8))
     return Image.composite(Image.new('RGB', (W, H), FUNDO), img, som)
 
-def desenhar(fundo, n, fecho):
+def desenhar(fundo, n, fecho, chamada=False):
     img = fundo.copy(); d = ImageDraw.Draw(img); X = 64
     d.text((X, 340), 'Estoicismo', font=ebg('Medium', 104), fill=G, anchor='ls')
     d.text((X, 400), 'em 5 práticas para a vida real', font=ebg('Italic', 44), fill=BR, anchor='ls')
@@ -50,11 +50,17 @@ def desenhar(fundo, n, fecho):
         d.text((W / 2, yf), '“Não são as coisas que nos perturbam,', font=ebg('Italic', 44), fill=BR, anchor='ms')
         d.text((W / 2, yf + 54), 'mas os julgamentos que fazemos sobre elas.”', font=ebg('Italic', 44), fill=G, anchor='ms')
         d.text((W / 2, yf + 98), 'Epicteto, Manual, 5   ·   @mente_mulher_estoica', font=ebg('Regular', 26), fill=CZ, anchor='ms')
+    if chamada:   # chamada discreta para o Desafio Estoico (link na bio), com seta para a legenda
+        yc = 1645
+        d.text((W / 2, yc), 'Faça o Desafio Estoico  ·  link na bio', font=estilo.sem_serifa(28, 500), fill=G, anchor='ms')
+        ax, ay = W / 2, yc + 22
+        d.line([(ax, ay), (ax, ay + 34)], fill=G, width=3)
+        d.line([(ax - 11, ay + 23), (ax, ay + 35), (ax + 11, ay + 23)], fill=G, width=3, joint='curve')
     return img
 
 if __name__ == '__main__':
     foto = Image.open(sys.argv[1]).convert('RGB'); fundo = fundo_com_foto(foto)
-    etapas = [np.asarray(desenhar(fundo, n, False), np.float32) for n in range(6)] + [np.asarray(desenhar(fundo, 5, True), np.float32)]
+    etapas = [np.asarray(desenhar(fundo, n, False), np.float32) for n in range(6)] + [np.asarray(desenhar(fundo, 5, True), np.float32), np.asarray(desenhar(fundo, 5, True, True), np.float32)]
     def quadro(t):
         k = sum(1 for e in ENTRADAS if t >= e)
         post = etapas[k]
