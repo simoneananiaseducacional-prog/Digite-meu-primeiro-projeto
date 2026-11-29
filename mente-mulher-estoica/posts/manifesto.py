@@ -68,7 +68,7 @@ def desenhar(foto, n=len(ITENS), fecho=True, w=W, h=H, recorte=(110, 70, 738, 12
         assert y + 40 < h - 30, y
     return img
 
-def desenhar_texto(n=len(ITENS), fecho=True, w=W, h=H, topo=160):
+def desenhar_texto(n=len(ITENS), fecho=True, w=W, h=H, topo=160, fim=None):
     """Versão só texto, largura toda e letra maior (escolha da Simone: com foto ficava difícil de ler)."""
     img = Image.new('RGB', (w, h), FUNDO); d = ImageDraw.Draw(img); X = 100; LARG = w - 2 * X
     y = topo
@@ -84,7 +84,7 @@ def desenhar_texto(n=len(ITENS), fecho=True, w=W, h=H, topo=160):
             d.text((X + 34, y), l, font=fi, fill=BR, anchor='ls'); y += 48
         y += 28
     if fecho:
-        y = max(y + 30, h - 250)
+        y = max(y + 30, (fim or h) - 250)   # fim: onde o bloco final termina (no reel, acima da legenda do app)
         ff = ebg('Italic', 38)
         for l in estilo.quebrar_linhas(FECHO, ff, LARG):
             d.text((X, y), l, font=ff, fill=BR, anchor='ls'); y += 46
