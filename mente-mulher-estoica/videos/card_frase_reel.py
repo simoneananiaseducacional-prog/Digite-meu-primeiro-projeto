@@ -1,7 +1,8 @@
 """Frase em card estilo tweet, 9:16, para story (PNG) e reel (MP4): foto de perfil, nome e @ visíveis no quadro zero,
 frase entrando linha por linha (movimento desde o início), fecho com a referência estoica.
 Frase: reescrita da Simone a partir de um texto viral sem autoria; ideia de Epicteto, Manual, 5.
-Uso: python3 card_frase_reel.py foto_perfil.png saida.mp4 story.png   # a foto nunca vai para o repositório
+Uso: python3 card_frase_reel.py foto_perfil.png saida.mp4 story.png [frase.json]   # a foto nunca vai para o repositório
+Frases salvas em videos/frases/.
 """
 import sys, numpy as np
 sys.path.insert(0, '/home/user/Digite-meu-primeiro-projeto/mente-mulher-estoica/videos')
@@ -19,6 +20,11 @@ LINHAS = [  # (texto, cor, pausa antes)
 ]
 FONTE = 'Inspirado em Epicteto, Manual, 5'
 ENTRADAS = [0.15, 0.55, 0.95, None, 2.4, 2.8, 4.2, 4.6, 6.0]   # a última é a fonte
+if len(sys.argv) > 4:   # outra frase: JSON com linhas [[texto, "B"|"G"|"C"]], entradas e fonte
+    import json
+    _c = json.loads(Path(sys.argv[4]).read_text())
+    LINHAS = [(t, {'B': BR, 'G': G, 'C': CZ}[c]) for t, c in _c['linhas']]
+    ENTRADAS, FONTE = _c['entradas'], _c['fonte']
 def cl(p): return max(0.0, min(1.0, p))
 def sv(p): p = cl(p); return p * p * (3 - 2 * p)
 
