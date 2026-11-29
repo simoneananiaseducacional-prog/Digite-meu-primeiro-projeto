@@ -24,6 +24,10 @@
 
 
 
+## Reels e carrosséis complementares — 29/11/2026
+
+- [Estratégia de reaproveitamento com aprofundamento e teste de carrosséis de 10–15 cards](registros/2026-11-29-reels-carrosseis-complementares.md): dica externa, autoria a confirmar, volume relatado não recomendado como meta. Piloto autoral sobre domínio próprio; teste pendente em 24 h e 72 h.
+
 ## Referência de humor literário — 28/11/2026
 
 - [Humor acadêmico e observação das relações humanas](registros/2026-11-28-referencia-humor-literario.md): referência de @machadodeboche, 6.089 envios visíveis no print; adaptação autoral em avaliação, sem publicação ou teste concluído.
