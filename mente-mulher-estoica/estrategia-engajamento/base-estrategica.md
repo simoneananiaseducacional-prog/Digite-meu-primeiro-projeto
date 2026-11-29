@@ -520,3 +520,6 @@ Ela deve separar com clareza: regras permanentes de identidade, preferências ed
 
 ### 040. Prompts com Identidade, Contexto, Tarefa e Regra (@maestroprompts, 28/11)
 Prompts levados ao ChatGPT seguem quatro blocos: Identidade, Contexto, Tarefa e Regra. A Regra é o que evita resposta genérica (ex.: "entregue no vídeo o que o gancho prometeu", "se os dados não sustentam, diga o que falta medir"). Usar a auditoria de perfil uma vez por mês e o roteiro de Reels em cada vídeo; funil só quando o acervo for lançado. Ferramenta de processo, sem métrica atribuída. Registro: `registros/2026-11-28-prompts-maestroprompts.md`.
+
+### 041. Limite de reels de teste (pesquisa, 29/11)
+O Instagram não publica limite oficial. Relatos de criadores: cerca de 20 por dia em algumas contas, cerca de 5 em outras; o limite varia por conta e muda com o tempo. Passar do limite pode bloquear os reels de teste por mais de 24 h (Metricool). Fonte oficial confirma: insights em cerca de 24 h; compartilhamento automático com seguidores decidido pelo desempenho nas primeiras 72 h. Regra da página: 2 a 3 testes por dia, temas diferentes, horas de intervalo. Fontes: creators.instagram.com/blog/instagram-trial-reels; lindseygamble.com (limite em teste); help.metricool.com (bloqueio); manychat.com (cerca de 5).
