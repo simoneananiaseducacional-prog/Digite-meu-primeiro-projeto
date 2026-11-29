@@ -68,9 +68,10 @@ def desenhar(foto, n=len(ITENS), fecho=True, w=W, h=H, recorte=(110, 70, 738, 12
         assert y + 40 < h - 30, y
     return img
 
-def desenhar_texto(n=len(ITENS), fecho=True, w=W, h=H, topo=160, fim=None):
+def desenhar_texto(n=len(ITENS), fecho=True, w=W, h=H, topo=160, fim=None, fundo=None):
     """Versão só texto, largura toda e letra maior (escolha da Simone: com foto ficava difícil de ler)."""
-    img = Image.new('RGB', (w, h), FUNDO); d = ImageDraw.Draw(img); X = 100; LARG = w - 2 * X
+    img = fundo.copy() if fundo is not None else Image.new('RGB', (w, h), FUNDO)   # fundo: foto escurecida no reel
+    d = ImageDraw.Draw(img); X = 100; LARG = w - 2 * X
     y = topo
     fa = ebg('Medium', 52)
     for l in estilo.quebrar_linhas(ABERTURA, fa, LARG):
