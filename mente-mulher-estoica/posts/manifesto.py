@@ -2,6 +2,7 @@
 lista de valores, frase de domínio de si e Sêneca (Cartas a Lucílio, 113). Texto da própria Simone.
 `desenhar(foto, n, fecho)` desenha só os n primeiros itens, para o reel reaproveitar.
 Uso: python3 manifesto.py foto.jpg saida.jpg   # a foto nunca vai para o repositório
+     python3 manifesto.py --sem-foto saida.jpg   # versão só texto
 """
 import sys
 sys.path.insert(0, '/home/user/Digite-meu-primeiro-projeto/mente-mulher-estoica/videos')
@@ -17,14 +18,14 @@ def ebg(n, t): return ImageFont.truetype(str(FT / f'EBGaramond-{n}.ttf'), t)
 
 ABERTURA = 'Não venha até mim em busca de conselhos que alimentem seu ego.'
 ITENS = ['Defendo a justiça, não a vingança.',
-         'Prefiro a prosperidade, mas não dependo dela para ser feliz.',
+         'Prefiro a prosperidade,\nmas não dependo dela para ser feliz.',
          'Valorizo o conhecimento acima das aparências.',
          'Não confundo coragem com agressividade.',
          'Não confundo bondade com submissão.',
          'Não entrego minhas decisões aos meus impulsos.',
          'Não vivo em busca da aprovação alheia.',
-         'Não sacrifico meu caráter em resposta ao caráter dos outros.']
-FECHO = 'O domínio que busco não é sobre os outros, mas sobre mim mesma.'
+         'Não sacrifico meu caráter\nem resposta ao caráter dos outros.']   # \n: quebra equilibrada
+FECHO = 'O domínio que busco não é sobre os outros,\nmas sobre mim mesma.'
 CITACAO, FONTE = '“Governar a si mesmo é o maior dos impérios.”', 'Sêneca, Cartas a Lucílio, 113'
 
 def preparar_foto(foto, pw, ph, recorte):
@@ -67,6 +68,35 @@ def desenhar(foto, n=len(ITENS), fecho=True, w=W, h=H, recorte=(110, 70, 738, 12
         assert y + 40 < h - 30, y
     return img
 
+def desenhar_texto(n=len(ITENS), fecho=True, w=W, h=H, topo=160):
+    """Versão só texto, largura toda e letra maior (escolha da Simone: com foto ficava difícil de ler)."""
+    img = Image.new('RGB', (w, h), FUNDO); d = ImageDraw.Draw(img); X = 100; LARG = w - 2 * X
+    y = topo
+    fa = ebg('Medium', 52)
+    for l in estilo.quebrar_linhas(ABERTURA, fa, LARG):
+        d.text((X, y), l, font=fa, fill=G, anchor='ls'); y += 62
+    d.line([(X, y - 20), (X + 140, y - 20)], fill=G, width=2)
+    y += 46
+    fi = ebg('Regular', 40)
+    for item in ITENS[:n]:
+        d.ellipse((X + 1, y - 22, X + 13, y - 10), fill=G)
+        for l in estilo.quebrar_linhas(item, fi, LARG - 34):
+            d.text((X + 34, y), l, font=fi, fill=BR, anchor='ls'); y += 48
+        y += 28
+    if fecho:
+        y = max(y + 30, h - 250)
+        ff = ebg('Italic', 38)
+        for l in estilo.quebrar_linhas(FECHO, ff, LARG):
+            d.text((X, y), l, font=ff, fill=BR, anchor='ls'); y += 46
+        d.line([(X, y - 8), (w - X, y - 8)], fill=G, width=2)
+        y += 46
+        d.text((X, y), CITACAO, font=ebg('Italic', 42), fill=G, anchor='ls')
+        d.text((X, y + 44), f'{FONTE}   ·   @mente_mulher_estoica', font=ebg('Regular', 26), fill=CZ, anchor='ls')
+        assert y + 44 < h - 30, y
+    return img
+
 if __name__ == '__main__':
+    if sys.argv[1] == '--sem-foto':
+        desenhar_texto().save(sys.argv[2], quality=95); print('ok', sys.argv[2]); sys.exit()
     img = desenhar(Image.open(sys.argv[1]).convert('RGB'))
     img.save(sys.argv[2], quality=95); print('ok', sys.argv[2])
