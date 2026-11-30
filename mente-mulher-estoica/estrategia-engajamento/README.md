@@ -24,6 +24,10 @@
 
 
 
+## Balanço semanal e decisão editorial — 30/11/2026
+
+- [Resultados Windsor e decisão de refinamento](registros/2026-11-30-balanco-semanal-windsor-e-decisao-editorial.md): 936 novos seguidores em seis dias, mediana de alcance de 294; comparação entre formatos ainda pendente. **Refinar, sem ampliar o volume por enquanto.** Priorizar crescimento qualificado e medir janelas equivalentes.
+
 ## Reels e carrosséis complementares — 29/11/2026
 
 - [Estratégia de reaproveitamento com aprofundamento e teste de carrosséis de 10–15 cards](registros/2026-11-29-reels-carrosseis-complementares.md): dica externa, autoria a confirmar, volume relatado não recomendado como meta. Piloto autoral sobre domínio próprio; teste pendente em 24 h e 72 h.
