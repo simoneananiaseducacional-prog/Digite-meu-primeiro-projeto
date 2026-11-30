@@ -96,7 +96,7 @@ def quadro(t):
     im = bloco(im, t, 3.6, 8.4, [('No Afeganistão, entre julho', R, B, 0), ('e setembro de 2026,', R, B, 0),
                                   ('52 mulheres e uma menina', I, G, 0.6), ('foram presas ou detidas', I, G, 0.6),
                                   ('por cabelo à mostra, lenço', R, B, 1.4), ('colorido ou maquiagem.', R, B, 1.4),
-                                  ('Missão da ONU no Afeganistão (UNAMA)', S, C, 1.4)], 300)
+                                  ('Missão da ONU no Afeganistão (UNAMA)', S, C, 1.4)], 250)
     im = bloco(im, t, 8.4, 12.6, [('Mas 92% dos afegãos', R, B, 0), ('dizem que as meninas', R, B, 0),
                                    ('devem continuar estudando.', I, G, 0.6), ('ONU Mulheres, 2025', S, C, 0.6)], 330)
     im = bloco(im, t, 12.6, 16.6, [('O machismo', M, B, 0), ('não está nos genes.', I, B, 0.4), ('Ele é ensinado.', ebg('Italic', 90), G, 1.2)], 340)
