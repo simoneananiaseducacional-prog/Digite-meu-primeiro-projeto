@@ -4,10 +4,14 @@ Movimento no quadro zero: zoom lento e poeira dourada na luz da janela (aprendiz
 Fontes: ONU Mulheres (2025); UNAMA via AP (out. 2026); AFP (23/03/2022); HRW (2022); Anistia (2023);
 Origins (OSU); TPI (jul. 2025); Musônio Rufo, Diatribe III. Pesquisa: pesquisas/2026-11-30-quem-decide-pela-mulher-taliba.md
 Versão com burca (30/11): cenas do vídeo revisado do Manus, sem os textos antigos (removidos por inpainting).
+Outros episódios: acrescentar --telas roteiro.json (ex.: frases/serie_afeg_ep2.json).
 Uso: python3 quem_decide_manus.py fundo_limpo.png saida.mp4 [capa.png]
      python3 quem_decide_manus.py burca.png@0,lenco.png@7.5,mesa.png@16,burca.png@25.5,sala.png@35 saida.mp4 capa.png   # o fundo fica fora do repositório
 """
-import sys, math, numpy as np
+import sys, math, json, numpy as np
+ARQ_TELAS = None
+if '--telas' in sys.argv:                                    # roteiro em JSON (outros episódios da série)
+    i = sys.argv.index('--telas'); ARQ_TELAS = sys.argv[i + 1]; del sys.argv[i:i + 2]
 sys.path.insert(0, '/home/user/Digite-meu-primeiro-projeto/mente-mulher-estoica/videos')
 import estilo, midia
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -50,6 +54,12 @@ TELAS = [
                        b('deveriam estudar filosofia.', 0.6)], 'Musônio Rufo, Diatribe III'),
     (39.0, T + 1, 400, [b('O que você aprendeu em casa'), g('e decidiu', 0.4), g('não repetir?', 0.4)], None),
 ]
+
+if ARQ_TELAS:
+    _j = json.load(open(ARQ_TELAS)); T = _j['T']
+    _E = {'b': (R, B), 'g': (I, G), 'titulo': (ebg('Medium', 100), B), 'titulo_g': (ebg('Italic', 108), G), 'destaque': (ebg('Italic', 84), G)}
+    TELAS = [(t['t0'], T + 1 if t['t1'] == 'fim' else t['t1'], t['y0'], [(x, *_E[e], a) for x, e, a in t['linhas']], t.get('fonte'))
+             for t in _j['telas']]
 
 def texto(im, xy, s, f, cor, a):
     if a < 0.02: return im

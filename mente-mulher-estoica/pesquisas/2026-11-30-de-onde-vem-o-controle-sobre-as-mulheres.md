@@ -8,8 +8,25 @@ Busca: Consensus (3 buscas) + documento da Simone no Drive ("Análise Sociocultu
 | Medo da "desvirtuação" | Normas de castidade funcionam como vigilância do comportamento sexual feminino; ciúme e estratégia de relacionamento previram apoio a essas normas, além de religiosidade e conservadorismo | Kupfer et al. 2023 (Evolutionary Psychology), 892 participantes, correlacional | Moderada |
 | Origem econômica | Sociedades historicamente pastoris (homens longe por longos períodos) adotaram mais normas de castidade, menos liberdade de circulação para mulheres e moradia junto à família do marido (patrilocalidade); dados de mais de 100 países | Becker 2024 (Review of Economic Studies) | Forte |
 | Herança e propriedade | Controlar a sexualidade feminina garante a herança na linhagem masculina; o sistema nasce junto com a guerra e é legitimado pela religião; não é eterno nem universal | Christ 2016 (Feminist Theology), teórico | Teórica |
-| Herança de família, não genética | Filhos de pais com atitude discriminatória têm cerca de 11 pontos percentuais a mais de chance de pensar igual (5.500 adolescentes, Índia); sexismo hostil do pai prevê o do filho aos 8 anos | Dhar et al. 2015 (NBER); Voznyuk et al. 2026 (Sex Roles); Perales et al. 2021 | Forte |
+| Herança de família, não genética | Filhos de pais com atitude discriminatória têm cerca de 11 pontos percentuais a mais de chance de pensar igual (5.500 adolescentes, Índia); sexismo hostil do pai prevê o do filho aos 8 anos | Dhar et al. 2018 (corrigido; 2015 dizia 15 a 20 pontos); Voznyuk et al. 2026 (Sex Roles); Perales et al. 2021 | Forte |
 | Não é genético | Não há base para "gene da misoginia" | Documento da Simone: Heine et al. 2017; Carson e Beckwith 2006 | Forte |
 | Guerra e masculinidade | Após conflitos, homens reafirmam status pelo controle das mulheres (remasculinização) | Gilani 2008 (no documento da Simone) | Moderada |
 
 Não usar: Grant et al. 2018 (Mankind Quarterly, revista com histórico de pseudociência racial).
+
+## Revisão cruzada (Jenni AI, colada pela Simone, 30/11/2026): correções aceitas
+1. **Dhar et al.:** o dado de cerca de 11 pontos percentuais é da versão publicada (2018). O working paper de 2015 fala em 15 a 20 pontos. Citar **Dhar et al., 2018**. Nesse estudo, as mães influenciam mais que os pais.
+2. **"Hereditário" é a palavra errada.** Usar "transmitido" ou "aprendido em casa". Base: Voznyuk et al. 2026 (175 famílias, crianças de cerca de 8 anos; o sexismo hostil do pai previu o da criança, menino ou menina; mecanismo de modelagem e socialização).
+3. **Religião:** não dizer "justificativa, não causa". Dizer "costura e legitima, mas não é a única origem". Contraponto: Windzio et al. 2024 (religiosidade com efeito próprio, mesmo controlando a cultura de honra).
+4. **Honra:** citar Abbas et al. 2018 (nang: proteger a pessoa, a propriedade e as mulheres; mulher como símbolo da honra) e Coulson et al. 2014 (nang, badal, melmastia). Tirar "terra" (sem fonte). Khan et al. 2025 só como apoio.
+5. **Esholdt e Necef 2024** é sobre Suécia e Dinamarca (ISIS): usar só como mecanismo de policiamento moral, não como dado sobre afegãos.
+6. **Becker 2024** não testa o Afeganistão: não dizer que o Afeganistão é pastoril com base nele. O mecanismo isolado é a **ausência masculina (vigilância)**, não a dominância.
+7. **Kupfer e Gül 2023:** correlacional, então usar "prevê", nunca "causa".
+
+## Dados novos
+| Dado | Fonte | Situação |
+|---|---|---|
+| Amostra aleatória de usuários adultos de internet no Afeganistão sob o Talibã: apoio significativo aos direitos das mulheres como prioridade nacional, inclusive entre muitos alinhados ao Talibã; pais de filha mais velha são mais favoráveis ("efeito primeira filha") | Becvar et al. 2024, PLoS ONE (conferido no resumo; o número de 66% veio da revisão e não foi conferido) | Usar "a maioria", sem o número |
+| 96% das mulheres afegãs (grupo controle) concordam que meninas devem ir à escola; homens e mulheres têm visões parecidas | Beath et al. 2013 (via revisão) | A conferir |
+| Mujahidin também obrigaram o uso da burca; nos anos 1990 as mulheres "se refugiaram no véu" por medo de ataques; políticas de gênero oscilaram "como um pêndulo" | Ahmed-Ghosh 2003; Zulfacar 2006 (via revisão) | Contexto |
+| Pais e mães citam o Islã como razão para educar as meninas | Burde 2017 (via revisão) | Contexto |
