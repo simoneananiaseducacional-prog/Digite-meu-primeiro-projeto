@@ -45,3 +45,14 @@ Gancho: "Quem decide pela mulher?" · dado UNAMA · 92% querem meninas na escola
 | Lei de "Promoção da Virtude e Prevenção do Vício" (ago. 2024): 35 artigos; mulheres devem cobrir o corpo e o rosto; a voz feminina em público tratada como proibida; polícia moral para fiscalizar | ONU Genebra, ago. 2024; ABC News/AP, ago. 2024 |
 | TPI emitiu mandados de prisão contra o líder supremo Haibatullah Akhundzada e o chefe do Judiciário Abdul Hakim Haqqani por crime contra a humanidade de perseguição por gênero (primeira vez nessa acusação) | TPI, comunicado de 8 jul. 2025; NBC News, 8 jul. 2025 |
 | O Talibã chamou os mandados de "absurdo" e não reconhece o TPI | NBC News, jul. 2025 |
+
+## Raízes além do Talibã e a história dos nomes (30/11/2026)
+| Afirmação | Fonte | Situação |
+|---|---|---|
+| Segregação e reclusão feminina existiam antes do Talibã, por costume patriarcal e tribal (Pashtunwali), variando por região e etnia | Origins (Ohio State Univ.); revisão jurídica 2024 (eScholarship) | Confirmado |
+| Reformas pelos direitos das mulheres (rei Amanullah, anos 1920; anos 1970) recuaram após reação de líderes tribais e religiosos | Origins (OSU); Wikipedia "Women in Afghanistan" (só para contexto) | Confirmado |
+| Décadas de guerra (invasão soviética 1979, mujahidin, guerra civil 1992-96) reforçaram o confinamento | Origins (OSU); fontes secundárias | Contexto |
+| O Talibã sistematizou e tornou violenta uma discriminação de raízes antigas | Revisão jurídica 2024 (eScholarship) | Usar como síntese |
+| Tabu de dizer o nome da mulher em público é costume antigo; campanha #WhereIsMyName (Laleh Osmany, 2017) | Wikipedia Laleh Osmany; reportagens | Confirmado |
+| "Lei que proíbe chamar mulheres pelo nome": relato de ordem verbal em Balkh para registrar mulheres como "Bibi"; Talibã nega ordem escrita; BBC não achou proibição sistemática; registros em Cabul e Kunduz seguem com nomes | Zan Times e The Guardian (relato); BBC (checagem); IBTimes | NÃO confirmado como lei. Não usar no vídeo |
+| Mídias de mulheres afegãs para acompanhar: Rukhshana Media, Zan Times, Amu TV, Afghan Witness | Rukhshana (mai. 2026); Afghan Witness (ago. 2026) | Fontes |
