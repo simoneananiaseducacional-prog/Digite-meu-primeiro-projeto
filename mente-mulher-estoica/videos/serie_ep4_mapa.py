@@ -1,7 +1,7 @@
 """Série Amor & Limites, ep. 4: "Eu sei que me faz mal, mas eu sempre volto. Por quê?" (gancho escrito pela Simone).
 Aprendizado 038/72 h: nada de título parado; quadro zero já com a cena (ela andando para a porta, mala na mão) e o gancho visível.
 O celular acende ("volta pra mim"), um fio dourado a puxa de volta, o ciclo dor > alívio > promessa > volta se desenha em volta,
-a rede de apoio chega, o fio se rompe e ela sai. Fecho com Epicteto, Manual 1. ~20 s, termina na porta (emenda com o começo).
+a rede de apoio chega, o fio se rompe e ela sai. Fecho com Epicteto, Manual 1. ~30 s, uma legenda explicando cada cena, termina na porta (emenda com o começo).
 Base: Dutton e Painter (1993); texto aprovado no carrossel de 29/11.
 Uso: python3 serie_ep4_mapa.py saida.mp4 [capa.png]
 """
@@ -12,7 +12,7 @@ from personagens import ela
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 from pathlib import Path
 
-W, H, FPS, T = 1080, 1920, 30, 20.0
+W, H, FPS, T = 1080, 1920, 30, 30.0
 B, G, C = estilo.BRANCO, estilo.DOURADO, estilo.CINZA
 FT = Path(__file__).with_name('fontes')
 def ebg(n, t): return ImageFont.truetype(str(FT / f'EBGaramond-{n}.ttf'), t)
@@ -26,7 +26,7 @@ CHAO, PORTA = 1420, 870
 CEL = (190, 1180)
 CX, CY, R = 540, 860, 200            # ciclo (coordenadas de tela)
 K, CENTRO, TELA_Y = 1.17, (590, 1250), 1330   # câmera: aproxima a cena
-T_NOTIF, T_VIRA, T_PUXA, T_CICLO, T_FALTA, T_REDE, T_ROMPE, T_SAI, T_FIM = 1.2, 2.4, 3.0, 5.2, 10.6, 13.2, 14.6, 15.2, 17.0
+T_NOTIF, T_VIRA, T_PUXA, T_CICLO, T_FALTA, T_REDE, T_ROMPE, T_SAI, T_FIM = 3.0, 4.6, 5.4, 9.0, 17.0, 20.5, 23.0, 23.8, 26.5
 
 def x_ela(t):
     if t < T_PUXA: return 430 + 230 * sv(t / T_PUXA * 0.9)              # anda até perto da porta
@@ -45,7 +45,7 @@ fundo = Image.fromarray(np.clip(estilo.granulado(estilo.fundo()), 0, 255).astype
 
 def quadro(t):
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im, 'RGBA')   # camada da cena
-    cena = 1 - 0.55 * jan(t, T_CICLO, T_REDE, 0.6)           # a cena recua enquanto o ciclo aparece
+    cena = 1 - 0.55 * jan(t, T_CICLO, T_FALTA, 0.6)           # a cena recua enquanto o ciclo aparece
     d.line([(90, CHAO), (990, CHAO)], fill=C + (int(200 * cena),), width=4)
     # porta, com luz quando ela sai
     luz = ap(t, T_ROMPE, 1.2)
@@ -102,40 +102,40 @@ def quadro(t):
     cam = Image.new('RGBA', (W, H), (0, 0, 0, 0)); cam.paste(big, (int(W / 2 - CENTRO[0] * K), int(TELA_Y - CENTRO[1] * K)))
     im = Image.alpha_composite(fundo.copy(), cam)
     # o ciclo, desenhado por cima
-    ac = jan(t, T_CICLO, T_REDE, 0.5)
+    ac = jan(t, T_CICLO, T_FALTA, 0.5)
     if ac > 0.02:
         lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); dl = ImageDraw.Draw(lay, 'RGBA')
-        prog = cl((t - T_CICLO) / 2.2)
+        prog = cl((t - T_CICLO) / 3.6)
         dl.arc((CX - R, CY - R, CX + R, CY + R), -90, -90 + 360 * prog, fill=G + (230,), width=5)
         nos = ['dor', 'alívio', 'promessa', 'volta']
         for k, nome in enumerate(nos):
             ang = -math.pi / 2 + k * math.pi / 2
             px, py = CX + R * math.cos(ang), CY + R * math.sin(ang)
-            a = ap(t, T_CICLO + 0.5 * k, 0.3)
+            a = ap(t, T_CICLO + 0.9 * k, 0.4)
             if a < 0.02: continue
             dl.ellipse((px - 82, py - 46, px + 82, py + 46), fill=(14, 14, 14, int(235 * a)), outline=G + (int(255 * a),), width=3)
             dl.text((px, py + 14), nome, font=ebg('Medium', 42), fill=B + (int(255 * a),), anchor='ms')
-        giro = (t - T_CICLO - 2.2) * 2.4
+        giro = (t - T_CICLO - 3.6) * 1.6
         if giro > 0:
             px, py = CX + R * math.cos(-math.pi / 2 + giro), CY + R * math.sin(-math.pi / 2 + giro)
             dl.ellipse((px - 12, py - 12, px + 12, py + 12), fill=G + (255,))
         lay.putalpha(lay.split()[3].point(lambda v: int(v * ac)))
         im = Image.alpha_composite(im, lay)
-    # textos
-    a0 = 1 - ap(t, T_CICLO - 0.4, 0.4)
-    im = texto(im, (W / 2, 330), 'Eu sei que me faz mal,', ebg('Regular', 74), B, a0)
-    im = texto(im, (W / 2, 420), 'mas eu sempre volto.', ebg('Regular', 74), B, a0)
-    im = texto(im, (W / 2, 540), 'Por quê?', ebg('Italic', 104), G, a0)
-    a1 = jan(t, T_CICLO, T_FALTA)
-    im = texto(im, (W / 2, 360), 'Dor e carinho alternados', ebg('Regular', 66), B, a1)
-    im = texto(im, (W / 2, 445), 'prendem mais do que só a dor.', ebg('Regular', 66), B, a1)
-    im = texto(im, (W / 2, 560), 'Vínculo traumático', ebg('Italic', 60), G, a1 * ap(t, T_CICLO + 1.0))
-    a2 = jan(t, T_FALTA, T_REDE + 0.6)
-    im = texto(im, (W / 2, 380), 'Sentir falta não prova', ebg('Regular', 70), B, a2)
-    im = texto(im, (W / 2, 470), 'que era amor saudável.', ebg('Italic', 74), G, a2)
-    a3 = jan(t, T_REDE + 0.6, T_FIM - 0.2)
-    im = texto(im, (W / 2, 380), 'Não é fraqueza.', ebg('Regular', 72), B, a3)
-    im = texto(im, (W / 2, 470), 'E ninguém sai sozinha.', ebg('Italic', 74), G, a3 * ap(t, T_REDE + 1.3))
+    # textos: cada cena com uma legenda que explica o que está acontecendo
+    def bloco(im, t0, t1, linhas, y=360):
+        a = jan(t, t0, t1, 0.4)
+        for k, (s_, f, cor, atraso) in enumerate(linhas):
+            im = texto(im, (W / 2, y + k * 92), s_, f, cor, a * ap(t, t0 + atraso, 0.4) if atraso else a)
+        return im
+    im = bloco(im, -1, T_NOTIF - 0.1, [('Eu sei que me faz mal,', ebg('Regular', 74), B, 0), ('mas eu sempre volto.', ebg('Regular', 74), B, 0)], 330)
+    im = texto(im, (W / 2, 540), 'Por quê?', ebg('Italic', 104), G, 1 - ap(t, T_NOTIF - 0.5, 0.4))
+    im = bloco(im, T_NOTIF, T_PUXA, [('Ela decide ir embora.', ebg('Regular', 70), B, 0), ('Mas chega uma mensagem...', ebg('Italic', 70), G, 0.8)])
+    im = bloco(im, T_PUXA, T_CICLO, [('E algo puxa', ebg('Regular', 72), B, 0), ('ela de volta.', ebg('Italic', 76), G, 0.6)])
+    im = bloco(im, T_CICLO, T_CICLO + 4.2, [('É sempre o mesmo ciclo:', ebg('Regular', 68), B, 0), ('dor, alívio, promessa... e volta.', ebg('Italic', 64), G, 1.0)])
+    im = bloco(im, T_CICLO + 4.2, T_FALTA, [('Dor e carinho alternados', ebg('Regular', 66), B, 0), ('prendem mais do que só a dor.', ebg('Regular', 66), B, 0), ('Isso tem nome: vínculo traumático.', ebg('Italic', 58), G, 1.4)])
+    im = bloco(im, T_FALTA, T_REDE, [('Sentir falta não prova', ebg('Regular', 70), B, 0), ('que era amor saudável.', ebg('Italic', 74), G, 0.6)])
+    im = bloco(im, T_REDE, T_ROMPE, [('O que ajuda?', ebg('Regular', 72), B, 0), ('Gente por perto. Apoio.', ebg('Italic', 74), G, 0.6)])
+    im = bloco(im, T_ROMPE, T_FIM, [('Não é fraqueza.', ebg('Regular', 72), B, 0), ('E ninguém sai sozinha.', ebg('Italic', 74), G, 0.7)])
     a4 = ap(t, T_FIM, 0.4)
     im = texto(im, (W / 2, 360), '“Algumas coisas dependem de nós;', ebg('Italic', 60), B, a4)
     im = texto(im, (W / 2, 440), 'outras não.”', ebg('Italic', 60), B, a4)
@@ -145,7 +145,7 @@ def quadro(t):
     return im.convert('RGB')
 
 if __name__ == '__main__':
-    if capa: quadro(1.6).save(capa)
+    if capa: quadro(1.0).save(capa)
     ff = midia.gravador(saida.with_suffix('.mudo.mp4'), estatico=False)
     for k in range(int(T * FPS)):
         t = k / FPS
