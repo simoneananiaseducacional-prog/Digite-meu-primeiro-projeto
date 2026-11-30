@@ -36,3 +36,13 @@ Não usar: Grant et al. 2018 (Mankind Quarterly, revista com histórico de pseud
 
 ## Material para o ep. 3 "Não são todos" (revisão Jenni AI, a conferir antes de usar)
 Burde e Linden 2013 (escola na aldeia: +52 pontos na matrícula de meninas, pré-2021); Beath et al. 2013 (96%, pré-2021); Burde 2017 (pais citam o Islã para educar meninas; o freio é a violência); Yousaf e Peacock 2023 (homens afegãos aliados); Fjellrik e Blikstad-Balas 2025; Bennoune 2024 (pai em Paktia que caminha 3 h por dia com as filhas: anedota); Utsumi e Muradi 2024; Hafizi 2026; contra-argumento Bahri 2014.
+
+## Reel "Por que mandaram a mulher ficar quieta?" (30/11/2026)
+Pedido da Simone: deixar escrito no reels POR QUE isso acontece. Roteiro: videos/frases/porque_quieta.json.
+Cinco motivos, cada um com fonte:
+1. Herança: Gerda Lerner, The Creation of Patriarchy (1986); Christ 2016 (teórico).
+2. Trabalho: Alesina, Giuliano e Nunn 2013 (Quarterly Journal of Economics): sociedades que usaram o arado têm, até hoje, normas de gênero mais desiguais e menor participação feminina no trabalho.
+3. Honra: Becker 2024 (normas de castidade e restrição de circulação ligadas à ausência masculina); Abbas 2018 e Coulson 2014 (nang/namus).
+4. Lei e religião: Aristóteles, Política I, 1260a; 1 Coríntios 14:34; Código Civil de 1916, art. 6, II; Lei 4.121/1962; CF 1988, art. 226, §5.
+5. Transmissão: Dhar, Jain e Jayachandran 2018 (cerca de 11 pontos percentuais); Voznyuk 2026.
+Síntese: "Se fosse natureza, não precisaria de lei." Religião costura e legitima, mas não é a única origem.
