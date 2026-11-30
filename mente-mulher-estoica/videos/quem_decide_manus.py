@@ -2,10 +2,10 @@
 Roteiro de 9 telas aprovado em 30/11/2026, com a fonte no rodapé de cada tela, acima dos controles do Instagram.
 Movimento no quadro zero: zoom lento e poeira dourada na luz da janela (aprendizado 038).
 Fontes: ONU Mulheres (2025); UNAMA via AP (out. 2026); AFP (23/03/2022); HRW (2022); Anistia (2023);
-Platt e Polavieja (2016); Musônio Rufo, Diatribe III. Pesquisa: pesquisas/2026-11-30-quem-decide-pela-mulher-taliba.md
+Origins (OSU); TPI (jul. 2025); Musônio Rufo, Diatribe III. Pesquisa: pesquisas/2026-11-30-quem-decide-pela-mulher-taliba.md
 Versão com burca (30/11): cenas do vídeo revisado do Manus, sem os textos antigos (removidos por inpainting).
 Uso: python3 quem_decide_manus.py fundo_limpo.png saida.mp4 [capa.png]
-     python3 quem_decide_manus.py burca.png@0,lenco.png@7.5,mesa.png@16,sala.png@25.5 saida.mp4 capa.png   # o fundo fica fora do repositório
+     python3 quem_decide_manus.py burca.png@0,lenco.png@7.5,mesa.png@16,burca.png@25.5,sala.png@35 saida.mp4 capa.png   # o fundo fica fora do repositório
 """
 import sys, math, numpy as np
 sys.path.insert(0, '/home/user/Digite-meu-primeiro-projeto/mente-mulher-estoica/videos')
@@ -13,7 +13,7 @@ import estilo, midia
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 from pathlib import Path
 
-W, H, FPS, T = 1080, 1920, 30, 37.0
+W, H, FPS, T = 1080, 1920, 30, 42.5
 B, G, C = (245, 240, 232), estilo.DOURADO, (215, 208, 196)
 FT = Path(__file__).with_name('fontes')
 def ebg(n, t): return ImageFont.truetype(str(FT / f'EBGaramond-{n}.ttf'), t)
@@ -41,11 +41,14 @@ TELAS = [
                        g('horas depois de reabrirem.', 1.8)], 'AFP · 23 mar. 2022'),
     (22.0, 25.5, 360, [b('Mulheres que protestaram'), b('contra as restrições'), g('também foram detidas', 0.5), b('pelo Talibã.', 0.5)],
      'Human Rights Watch, 2022 · Anistia Internacional, 2023'),
-    (25.5, 29.5, 360, [b('E porque essa crença'), b('é ensinada.'), g('Em casa, o exemplo', 0.8), g('também ensina.', 0.8)],
-     'Platt e Polavieja, 2016'),
-    (29.5, 33.5, 360, [b('Há quase 2 mil anos,'), g('o estoico Musônio Rufo', 0.3), b('já defendia que as mulheres', 0.6),
+    (25.5, 31.0, 300, [b('Não começou com o Talibã.'), b('Costumes antigos e mais de'), b('40 anos de guerra já'),
+                       b('restringiam as mulheres.'), g('O Talibã transformou', 1.6), g('isso em lei.', 1.6)],
+     'Origins (Ohio State University) · ONU, ago. 2024'),
+    (31.0, 35.0, 340, [b('Para o Tribunal'), b('Penal Internacional, é'), g('crime contra a humanidade:', 0.5),
+                       g('perseguição por gênero.', 0.5)], 'Tribunal Penal Internacional, jul. 2025'),
+    (35.0, 39.0, 360, [b('Há quase 2 mil anos,'), g('o estoico Musônio Rufo', 0.3), b('já defendia que as mulheres', 0.6),
                        b('deveriam estudar filosofia.', 0.6)], 'Musônio Rufo, Diatribe III'),
-    (33.5, T + 1, 400, [b('O que você aprendeu em casa'), g('e decidiu', 0.4), g('não repetir?', 0.4)], None),
+    (39.0, T + 1, 400, [b('O que você aprendeu em casa'), g('e decidiu', 0.4), g('não repetir?', 0.4)], None),
 ]
 
 def texto(im, xy, s, f, cor, a):
