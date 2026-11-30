@@ -389,6 +389,7 @@ Não afirmar que o Instagram distribuiu o conteúdo por causa de uma técnica es
 - No máximo 2 posts por dia no feed; versões de um mesmo tema em dias diferentes; nunca a mesma legenda duas vezes no dia.
 - Rótulo de IA desligado quando não houver imagem gerada por IA. Julgar testes em 24 h e 72 h.
 - Registro: `registros/2026-11-27-primeiro-quadro-e-volume.md`.
+- **Confirmado em 72 h (30/11):** vídeos com rosto ou ação no primeiro quadro ficaram com 40 a 50% de pulo e de 2 mil a 30 mil visualizações; aberturas paradas ficaram acima de 70% de pulo e abaixo de 450 visualizações.
 
 ### 039. Deu certo: cena com rosto em close + frase curta de autoconhecimento (Vikings, 28/11)
 **Classificação:** Resultado comprovado da página (28/11/2026).

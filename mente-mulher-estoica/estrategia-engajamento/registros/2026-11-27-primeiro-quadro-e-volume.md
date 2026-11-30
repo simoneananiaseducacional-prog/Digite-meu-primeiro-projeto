@@ -49,3 +49,10 @@
 ## Reel de teste "Vikings" (28/11, print da Simone, 06h51)
 1,4 mil visualizações, 119 curtidas, 0 comentários, 10 envios, só para não seguidores. Passou de 500: compartilhar com todos (aprendizado 032).
 Observação: cena de série com rosto em close desde o primeiro quadro e frase curta de autoconhecimento. Mesmo sendo imagem de TV, não travou; o risco de direitos segue existindo, mas não é bloqueio automático.
+
+## Conferência de 72 h (30/11/2026, 02h, Windsor, posts de 26 a 30/11)
+- "Some e volta": continua sem aparecer no Windsor (35 publicações listadas). Sem dado, sem conclusão. Pedir print dos insights à Simone.
+- "Dar conta de tudo", as duas versões: 265 visualizações e 74,2% de pulo (26/11, 23h43); 194 e 72,8% (27/11, 01h35). 1 envio e 1 salvamento no total. Abertura parada: continua fraco depois de 72 h.
+- **Hipótese 038 confirmada.** Primeiro quadro com rosto ou ação, pulo abaixo de 50%: "Everything On Fire" 30.577 visualizações, 276 envios, 793 salvamentos, 40,4% de pulo (29/11); Vikings 8.788, 97 envios, 110 salvamentos, 49,2%; fé e Marco Aurélio 3.242, 44,6%; Senna 2.087, 19 envios, 46,3%. Abertura com texto parado ou tela de título, pulo acima de 70%: "Dar conta de tudo" (73 a 74%), "Estoicismo em 5 práticas" (75,4%), Odisseia (72%).
+- Também confirmado: card de lista em vídeo (parceria) 1.343 visualizações e 15 salvamentos, 50,3%; manifesto com foto 916, 50,4%.
+- Carrossel "Difícil sair" (29/11, 23h31): 200 visualizações em poucas horas; avaliar em 72 h.
