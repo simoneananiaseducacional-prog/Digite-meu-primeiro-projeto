@@ -1,13 +1,15 @@
-{"T": 44.0,
- "_nota": "Reel 'Por que mandaram a mulher ficar quieta?' Pesquisa: pesquisas/2026-11-30-de-onde-vem-o-controle-sobre-as-mulheres.md",
+{"T": 53.0,
+ "_nota": "Reel 'Por que mandaram a mulher ficar quieta?' v2 com as telas da Simone (apagamento, 1962, machismo). Pesquisa: pesquisas/2026-11-30-de-onde-vem-o-controle-sobre-as-mulheres.md",
  "telas": [
   {"t0": -1, "t1": 3.5, "y0": 380, "linhas": [["Por que mandaram", "titulo", 0], ["a mulher", "titulo", 0], ["ficar quieta?", "titulo_g", 0]]},
-  {"t0": 3.5, "t1": 8.0, "y0": 340, "linhas": [["Não foi natureza.", "b", 0], ["Foi construído.", "g", 0.7], ["E tem motivo.", "destaque", 1.4]]},
-  {"t0": 8.0, "t1": 13.0, "y0": 290, "linhas": [["1. Herança", "destaque", 0], ["Quem tinha terra queria", "b", 0.5], ["certeza de quem eram", "b", 0.5], ["os filhos. Vigiar a mulher", "b", 1.1], ["era proteger a propriedade.", "g", 1.1]], "fonte": "Gerda Lerner, A Criação do Patriarcado, 1986"},
-  {"t0": 13.0, "t1": 18.0, "y0": 290, "linhas": [["2. Trabalho", "destaque", 0], ["Povos que usaram o arado", "b", 0.5], ["fecharam a mulher em casa.", "b", 0.5], ["Essas regras duram", "g", 1.1], ["até hoje.", "g", 1.1]], "fonte": "Alesina, Giuliano e Nunn, 2013"},
-  {"t0": 18.0, "t1": 23.0, "y0": 290, "linhas": [["3. Honra", "destaque", 0], ["A honra da família", "b", 0.5], ["foi colocada no corpo dela.", "b", 0.5], ["Controlar virou dever.", "g", 1.1]], "fonte": "Becker, Review of Economic Studies, 2024"},
-  {"t0": 23.0, "t1": 28.5, "y0": 290, "linhas": [["4. Lei e religião", "destaque", 0], ["deram o selo. No Brasil,", "b", 0.5], ["a mulher casada era", "b", 0.5], ["“relativamente incapaz”.", "g", 1.1]], "fonte": "Código Civil de 1916, art. 6 · Aristóteles, Política I"},
-  {"t0": 28.5, "t1": 33.5, "y0": 290, "linhas": [["5. Se aprende em casa", "destaque", 0], ["Filhos tendem a repetir", "b", 0.5], ["o que os pais pensam", "b", 0.5], ["sobre as mulheres.", "g", 1.1]], "fonte": "Dhar, Jain e Jayachandran, 2018"},
-  {"t0": 33.5, "t1": 38.5, "y0": 360, "linhas": [["Se fosse natureza,", "titulo", 0], ["não precisaria", "titulo_g", 0.8], ["de lei.", "titulo_g", 0.8]]},
-  {"t0": 38.5, "t1": "fim", "y0": 330, "linhas": [["O que foi ensinado", "b", 0], ["pode ser desaprendido.", "destaque", 0.7], ["Qual desses motivos", "g", 1.6], ["você já viu de perto?", "g", 1.6]]}
+  {"t0": 3.5, "t1": 9.0, "y0": 290, "linhas": [["O apagamento das mulheres", "b", 0], ["vem de longe.", "g", 0], ["Por muito tempo, leis", "b", 0.9], ["limitaram o que elas podiam", "b", 0.9], ["decidir sobre a própria vida.", "g", 1.6]]},
+  {"t0": 9.0, "t1": 13.0, "y0": 340, "linhas": [["Não foi natureza.", "b", 0], ["Foi construído.", "g", 0.7], ["E tem motivo.", "destaque", 1.4]]},
+  {"t0": 13.0, "t1": 18.0, "y0": 290, "linhas": [["1. Herança", "destaque", 0], ["Quem tinha terra queria", "b", 0.5], ["certeza de quem eram", "b", 0.5], ["os filhos. Vigiar a mulher", "b", 1.1], ["era proteger a propriedade.", "g", 1.1]], "fonte": "Gerda Lerner, A Criação do Patriarcado, 1986"},
+  {"t0": 18.0, "t1": 23.0, "y0": 290, "linhas": [["2. Trabalho", "destaque", 0], ["Povos que usaram o arado", "b", 0.5], ["fecharam a mulher em casa.", "b", 0.5], ["Essas regras duram", "g", 1.1], ["até hoje.", "g", 1.1]], "fonte": "Alesina, Giuliano e Nunn, 2013"},
+  {"t0": 23.0, "t1": 28.0, "y0": 290, "linhas": [["3. Honra", "destaque", 0], ["A honra da família", "b", 0.5], ["foi colocada no corpo dela.", "b", 0.5], ["Controlar virou dever.", "g", 1.1]], "fonte": "Becker, Review of Economic Studies, 2024"},
+  {"t0": 28.0, "t1": 34.5, "y0": 270, "linhas": [["4. Lei e religião", "destaque", 0], ["deram o selo.", "b", 0.5], ["Aqui no Brasil, até 1962,", "b", 1.0], ["a mulher casada precisava", "b", 1.0], ["da autorização do marido", "g", 1.6], ["para exercer uma profissão.", "g", 1.6]], "fonte": "Código Civil de 1916, art. 242 · Lei 4.121/1962"},
+  {"t0": 34.5, "t1": 39.5, "y0": 290, "linhas": [["5. Se aprende em casa", "destaque", 0], ["Filhos tendem a repetir", "b", 0.5], ["o que os pais pensam", "b", 0.5], ["sobre as mulheres.", "g", 1.1]], "fonte": "Dhar, Jain e Jayachandran, 2018"},
+  {"t0": 39.5, "t1": 43.5, "y0": 400, "linhas": [["Isso tem nome:", "titulo", 0], ["machismo.", "titulo_g", 0.8]]},
+  {"t0": 43.5, "t1": 48.0, "y0": 360, "linhas": [["Se fosse natureza,", "titulo", 0], ["não precisaria", "titulo_g", 0.8], ["de lei.", "titulo_g", 0.8]]},
+  {"t0": 48.0, "t1": "fim", "y0": 330, "linhas": [["O que foi ensinado", "b", 0], ["pode ser desaprendido.", "destaque", 0.7], ["Qual desses motivos", "g", 1.6], ["você já viu de perto?", "g", 1.6]]}
  ]}
