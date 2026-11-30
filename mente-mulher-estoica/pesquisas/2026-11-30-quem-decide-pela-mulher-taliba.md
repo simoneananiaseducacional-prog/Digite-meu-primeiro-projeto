@@ -38,3 +38,10 @@ Gancho: "Quem decide pela mulher?" · dado UNAMA · 92% querem meninas na escola
 | Em 23/03/2022 as escolas secundárias de meninas reabriram e foram fechadas horas depois; "o próprio líder supremo interferiu" (Hibatullah Akhundzada), após reunião da cúpula em Kandahar | Oficial do Talibã à AFP, mar. 2022 (The Daily Star; Business Recorder) | Pode usar, citando AFP |
 | Mulheres que protestam são detidas de forma arbitrária, algumas sem contato com a família | HRW, out. 2022; Anistia Internacional, 2023; UNAMA, 2023 | Pode usar |
 | A decisão não passa por voto da população | Contexto geral; não citado como dado numérico | Formular como "quem decide não é o povo" |
+
+## O que é o Talibã e por que não é "só crença" (30/11/2026)
+| Afirmação | Fonte |
+|---|---|
+| Lei de "Promoção da Virtude e Prevenção do Vício" (ago. 2024): 35 artigos; mulheres devem cobrir o corpo e o rosto; a voz feminina em público tratada como proibida; polícia moral para fiscalizar | ONU Genebra, ago. 2024; ABC News/AP, ago. 2024 |
+| TPI emitiu mandados de prisão contra o líder supremo Haibatullah Akhundzada e o chefe do Judiciário Abdul Hakim Haqqani por crime contra a humanidade de perseguição por gênero (primeira vez nessa acusação) | TPI, comunicado de 8 jul. 2025; NBC News, 8 jul. 2025 |
+| O Talibã chamou os mandados de "absurdo" e não reconhece o TPI | NBC News, jul. 2025 |
