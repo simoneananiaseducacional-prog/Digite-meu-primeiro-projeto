@@ -2,7 +2,7 @@
 Aprendizado 038/72 h: nada de título parado; quadro zero já com a cena (ela andando para a porta, mala na mão) e o gancho visível.
 O celular acende ("volta pra mim"), um fio dourado a puxa de volta, o ciclo dor > alívio > promessa > volta se desenha em volta,
 a rede de apoio chega, o fio se rompe e ela sai. Fecho com Epicteto, Manual 1. ~30 s, uma legenda explicando cada cena, termina na porta (emenda com o começo).
-Base: Dutton e Painter (1993); texto aprovado no carrossel de 29/11.
+Base: Dutton e Painter (1993); Burke et al. (2001) e Landenburger (1989): sair é processo, o 1º passo é reconhecer.
 Uso: python3 serie_ep4_mapa.py saida.mp4 [capa.png]
 """
 import sys, math, numpy as np
@@ -134,8 +134,8 @@ def quadro(t):
     im = bloco(im, T_CICLO, T_CICLO + 4.2, [('É sempre o mesmo ciclo:', ebg('Regular', 68), B, 0), ('dor, alívio, promessa... e volta.', ebg('Italic', 64), G, 1.0)])
     im = bloco(im, T_CICLO + 4.2, T_FALTA, [('Dor e carinho alternados', ebg('Regular', 66), B, 0), ('prendem mais do que só a dor.', ebg('Regular', 66), B, 0), ('Isso tem nome: vínculo traumático.', ebg('Italic', 58), G, 1.4)])
     im = bloco(im, T_FALTA, T_REDE, [('Sentir falta não prova', ebg('Regular', 70), B, 0), ('que era amor saudável.', ebg('Italic', 74), G, 0.6)])
-    im = bloco(im, T_REDE, T_ROMPE, [('O que ajuda?', ebg('Regular', 72), B, 0), ('Gente por perto. Apoio.', ebg('Italic', 74), G, 0.6)])
-    im = bloco(im, T_ROMPE, T_FIM, [('Não é fraqueza.', ebg('Regular', 72), B, 0), ('E ninguém sai sozinha.', ebg('Italic', 74), G, 0.7)])
+    im = bloco(im, T_REDE, T_ROMPE, [('O primeiro passo', ebg('Regular', 72), B, 0), ('é enxergar.', ebg('Italic', 80), G, 0.6)])
+    im = bloco(im, T_ROMPE, T_FIM, [('O resto vem', ebg('Regular', 72), B, 0), ('um passo de cada vez.', ebg('Italic', 74), G, 0.7)])
     a4 = ap(t, T_FIM, 0.4)
     im = texto(im, (W / 2, 360), '“Algumas coisas dependem de nós;', ebg('Italic', 60), B, a4)
     im = texto(im, (W / 2, 440), 'outras não.”', ebg('Italic', 60), B, a4)
