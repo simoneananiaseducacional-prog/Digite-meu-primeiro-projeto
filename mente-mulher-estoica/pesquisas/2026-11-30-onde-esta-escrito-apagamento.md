@@ -16,3 +16,12 @@ Pergunta da Simone: "existe um ancorão, estilo Bíblia, onde é escrito isso?" 
 | 87,6% das meninas excluídas com sintomas de depressão | Nasiri 2026 (estudo único) | Usar com cautela |
 | Memória e escolas clandestinas em casas e mesquitas | Nasir e Putra 2026 | Usar |
 | "O que eles temem é o pensamento crítico" | Interpretação nossa, não citação | Não atribuir a estudo |
+
+## Nomes apagados: "Bibi" em Balkh (atualizado 30/11/2026)
+| Afirmação | Fonte | Situação |
+|---|---|---|
+| Diretiva da polícia moral em Balkh (maio de 2026) para trocar o nome das mulheres por "Bibi" em prontuários, receitas e documentos | Zan Times e The Guardian (investigação, 12/11/2026); Latin Times, The Week, Asia Daily (27 a 30/11/2026) | Relatado por veículos sérios; sem cópia pública do documento |
+| Talibã nega ordem escrita; BBC não achou proibição sistemática; registros em Cabul e Kunduz seguem com nomes | BBC (via IBTimes); checagem | Contraponto: dizer "em Balkh", não "no país todo" |
+| Termos como "cabra" e "vaca": relatos, não estão no texto da ordem | Laleh Osmany (via Daily Caller, The Week) | Não usar no vídeo |
+| Risco de erro médico com receitas iguais | Laleh Osmany | Pode usar |
+| Tabu antigo: mulher chamada "mãe de", "filha de"; campanha #WhereIsMyName (2017) | Laleh Osmany; Wikipedia | Confirmado |
