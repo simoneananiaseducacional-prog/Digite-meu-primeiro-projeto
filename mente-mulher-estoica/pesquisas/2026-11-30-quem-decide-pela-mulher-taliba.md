@@ -10,7 +10,7 @@
 |---|---|---|
 | Atitude sexista dos pais prevê a dos filhos | Voznyuk et al. (2026), Sex Roles | Revista sólida; usar |
 | Atitude discriminatória dos pais eleva cerca de 11 pontos a chance de o filho compartilhar; mães influenciam mais | Dhar, Jain e Jayachandran (2015), NBER working paper (Índia) | Bom, mas é working paper; citar como "estudo na Índia" |
-| O que a mãe faz em casa prediz as atitudes dos filhos mais que o que os pais dizem | Platt e Polavieja (2016), European Sociological Review | Sólida; usar ("o exemplo ensina mais que o discurso") |
+| O que a mãe faz em casa prediz as atitudes dos filhos mais que o que os pais dizem | Platt e Polavieja (2016), European Sociological Review | Sólida. Atitudes e práticas dos pais influenciam; usar "em casa, o exemplo também ensina" (não dizer "mais que o discurso") |
 | Viés de gênero de cerca de 1200 d.C. ainda se associa a atitudes atuais na Europa | Damann, Siow e Tavits (2023), PNAS | Muito sólida; associação, não causa direta |
 | Mais escolaridade, atitudes mais igualitárias na adolescência | Ullrich, Becker e Scharf (2022), J Youth and Adolescence | Sólida |
 | Sexismo benévolo transmitido por valores de socialização | Barni et al. (2022), Frontiers in Psychology | Aceitável |
@@ -25,3 +25,9 @@ A crença que sustenta a hierarquia é aprendida em casa e nas instituições, n
 
 ## Pauta para reel (vídeo simbólico, sem encenar sofrimento real; rótulo de IA se usar vídeo gerado)
 Gancho: "Quem decide pela mulher?" · dado UNAMA · 92% querem meninas na escola · "O machismo não está nos genes. Ele é ensinado." · "O exemplo ensina mais que o discurso" (Platt e Polavieja, 2016) · Musônio Rufo · pergunta final.
+
+## Revisão de precisão (ChatGPT, 30/11)
+- 52 mulheres e uma menina: "presas ou detidas em Cabul e Herat"; motivos (cabelo, lenço colorido, maquiagem) como exemplos, na legenda.
+- 92%: "dos afegãos entrevistados".
+- Educação: "impedidas de continuar no ensino secundário".
+- Platt e Polavieja: "Em casa, o exemplo também ensina".
