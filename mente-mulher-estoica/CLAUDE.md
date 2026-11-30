@@ -44,3 +44,6 @@ Atualizações aprovadas pela Simone devem chegar à main (por pull request revi
 - Todo vídeo começa com movimento ou personagem em ação no quadro zero, com o gancho visível. Conferir o primeiro quadro antes de entregar e avisar a Simone se estiver fraco.
 - No máximo 2 posts por dia no feed; as duas versões de um tema (esquema e bonecos) em dias diferentes; nunca a mesma legenda duas vezes no dia.
 - Lembrar: capa em "Editar capa" e rótulo de IA desligado quando não houver imagem gerada por IA.
+
+## Pesquisa antes da produção (aprendizado 042, 30/11/2026)
+Antes de escrever roteiro, vídeo, carrossel ou legenda: consultar `pesquisas/` e os registros do tema no GitHub, verificar com fonte toda afirmação nova e mostrar à Simone a tabela de conferência com as referências. Só depois produzir a arte. Sem isso, é achismo.

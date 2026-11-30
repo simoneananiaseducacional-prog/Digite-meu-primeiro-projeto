@@ -524,3 +524,6 @@ Prompts levados ao ChatGPT seguem quatro blocos: Identidade, Contexto, Tarefa e 
 
 ### 041. Limite de reels de teste (pesquisa, 29/11)
 O Instagram não publica limite oficial. Relatos de criadores: cerca de 20 por dia em algumas contas, cerca de 5 em outras; o limite varia por conta e muda com o tempo. Passar do limite pode bloquear os reels de teste por mais de 24 h (Metricool). Fonte oficial confirma: insights em cerca de 24 h; compartilhamento automático com seguidores decidido pelo desempenho nas primeiras 72 h. Regra da página: 2 a 3 testes por dia, temas diferentes, horas de intervalo. Fontes: creators.instagram.com/blog/instagram-trial-reels; lindseygamble.com (limite em teste); help.metricool.com (bloqueio); manychat.com (cerca de 5).
+
+### 042. Nada de criar antes de pesquisar (correção da Simone, 30/11)
+O ep. 4 em vídeo saiu primeiro com "o que ajuda: gente por perto", sem consultar a base: simplificava a saída como se rede de apoio bastasse. Só depois da pergunta da Simone a pesquisa mostrou que sair é processo e que o primeiro passo é reconhecer (Burke et al., 2001; Landenburger, 1989). Regra: antes de qualquer roteiro, (1) ler o que já existe em `pesquisas/` e nos registros do tema, (2) verificar cada afirmação nova com fonte, (3) apresentar a tabela de conferência do CLAUDE.md e as fontes antes de produzir a arte.
