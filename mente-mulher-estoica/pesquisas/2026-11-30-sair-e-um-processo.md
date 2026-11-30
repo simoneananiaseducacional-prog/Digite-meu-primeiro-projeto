@@ -26,3 +26,13 @@ Limite: li só resumos e registros bibliográficos.
 
 ## Próximos episódios sugeridos (um tema por vez)
 Enxergar (gaslighting e reconhecimento) · Considerar opções sem pressa · Segurança antes de sair · Ajuda profissional · Autoestima e reconstrução · Quem ajuda: como ser rede de apoio.
+
+## Fatores que ajudam a sair (lista da Simone, conferida em 30/11)
+| Fator | Base | Força da evidência |
+|---|---|---|
+| Apoio de pessoas | Liang et al. (2005), Am J Community Psychology 36: buscar ajuda passa por reconhecer o problema, decidir pedir ajuda e escolher a quem recorrer; família e amigas costumam ser as primeiras | Modelo teórico muito citado |
+| Ajuda profissional | Anderson e Saunders (2003): muitas mulheres seguem com estresse pós-traumático e depressão depois de sair | Revisão de estudos |
+| Segurança | Campbell et al. (2003), AJPH: separação de parceiro controlador associada a maior risco de feminicídio | Estudo caso-controle em 11 cidades |
+| Condições concretas | Anderson e Saunders (2003), Trauma, Violence & Abuse 4(2): emprego e renda estão entre os preditores mais consistentes de sair | Revisão de estudos |
+| Tempo e várias tentativas | Anderson e Saunders (2003): sair e voltar várias vezes faz parte do processo; Burke et al. (2001) | Revisão e qualitativo |
+Não usar o número "7 tentativas", que circula sem fonte confiável.
