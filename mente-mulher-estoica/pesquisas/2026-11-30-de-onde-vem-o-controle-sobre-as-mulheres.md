@@ -30,3 +30,9 @@ Não usar: Grant et al. 2018 (Mankind Quarterly, revista com histórico de pseud
 | 96% das mulheres afegãs (grupo controle) concordam que meninas devem ir à escola; homens e mulheres têm visões parecidas | Beath et al. 2013 (via revisão) | A conferir |
 | Mujahidin também obrigaram o uso da burca; nos anos 1990 as mulheres "se refugiaram no véu" por medo de ataques; políticas de gênero oscilaram "como um pêndulo" | Ahmed-Ghosh 2003; Zulfacar 2006 (via revisão) | Contexto |
 | Pais e mães citam o Islã como razão para educar as meninas | Burde 2017 (via revisão) | Contexto |
+
+## Becvar et al. 2024 conferido (30/11/2026)
+7.513 usuários de internet; 66% concordam ou concordam fortemente que os direitos das mulheres são prioridade; 45% entre os que apoiam fortemente o Talibã. Pais lembrados da filha mais velha ficaram mais favoráveis (efeito de lembrança, não só de ter a filha). Fontes: PMC11253973; UMass (jul. 2024); Scimex.
+
+## Material para o ep. 3 "Não são todos" (revisão Jenni AI, a conferir antes de usar)
+Burde e Linden 2013 (escola na aldeia: +52 pontos na matrícula de meninas, pré-2021); Beath et al. 2013 (96%, pré-2021); Burde 2017 (pais citam o Islã para educar meninas; o freio é a violência); Yousaf e Peacock 2023 (homens afegãos aliados); Fjellrik e Blikstad-Balas 2025; Bennoune 2024 (pai em Paktia que caminha 3 h por dia com as filhas: anedota); Utsumi e Muradi 2024; Hafizi 2026; contra-argumento Bahri 2014.
