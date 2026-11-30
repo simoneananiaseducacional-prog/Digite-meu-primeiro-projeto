@@ -55,6 +55,12 @@ Segundo relato do advogado Mostafa Nili publicado pela imprensa iraniana e reper
 
 O 20º Anuário Brasileiro de Segurança Pública registrou **1.571 feminicídios em 2025**, recorde da série histórica. O Fórum Brasileiro de Segurança Pública informou que, em **60,9%** dos casos, o autor era parceiro íntimo e, em **18,9%**, ex-parceiro. Esses percentuais descrevem o vínculo com a vítima. A fonte consultada não quantifica quantos crimes foram motivados pela recusa em aceitar o fim da relação. [12]
 
+## 7. Afeganistão | Reabertura interrompida e repressão a protestos
+
+Em 23 de março de 2022, o Talibã mandou fechar escolas secundárias para meninas poucas horas após a reabertura. Um porta-voz confirmou à AFP que as alunas foram mandadas para casa. Em abril, a AFP publicou o relato de um integrante do Talibã, ouvido sob condição de anonimato, segundo o qual o líder supremo Hibatullah Akhundzada interveio na decisão. [13–14]
+
+A Human Rights Watch e a Anistia Internacional documentaram detenções de mulheres que protestaram contra as restrições do Talibã. Esses casos são distintos das detenções por supostas infrações ao código de vestimenta registradas pela UNAMA em 2026. [5, 15–16]
+
 ## Referências
 
 1. [Câmara Municipal de Foz do Iguaçu | Texto original do PL 107/2026, arts. 4º e 5º](https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/materialegislativa/2026/55818/107_-_2026_-_anice_-_liberdade_religiosa_ass.pdf).
@@ -69,3 +75,7 @@ O 20º Anuário Brasileiro de Segurança Pública registrou **1.571 feminicídio
 10. [Reuters | Punição de Parastoo Ahmadi e integrantes da equipe, 23/11/2026](https://www.reuters.com/business/media-telecom/iran-carries-out-flogging-singer-her-team-iranian-website-says-2026-11-23/).
 11. [Iran International | Relato do advogado sobre a sentença e sua execução, 23/11/2026](https://www.iranintl.com/en/202611237486).
 12. [Fórum Brasileiro de Segurança Pública | Síntese do 20º Anuário Brasileiro de Segurança Pública](https://fontesegura.forumseguranca.org.br/20a-edicao-do-anuario-brasileiro-de-seguranca-publica-aponta-que-os-lares-se-tornaram-ambientes-mais-violentos-para-mulheres-criancas-e-adolescentes-homicidios-caem-82-na-comparacao-com-2024/).
+13. [AFP | Fechamento de escolas secundárias para meninas horas após reabrirem, 23/03/2022](https://www.ndtv.com/world-news/taliban-orders-afghan-girls-schools-shut-hours-after-reopening-afp-2837903).
+14. [AFP | Relato sobre a intervenção da liderança do Talibã, abril de 2022](https://www.voanews.com/a/girls-education-ban-reveals-deep-rifts-within-taliban/6532038.html).
+15. [Human Rights Watch | Relatos de manifestantes afegãs detidas, 20/10/2022](https://www.hrw.org/news/2022/10/20/afghanistan-women-protesters-detail-taliban-abuse).
+16. [Anistia Internacional | Detenções de mulheres que protestaram contra as políticas do Talibã, 07/12/2023](https://www.amnesty.org/en/documents/asa11/7509/2023/en/).
