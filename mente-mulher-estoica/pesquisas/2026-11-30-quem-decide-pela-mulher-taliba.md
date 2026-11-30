@@ -31,3 +31,10 @@ Gancho: "Quem decide pela mulher?" · dado UNAMA · 92% querem meninas na escola
 - 92%: "dos afegãos entrevistados".
 - Educação: "impedidas de continuar no ensino secundário".
 - Platt e Polavieja: "Em casa, o exemplo também ensina".
+
+## Tela 5 reforçada (30/11/2026): por que a proibição continua
+| Afirmação | Fonte | Uso |
+|---|---|---|
+| Em 23/03/2022 as escolas secundárias de meninas reabriram e foram fechadas horas depois; "o próprio líder supremo interferiu" (Hibatullah Akhundzada), após reunião da cúpula em Kandahar | Oficial do Talibã à AFP, mar. 2022 (The Daily Star; Business Recorder) | Pode usar, citando AFP |
+| Mulheres que protestam são detidas de forma arbitrária, algumas sem contato com a família | HRW, out. 2022; Anistia Internacional, 2023; UNAMA, 2023 | Pode usar |
+| A decisão não passa por voto da população | Contexto geral; não citado como dado numérico | Formular como "quem decide não é o povo" |
