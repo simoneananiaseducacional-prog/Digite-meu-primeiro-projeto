@@ -94,4 +94,4 @@
 
 **Critério de decisão proposto:** priorizar o formato se a vantagem se repetir em várias publicações comparáveis e nas métricas ligadas ao objetivo, com custo de produção viável. Se o resultado ficar concentrado em um único tema ou vídeo, refinar a hipótese antes de ampliar o volume.
 
-**Decisão após teste:** _(preencher em 15/11/2026; distinguir resultados maduros dos que ainda não completaram a janela de medição)_
+**Decisão após teste (atualização de 30/11/2026):** REFINAR, SEM AMPLIAR O VOLUME POR ENQUANTO. A comparação por formato permanece inconclusiva: classificação dos Reels e janelas equivalentes pendentes. Ver [balanço semanal de 30/11](2026-11-30-balanco-semanal-windsor-e-decisao-editorial.md). Não há confirmação de resultado em 15/11; preserva-se a proposta original de avaliação.
