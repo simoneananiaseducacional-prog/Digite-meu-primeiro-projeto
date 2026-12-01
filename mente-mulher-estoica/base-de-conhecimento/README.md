@@ -72,3 +72,5 @@ Os itens de nomes semelhantes foram mantidos no inventário; sua equivalência n
 ## Estudos de Inteligência Emocional — 01/12/2026
 
 - [Inteligência emocional, filosofia prática e transformação](../pesquisas/2026-12-01-inteligencia-emocional-filosofia-e-transformacao.md): síntese das aulas, referências históricas e científicas, exemplos, roteiros conceituais e matriz de incorporação ao livro *Quem governa as emoções governa as decisões*. Registro de pesquisa; não substitui o manuscrito original. Materiais privados de aula não publicados no GitHub.
+
+- [Felicidade, vínculos e autonomia](../pesquisas/2026-12-01-felicidade-vinculos-e-autonomia.md): complemento de 01/12 sobre qualidade e diversidade de vínculos, bem-estar subjetivo, Aristóteles e Sêneca; integração aos capítulos 3, 5 e 6. Dez referências recebidas, verificação seletiva.
