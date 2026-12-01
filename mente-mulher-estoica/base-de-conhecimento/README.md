@@ -68,3 +68,7 @@ Pasta original no Drive: `Referências Institucionais - Centro de Mediadores`.
 - Evidências científicas: registrar artigos, DOI, metodologia, limites e aplicabilidade.
 
 Os itens de nomes semelhantes foram mantidos no inventário; sua equivalência não foi verificada.
+
+## Estudos de Inteligência Emocional — 01/12/2026
+
+- [Inteligência emocional, filosofia prática e transformação](../pesquisas/2026-12-01-inteligencia-emocional-filosofia-e-transformacao.md): síntese das aulas, referências históricas e científicas, exemplos, roteiros conceituais e matriz de incorporação ao livro *Quem governa as emoções governa as decisões*. Registro de pesquisa; não substitui o manuscrito original. Materiais privados de aula não publicados no GitHub.
