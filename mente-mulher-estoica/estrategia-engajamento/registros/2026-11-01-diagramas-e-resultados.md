@@ -107,3 +107,4 @@ Plano de 16 a 22/11:
 - Registrar desenho e diagrama de setas como formatos separados.
 
 Revisão em 23/11: comparar por grupo (com e sem desenho) a mediana de alcance, o pulo nos 3 s, o tempo médio, envios e salvamentos por alcance e quantos passaram de mil. A Simone informa quais reels foram desenho.
+**Decisão após teste (atualização de 30/11/2026):** REFINAR, SEM AMPLIAR O VOLUME POR ENQUANTO. A comparação por formato permanece inconclusiva: classificação dos Reels e janelas equivalentes pendentes. Ver [balanço semanal de 30/11](2026-11-30-balanco-semanal-windsor-e-decisao-editorial.md). Não há confirmação de resultado em 15/11; preserva-se a proposta original de avaliação.

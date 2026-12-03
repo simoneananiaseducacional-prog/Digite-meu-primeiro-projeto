@@ -24,6 +24,18 @@
 
 
 
+## Balanço semanal e decisão editorial — 30/11/2026
+
+- [Resultados Windsor e decisão de refinamento](registros/2026-11-30-balanco-semanal-windsor-e-decisao-editorial.md): 936 novos seguidores em seis dias, mediana de alcance de 294; comparação entre formatos ainda pendente. **Refinar, sem ampliar o volume por enquanto.** Priorizar crescimento qualificado e medir janelas equivalentes.
+
+## Reels e carrosséis complementares — 29/11/2026
+
+- [Estratégia de reaproveitamento com aprofundamento e teste de carrosséis de 10–15 cards](registros/2026-11-29-reels-carrosseis-complementares.md): dica externa, autoria a confirmar, volume relatado não recomendado como meta. Piloto autoral sobre domínio próprio; teste pendente em 24 h e 72 h.
+
+## Referência de humor literário — 28/11/2026
+
+- [Humor acadêmico e observação das relações humanas](registros/2026-11-28-referencia-humor-literario.md): referência de @machadodeboche, 6.089 envios visíveis no print; adaptação autoral em avaliação, sem publicação ou teste concluído.
+
 ## Análise de perfil em três camadas
 
 [Transcrição dos slides de @douglasgomides e roteiro para avaliar a página](registros/2026-11-24-analise-de-perfil-douglas-gomides.md). Referência de 24/11/2026 sobre voz, público e clareza para quem visita o perfil pela primeira vez. Aplicação pendente de teste.
@@ -40,6 +52,10 @@ Dica arquivada em 24/11/2026 a partir de um vídeo de referência de 30 segundos
 | Queda forte só no final | Ver se a reflexão já terminou e quantos segundos ainda restam de assinatura ou convite à interação. |
 
 **Aplicação na página.** Registrar o segundo da queda, o que aparece ou é dito ali e uma hipótese. No próximo Reels comparável, testar uma mudança por vez. Por exemplo, abrir uma reflexão sobre limites com a fala que iniciou o conflito. Status do teste na página: pendente.
+
+## Referência filosófica verificada — 27/11/2026
+
+- [Marco Aurélio IX.11: gentileza, ensino e limites](registros/2026-11-27-referencia-marco-aurelio-gentileza-limites.md): referência em print de terceiro; origem da passagem confirmada, tradução do print tratada como adaptação; gancho e carrossel apenas propostos. Asana na seção Ideias e sementes; Lovable sem alterações, aguardando aprovação.
 
 ## Nova referência criativa recebida em 21/11/2026
 
