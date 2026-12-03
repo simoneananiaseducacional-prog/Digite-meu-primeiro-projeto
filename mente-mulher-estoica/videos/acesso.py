@@ -3,7 +3,7 @@ Quadro zero com ação: a visita já está entrando pela porta.
 Cartões (seu tempo, sua energia, seus segredos) passam para a visita; ela pede ajuda e ouve "Agora não dá";
 ela abre a porta com calma e a visita sai.
 Base: Sêneca, Cartas a Lucílio, 3.2 ("post amicitiam credendum est, ante amicitiam iudicandum").
-Uso: python3 acesso.py saida.mp4 [capa.png] [t1,t2,... para prévia]
+Uso: python3 acesso.py saida.mp4 [pasta/capa.png -> gera capa_evoluir.png e capa_selecione.png] [t1,t2,... para prévia]
 """
 import sys, math, numpy as np
 sys.path.insert(0, '/home/user/Digite-meu-primeiro-projeto/mente-mulher-estoica/videos')
@@ -81,7 +81,7 @@ def pos_visita(t):
     p = estilo.suavizar(cl((t - 13.4) / 2.4))
     return lerp(X_SOFA, X_PORTA + 160, p), 1 - ap(t, 12.8, 0.5), 1, 0 < p < 1
 
-def quadro(t):
+def quadro(t, textos=True):
     cena = 1 - 0.85 * ap(t, T_CITA, 0.6)
     im = fundo.copy()
     cen = Image.new('RGBA', (W, H), (0, 0, 0, 0)); dc = ImageDraw.Draw(cen, 'RGBA')
@@ -111,11 +111,12 @@ def quadro(t):
         p = estilo.suavizar(cl((t - t0 - 0.6) / 0.9)) * (1 - ap(t, 13.4 + 0.15 * i, 0.9))   # voltam para ela
         sx, sy = tela(X_SOFA + 165, CHAO - 120 - i * 50)
         x = lerp(ex, sx, p); y = lerp(ey, sy, p) - 110 * p * (1 - p)
-        d.rounded_rectangle((x - 105, y - 26, x + 105, y + 26), radius=12, fill=(24, 22, 20, int(240 * a)), outline=G + (int(255 * a),), width=3)
+        d.rounded_rectangle((x - 122, y - 26, x + 122, y + 26), radius=12, fill=(24, 22, 20, int(240 * a)), outline=G + (int(255 * a),), width=3)
         d.text((x, y), rot, font=FC, fill=B + (int(255 * a),), anchor='mm')
     im = Image.alpha_composite(im, lay)
     im = balao(im, tela(X_ELA, 0)[0], 760, 'Me ajuda com uma coisa?', jan(t, 8.2, 10.2, 0.2) * cena)
     im = balao(im, tela(X_SOFA, 0)[0], 860, 'Agora não dá.', jan(t, 10.0, 12.2, 0.2) * cena)
+    if not textos: return im.convert('RGB')
     q = 1 - ap(t, 7.8, 0.4)
     im = texto(im, (W / 2, 310), 'Tem gente que quer', ebg('Regular', 76), B, q)
     im = texto(im, (W / 2, 405), 'entrar na sua vida...', ebg('Italic', 84), G, q)
@@ -135,7 +136,20 @@ def quadro(t):
     estilo.texto_espacado(ImageDraw.Draw(im, 'RGBA'), (W / 2, 1720), '@MENTE_MULHER_ESTOICA', estilo.sem_serifa(26, 500), (170, 165, 158, 210), 6)
     return im.convert('RGB')
 
-if capa: quadro(0.0).save(capa)
+CAPAS = {   # capa para "Editar capa": cena com os cartões já com a visita + título grande
+    'evoluir': [('Você sabe se', 'Regular', 92, B), ('essa amizade', 'Regular', 92, B), ('te faz evoluir?', 'Italic', 104, G)],
+    'selecione': [('Selecione', 'Regular', 104, B), ('suas amizades.', 'Italic', 110, G)],
+}
+def fazer_capa(linhas, caminho):
+    im = quadro(7.6, textos=False).convert('RGBA')
+    y0 = 470 - (len(linhas) - 1) * 55   # dentro do recorte 3:4 da grade
+    for i, (s_, peso, tam, cor) in enumerate(linhas):
+        im = texto(im, (W / 2, y0 + i * 112), s_, ebg(peso, tam), cor, 1.0)
+    estilo.texto_espacado(ImageDraw.Draw(im, 'RGBA'), (W / 2, 1600), '@MENTE_MULHER_ESTOICA', estilo.sem_serifa(26, 500), (170, 165, 158, 210), 6)
+    im.convert('RGB').save(caminho)
+
+if capa:
+    for nome, linhas in CAPAS.items(): fazer_capa(linhas, capa.with_name(f'capa_{nome}.png'))
 if len(sys.argv) > 3:
     for tt in [float(v) for v in sys.argv[3].split(',')]: quadro(tt).save(saida.with_name(f'acesso_{tt:05.1f}.png'))
     sys.exit()
