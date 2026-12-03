@@ -1,0 +1,12 @@
+{"T": 37.0,
+ "_nota": "Reel 'E se tirassem o seu nome?' Pesquisa: pesquisas/2026-11-30-onde-esta-escrito-apagamento.md (seção Nomes apagados)",
+ "telas": [
+  {"t0": -1, "t1": 3.5, "y0": 400, "linhas": [["E se tirassem", "titulo", 0], ["o seu nome?", "titulo_g", 0]]},
+  {"t0": 3.5, "t1": 8.5, "y0": 300, "linhas": [["No Afeganistão,", "b", 0], ["na província de Balkh,", "b", 0], ["mulheres passaram a ser", "b", 0.6], ["registradas só como", "b", 0.6], ["“Bibi”.", "destaque", 1.4]], "fonte": "Zan Times e The Guardian, nov. 2026"},
+  {"t0": 8.5, "t1": 13.0, "y0": 320, "linhas": [["Mariam, Fátima, Zahra:", "g", 0], ["todas viram “Bibi”", "g", 0.6], ["em prontuários e receitas.", "b", 1.2]], "fonte": "Zan Times e The Guardian, nov. 2026"},
+  {"t0": 13.0, "t1": 17.5, "y0": 320, "linhas": [["Receitas com o mesmo", "b", 0], ["nome abrem espaço", "b", 0], ["para erro médico.", "g", 0.6]], "fonte": "Laleh Osmany, ativista afegã"},
+  {"t0": 17.5, "t1": 22.0, "y0": 300, "linhas": [["O Talibã nega ter", "b", 0], ["dado ordem escrita.", "b", 0], ["E ainda não se sabe", "g", 0.8], ["se vale para o país todo.", "g", 0.8]], "fonte": "BBC · Asia Daily, nov. 2026"},
+  {"t0": 22.0, "t1": 27.0, "y0": 290, "linhas": [["Mas apagar o nome delas", "b", 0], ["não começou agora.", "b", 0], ["Em público, muitas já eram", "b", 0.8], ["só “a mãe de”,", "g", 0.8], ["“a filha de”.", "g", 0.8]], "fonte": "Laleh Osmany, campanha #WhereIsMyName, 2017"},
+  {"t0": 27.0, "t1": 31.5, "y0": 330, "linhas": [["Primeiro, a escola.", "b", 0], ["Depois, a voz.", "b", 0.8], ["Agora, o nome.", "destaque", 1.6]], "fonte": "UNESCO, 2024 · ONU, ago. 2024"},
+  {"t0": 31.5, "t1": "fim", "y0": 340, "linhas": [["Elas têm nome.", "destaque", 0], ["Escreva aqui o nome", "b", 0.8], ["de uma mulher", "g", 0.8], ["que te ensinou algo.", "g", 0.8]]}
+ ]}
