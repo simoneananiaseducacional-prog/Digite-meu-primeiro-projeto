@@ -177,3 +177,5 @@ pip install pillow numpy
 ```
 
 Um reel de cerca de 1 minuto leva por volta de 40 segundos para ser gerado e fica com uns 10 MB.
+
+> Atenção: a CormorantGaramond.ttf desenha o circunflexo (ê, ô) torto. Para texto com acento, use EB Garamond.
