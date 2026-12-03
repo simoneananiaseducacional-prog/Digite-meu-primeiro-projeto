@@ -527,3 +527,6 @@ O Instagram não publica limite oficial. Relatos de criadores: cerca de 20 por d
 
 ### 042. Nada de criar antes de pesquisar (correção da Simone, 30/11)
 O ep. 4 em vídeo saiu primeiro com "o que ajuda: gente por perto", sem consultar a base: simplificava a saída como se rede de apoio bastasse. Só depois da pergunta da Simone a pesquisa mostrou que sair é processo e que o primeiro passo é reconhecer (Burke et al., 2001; Landenburger, 1989). Regra: antes de qualquer roteiro, (1) ler o que já existe em `pesquisas/` e nos registros do tema, (2) verificar cada afirmação nova com fonte, (3) apresentar a tabela de conferência do CLAUDE.md e as fontes antes de produzir a arte.
+
+### 043. Check-up Windsor 23/11 a 03/12 (hipóteses, 03/12)
+88% do alcance do período veio de um Reels (353 mil). Sem ele, mediana de 317. Reels com pulo abaixo de 50% tiveram mediana de 505; acima de 70%, 215. Os melhores abrem com cena, fala ou personagem conhecido e trazem citação exata (Vikings 8.364; "Foi só uma brincadeira", pulo 38,7%). Rendem menos: texto abstrato em primeira pessoa, identidade "mulher estoica", meme sem tema e repostagem da mesma legenda (nos 4 casos, a 2ª versão alcançou menos). Volume ainda acima de 2 por dia. Hipóteses em teste, sem causa provada. Registro: `registros/2026-12-03-checkup-windsor.md`.

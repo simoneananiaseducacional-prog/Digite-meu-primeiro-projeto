@@ -24,6 +24,10 @@
 
 
 
+## Check-up do perfil — 03/12/2026
+
+- [Check-up Windsor de 23/11 a 03/12](registros/2026-12-03-checkup-windsor.md): 73 posts, 88% do alcance em um único Reels; cena ou fala no primeiro quadro e citação exata lideram; repostagens, textos abstratos e posts de identidade rendem menos. Recomendações em teste, com revisão em 10/12.
+
 ## Balanço semanal e decisão editorial — 30/11/2026
 
 - [Resultados Windsor e decisão de refinamento](registros/2026-11-30-balanco-semanal-windsor-e-decisao-editorial.md): 936 novos seguidores em seis dias, mediana de alcance de 294; comparação entre formatos ainda pendente. **Refinar, sem ampliar o volume por enquanto.** Priorizar crescimento qualificado e medir janelas equivalentes.
