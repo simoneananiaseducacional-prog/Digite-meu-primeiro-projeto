@@ -530,3 +530,6 @@ O ep. 4 em vídeo saiu primeiro com "o que ajuda: gente por perto", sem consulta
 
 ### 043. Check-up Windsor 23/11 a 03/12 (hipóteses, 03/12)
 88% do alcance do período veio de um Reels (353 mil). Sem ele, mediana de 317. Reels com pulo abaixo de 50% tiveram mediana de 505; acima de 70%, 215. Os melhores abrem com cena, fala ou personagem conhecido e trazem citação exata (Vikings 8.364; "Foi só uma brincadeira", pulo 38,7%). Rendem menos: texto abstrato em primeira pessoa, identidade "mulher estoica", meme sem tema e repostagem da mesma legenda (nos 4 casos, a 2ª versão alcançou menos). Volume ainda acima de 2 por dia. Hipóteses em teste, sem causa provada. Registro: `registros/2026-12-03-checkup-windsor.md`.
+
+### 044. Cinco hábitos de @paulodygital (dica externa, 03/12)
+Relato sem verificação, vindo de post de venda. Testar formatos e planejar por dor ou desejo já são práticas da página. Interagir todo dia com perfis do nicho: hipótese para teste, 15 min por dia. Ficar online depois de postar: trocado por responder aos comentários na primeira hora. Nove posts no feed por dia: não adotar (decisão de 30/11 e check-up de 03/12). Registro: `registros/2026-12-03-cinco-habitos-paulodygital.md`.

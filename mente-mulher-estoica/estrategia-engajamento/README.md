@@ -24,6 +24,10 @@
 
 
 
+## Dica externa: cinco hábitos de crescimento — 03/12/2026
+
+- [Cinco hábitos de @paulodygital](registros/2026-12-03-cinco-habitos-paulodygital.md): relato sem verificação; interação diária com o nicho em teste; resposta aos comentários na primeira hora; nove posts por dia no feed não adotado.
+
 ## Check-up do perfil — 03/12/2026
 
 - [Check-up Windsor de 23/11 a 03/12](registros/2026-12-03-checkup-windsor.md): 73 posts, 88% do alcance em um único Reels; cena ou fala no primeiro quadro e citação exata lideram; repostagens, textos abstratos e posts de identidade rendem menos. Recomendações em teste, com revisão em 10/12.
