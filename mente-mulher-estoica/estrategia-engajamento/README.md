@@ -24,6 +24,10 @@
 
 
 
+## Referências salvas: selfie com frase — 03/12/2026
+
+- [Selfie com frase curta em primeira pessoa](registros/2026-12-03-referencias-selfie-com-frase.md): de mil a 73 mil curtidas nos prints; autoironia funciona melhor que desprezo; só frase própria; teste com a foto dos óculos.
+
 ## Dica externa: cinco hábitos de crescimento — 03/12/2026
 
 - [Cinco hábitos de @paulodygital](registros/2026-12-03-cinco-habitos-paulodygital.md): relato sem verificação; interação diária com o nicho em teste; resposta aos comentários na primeira hora; nove posts por dia no feed não adotado.

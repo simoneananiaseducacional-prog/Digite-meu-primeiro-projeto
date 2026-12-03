@@ -533,3 +533,6 @@ O ep. 4 em vídeo saiu primeiro com "o que ajuda: gente por perto", sem consulta
 
 ### 044. Cinco hábitos de @paulodygital (dica externa, 03/12)
 Relato sem verificação, vindo de post de venda. Testar formatos e planejar por dor ou desejo já são práticas da página. Interagir todo dia com perfis do nicho: hipótese para teste, 15 min por dia. Ficar online depois de postar: trocado por responder aos comentários na primeira hora. Nove posts no feed por dia: não adotar (decisão de 30/11 e check-up de 03/12). Registro: `registros/2026-12-03-cinco-habitos-paulodygital.md`.
+
+### 045. Selfie com frase curta (referências salvas, 03/12)
+Nos salvos da Simone, os posts de rosto expressivo com uma frase curta em primeira pessoa somam de mil a 73 mil curtidas. A graça vem da autoconfiança com autoironia. Na página, só com frase própria (ou crédito), sem desprezo pelo outro e com o conceito estoico na legenda. Hipótese em teste: foto dos óculos, versões "drama" e "eu ligo". Registro: `registros/2026-12-03-referencias-selfie-com-frase.md`.
