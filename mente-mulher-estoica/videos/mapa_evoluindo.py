@@ -2,14 +2,15 @@
 raios para cima: o que fica. Fecho com o teste de Epicteto sobre quem fala mal de você.
 Formato do mapa inspirado em @satori.108 (mesmo padrão de mapa_agora_video.py). Tema: lista que circula nas redes, texto próprio.
 Fontes: Epicteto, Manual 33.2, 33.9 e 50; Sêneca, Cartas a Lucílio 3 e 7.
-Uso: python3 mapa_evoluindo.py saida.mp4 [capa.png] [t1,t2,... para prévia]
+Duração: 45 s (roteiro em 24 s esticado por LENTO). Uso: python3 mapa_evoluindo.py saida.mp4 [capa.png] [t1,t2,... para prévia]
 """
 import sys, math, numpy as np
 sys.path.insert(0, '/home/user/Digite-meu-primeiro-projeto/mente-mulher-estoica/videos')
 import midia
 from PIL import Image, ImageDraw, ImageFont
 from pathlib import Path
-W, H, FPS, T = 1080, 1920, 30, 24.0
+W, H, FPS, T = 1080, 1920, 30, 45.0
+LENTO = 24.0 / 45.0   # o roteiro foi escrito em 24 s; o vídeo roda mais devagar para dar tempo de ler
 OY = 0
 FT = Path(__file__).with_name('fontes')
 def F(n, t): return ImageFont.truetype(str(FT / f'EBGaramond-{n}.ttf'), t)
@@ -147,12 +148,33 @@ def quadro(t):
     return im.convert('RGB')
 
 saida = Path(sys.argv[1]); capa = Path(sys.argv[2]) if len(sys.argv) > 2 and sys.argv[2] else None
-if capa: quadro(17.6).save(capa)    # capa: mapa completo com o título
+def capa_impacto(caminho):
+    """Capa: título enorme com marca-texto e o mapa colorido completo embaixo, dentro do recorte 3:4 da grade."""
+    mapa = quadro(17.6).crop((0, 640, W, 1500))
+    im = Image.fromarray(PAPEL_IM).convert('RGBA')
+    fa, fb = F('Medium', 112), F('Italic', 170)
+    xb = W / 2 - fb.getlength('evoluindo') / 2
+    lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(lay).rounded_rectangle((xb - 16, 560, xb + fb.getlength('evoluindo') + 16, 650), radius=14, fill=AMARELO + (235,))
+    im.alpha_composite(lay)
+    d = ImageDraw.Draw(im)
+    d.text((W / 2, 330), 'Sinais de que', font=fa, fill=TINTA, anchor='mm')
+    d.text((W / 2, 450), 'você está', font=fa, fill=TINTA, anchor='mm')
+    d.text((W / 2, 585), 'evoluindo', font=fb, fill=TINTA, anchor='mm')
+    d.text((W / 2, 715), '(e talvez nem tenha percebido)', font=F('Italic', 50), fill=CORAL, anchor='mm')
+    papel = Image.fromarray(PAPEL_IM).crop((0, 640, W, 1500))
+    dif = np.abs(np.asarray(mapa, np.int16) - np.asarray(papel, np.int16)).sum(2)
+    masc = Image.fromarray(np.clip((dif - 18) * 6, 0, 255).astype(np.uint8))   # só a tinta, sem o retângulo do papel
+    tam = (int(W * 0.9), int(mapa.height * 0.9))
+    im.paste(mapa.resize(tam, Image.LANCZOS), ((W - tam[0]) // 2, 790), masc.resize(tam, Image.LANCZOS))
+    d = ImageDraw.Draw(im)
+    d.text((W / 2, 1860), '@mente_mulher_estoica', font=F('Regular', 30), fill=CINZA, anchor='mm')
+    im.convert('RGB').save(caminho)
+if capa: capa_impacto(capa)
 if len(sys.argv) > 3:
     for tt in [float(v) for v in sys.argv[3].split(',')]: quadro(tt).save(saida.with_name(f'evol_{tt:05.1f}.png'))
     sys.exit()
 ff = midia.gravador(saida.with_suffix('.mudo.mp4'), estatico=False)
 for k in range(int(T * FPS)):
     t = k / FPS
-    ff.stdin.write((np.asarray(quadro(t), np.float32) * cl((T - t) / 0.5)).astype(np.uint8).tobytes())
+    ff.stdin.write((np.asarray(quadro(t * LENTO), np.float32) * cl((T - t) / 0.5)).astype(np.uint8).tobytes())
 ff.stdin.close(); ff.wait(); midia.juntar_audio(saida.with_suffix('.mudo.mp4'), saida); print('ok', saida)
