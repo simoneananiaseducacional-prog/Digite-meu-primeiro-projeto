@@ -33,20 +33,32 @@ def em(xy, lay, anchor='mm'):
     if anchor == 'lm': x -= 10
     else: x -= lay.width / 2
     return (lay, int(x), int(y - lay.height / 2))
-def pilula(cx, cy, s, f):
+def pilula(cx, cy, s, f, fundo=PILULA, cor=TINTA):
     w = int(f.getlength(s) + 44); lay = Image.new('RGBA', (w + 4, 60), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
-    d.rounded_rectangle((2, 3, w + 2, 57), radius=27, fill=PILULA + (255,)); d.text((w / 2 + 2, 30), s, font=f, fill=TINTA + (255,), anchor='mm')
+    d.rounded_rectangle((2, 3, w + 2, 57), radius=27, fill=fundo + (255,)); d.text((w / 2 + 2, 30), s, font=f, fill=cor + (255,), anchor='mm')
     return (lay, int(cx - lay.width / 2), int(cy + OY - 30))
 
 C = (540, 1010)
+# paleta de caderno de estudo: cada cor é uma pergunta que a pessoa faz a si mesma (metacognição)
+CORAL, CORAL_C = (196, 84, 70), (246, 214, 206)     # o que pesa
+VERDE, VERDE_C = (46, 132, 104), (206, 234, 220)    # o que fica
+LILAS_C = (226, 214, 242)                            # você
+AMARELO = (250, 226, 120)                            # marca-texto e post-it
+def marca(x0, y, x1, cor, t, t0, d=0.6):
+    """Traço de marca-texto que se desenha da esquerda para a direita."""
+    p = ap(t, t0, d)
+    if p <= 0: return None
+    lay = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(lay).rounded_rectangle((x0, y - 26, x0 + (x1 - x0) * p, y + 22), radius=10, fill=cor + (215,))
+    return lay
 E = {}
 E['tit'] = [em((90, 370), camada_texto('Evoluir não é ganhar.', F('Regular', 76)), 'lm'),
             em((90, 458), camada_texto('É largar o que pesa', F('Regular', 76)), 'lm'),
             em((90, 552), camada_texto('e ficar com o que soma.', F('Italic', 84)), 'lm')]
-E['lar'] = [pilula(230, C[1] - 64, 'O que você larga', F('Italic', 42))]
-E['fic'] = [pilula(870, C[1] + 64, 'O que fica', F('Italic', 42))]
-E['voc'] = [pilula(C[0], 760, 'Você', F('Italic', 46))]
-E['tes'] = [pilula(C[0], 1290, 'E quando falam mal de você?', F('Italic', 42))]
+E['lar'] = [pilula(230, C[1] - 64, 'O que você larga', F('Italic', 42), CORAL_C, CORAL)]
+E['fic'] = [pilula(870, C[1] + 64, 'O que fica', F('Italic', 42), VERDE_C, VERDE)]
+E['voc'] = [pilula(C[0], 760, 'Você', F('Italic', 46), LILAS_C)]
+E['tes'] = [pilula(C[0], 1290, 'E quando falam mal de você?', F('Italic', 42), AMARELO)]
 E['res'] = [[em((C[0], 1365 + i * 52), camada_texto(s, F('Italic', 42)))] for i, s in enumerate(
     ['Em vez de se defender:', '“Não conhecia meus outros defeitos,', 'senão teria falado deles também.”'])]
 E['rod'] = [em((W / 2, 1640), camada_texto('Epicteto, Manual, 33.2, 33.9 e 50', F('Italic', 34), CINZA)),
@@ -57,41 +69,76 @@ def centro(linhas, f, y0=140):
 E['gan'] = centro(['Sinais de que você', 'está evoluindo'], F('Italic', 70))
 E['ped'] = centro(['Qual destes sinais', 'você já percebeu em você?'], F('Italic', 62))
 E['arr'] = [(l, int(W / 2 - l.width / 2), int(1860 - l.height / 2)) for l in [camada_texto('@mente_mulher_estoica', F('Regular', 30), CINZA)]]
+def postit(linhas):
+    lay = Image.new('RGBA', (340, 250), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    d.rectangle((14, 14, 326, 236), fill=(0, 0, 0, 40)); d.rectangle((6, 6, 318, 228), fill=AMARELO + (255,))
+    for i, (l, f) in enumerate(linhas): d.text((162, 55 + i * 46), l, font=f, fill=TINTA + (255,), anchor='mm')
+    lay = lay.rotate(-5, resample=Image.BICUBIC, expand=True)
+    return [(lay, 245 - lay.width // 2, 785 - lay.height // 2)]
+E['pos'] = postit([('Pausa:', F('Medium', 38)), ('qual raio vermelho', F('Italic', 36)), ('ainda puxa', F('Italic', 36)), ('você?', F('Italic', 36))])
 fr = F('Italic', 40)
 RAIOS = []
 def raio(s, ang, L, lado, t0):
     a = math.radians(ang); u = (lado * math.cos(a), -lado * math.sin(a))
-    end = (C[0] + L * u[0], C[1] + L * u[1]); k = L - fr.getlength(s) / 2 - 18; n = (-math.sin(a), -math.cos(a))
-    lay = camada_texto(s, fr, ang=ang); p = (C[0] + k * u[0] + 30 * n[0], C[1] + k * u[1] + 30 * n[1])
-    RAIOS.append((end, (lay, int(p[0] - lay.width / 2), int(p[1] + OY - lay.height / 2)), t0))
+    end = (C[0] + L * u[0], C[1] + L * u[1]); wl = fr.getlength(s); k = L - wl / 2 - 18; n = (-math.sin(a), -math.cos(a))
+    cor = CORAL if lado < 0 else VERDE
+    lay = camada_texto(s, fr, cor=cor, ang=ang); p = (C[0] + k * u[0] + 30 * n[0], C[1] + k * u[1] + 30 * n[1])
+    risco = ((p[0] - u[0] * wl / 2, p[1] - u[1] * wl / 2 + 4), (p[0] + u[0] * wl / 2, p[1] + u[1] * wl / 2 + 4))
+    RAIOS.append((end, (lay, int(p[0] - lay.width / 2), int(p[1] + OY - lay.height / 2)), t0, cor, lado, risco, u, n))
 for i, s in enumerate(['Fofoca', 'Drama', 'Explicar demais', 'Ter razão a todo custo']): raio(s, 10 + i * 11, 510, -1, 3.0 + i * 1.1)
-for i, s in enumerate(['Silêncio', 'Rotina', 'Palavra cumprida', 'Gente que soma']): raio(s, 10 + i * 11, 510, 1, 8.0 + i * 1.1)
+for i, s in enumerate(['Silêncio', 'Rotina', 'Palavra cumprida', 'Gente que soma']): raio(s, 10 + i * 11, 480, 1, 8.0 + i * 1.1)
 
+f_t = F('Regular', 76); f_i = F('Italic', 84)
+x2 = 80 + f_t.getlength('É '); x3 = 80 + f_i.getlength('e ')
+MARCAS_TIT = [(None, 466, x2, x2 + f_t.getlength('largar o que pesa') + 6, CORAL_C, 0.4),
+              (None, 562, x3, x3 + f_i.getlength('ficar com o que soma') + 6, VERDE_C, 0.9)]
+fq = F('Italic', 42); wq = fq.getlength('“Não conhecia meus outros defeitos,'); xq = 540 - wq / 2 + fq.getlength('“Não conhecia ')
+MARCAS = [(None, 1421, xq - 4, xq + fq.getlength('meus outros defeitos') + 4, AMARELO, 15.0)]   # "meus outros defeitos"
 def colar(base, itens, a):
     if a <= 0.01: return
     for lay, x, y in itens:
         if a < 0.99:
             lay = lay.copy(); lay.putalpha(lay.getchannel('A').point(lambda v: int(v * a)))
         base.alpha_composite(lay, (x, y))
-def pontos(d, p0, p1, frac, passo=9):
+def pontos(d, p0, p1, frac, passo=9, cor=CINZA):
     n = int(math.dist(p0, p1) / passo)
     for i in range(int(n * frac)):
         x = p0[0] + (p1[0] - p0[0]) * i / n; y = p0[1] + (p1[1] - p0[1]) * i / n + OY
-        d.ellipse((x - 1.8, y - 1.8, x + 1.8, y + 1.8), fill=CINZA)
+        d.ellipse((x - 2.2, y - 2.2, x + 2.2, y + 2.2), fill=cor)
 
 def quadro(t):
     im = Image.fromarray(PAPEL_IM).convert('RGBA'); d = ImageDraw.Draw(im)
     colar(im, E['gan'], 1 - ap(t, 18.6, 0.5))
+    for lay_m, y_m, x0_m, x1_m, cor_m, t_m in MARCAS_TIT:
+        m = marca(x0_m, y_m, x1_m, cor_m, t, t_m)
+        if m: im.alpha_composite(m)
     colar(im, E['tit'], 1)                                       # título inteiro desde o primeiro quadro
+    d = ImageDraw.Draw(im)
     lp = ap(t, -0.15, 1.4)                                         # linha já se desenhando no quadro zero
     if lp > 0:
         x1 = 40 + (1020 - 40) * lp; d.line([(40, C[1] + OY), (x1, C[1] + OY)], fill=TINTA, width=3)
         if lp >= 1: d.polygon([(1040, C[1] + OY), (1018, C[1] + OY - 11), (1018, C[1] + OY + 11)], fill=TINTA)
     colar(im, E['lar'], ap(t, 1.6)); colar(im, E['fic'], ap(t, 7.4))
     colar(im, E['voc'], ap(t, 2.0)); pontos(d, (C[0], 798), (C[0], 1250), ap(t, 12.6, 1.0))
-    for end, rot, t0 in RAIOS:
-        pontos(d, C, end, ap(t, t0, 0.7)); colar(im, [rot], ap(t, t0 + 0.5, 0.4))
+    for i, (lay_m, y_m, x0_m, x1_m, cor_m, t_m) in enumerate(MARCAS):
+        m = marca(x0_m, y_m, x1_m, cor_m, t, t_m)
+        if m: im.alpha_composite(m)
+    d = ImageDraw.Draw(im)
+    for end, rot, t0, cor, lado, risco, u, n in RAIOS:
+        pontos(d, C, end, ap(t, t0, 0.7), cor=cor); colar(im, [rot], ap(t, t0 + 0.5, 0.4))
+        if lado < 0:   # o que pesa é riscado, como em anotação de estudo
+            pr = ap(t, 12.4 + 0.25 * RAIOS.index((end, rot, t0, cor, lado, risco, u, n)), 0.4)
+            if pr > 0:
+                (ax, ay), (bx, by) = risco
+                d.line([(ax, ay), (ax + (bx - ax) * pr, ay + (by - ay) * pr)], fill=CORAL, width=4)
+        else:          # o que fica ganha um check
+            pc = ap(t, t0 + 0.9, 0.3)
+            if pc > 0:
+                ex, ey = end[0] + 22, end[1] - 4
+                pts = [(ex - 12, ey), (ex - 3, ey + 10), (ex + 14, ey - 14)]
+                d.line(pts[:2] if pc < 0.5 else pts, fill=VERDE, width=6, joint='curve')
     d.ellipse((C[0] - 11, C[1] + OY - 11, C[0] + 11, C[1] + OY + 11), fill=TINTA)
+    colar(im, E['pos'], ap(t, 12.8, 0.4))
     colar(im, E['tes'], ap(t, 13.4))
     for i, it in enumerate(E['res']): colar(im, it, ap(t, 14.2 + i * 0.8, 0.4))
     colar(im, E['rod'], ap(t, 17.0))
