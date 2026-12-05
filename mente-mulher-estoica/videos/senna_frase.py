@@ -8,7 +8,7 @@ sys.path.insert(0, '/home/user/Digite-meu-primeiro-projeto/mente-mulher-estoica/
 import estilo, midia
 from PIL import Image, ImageDraw, ImageOps, ImageFilter
 from pathlib import Path
-W, H, FPS, T = 1080, 1920, 30, 9.0
+W, H, FPS, T = 1080, 1920, 30, 14.0
 a = sys.argv[1:]
 saida, capa = Path(a[0]), Path(a[1])
 L1, L2 = (a[2], a[3]) if len(a) > 3 else ('A corrida podia esperar.', 'Uma vida, não.')
