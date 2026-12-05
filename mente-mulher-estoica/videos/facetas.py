@@ -77,6 +77,7 @@ def camada_assinatura(y):
 
 
 def main():
+    global ABERTURA, FINAL
     p = argparse.ArgumentParser(description="Reel das facetas da personalidade")
     p.add_argument("pasta")
     p.add_argument("textos")
@@ -85,7 +86,13 @@ def main():
     p.add_argument("--pergunta", default="Gosto de você pela|sua personalidade…")
     p.add_argument("--qual", default="Qual delas?")
     p.add_argument("--resposta", default="Sou eu.|*Em todas elas.*")
+    p.add_argument("--abertura-s", type=float, default=ABERTURA, help="segundos da pergunta")
+    p.add_argument("--final-s", type=float, default=FINAL, help="segundos da resposta")
+    p.add_argument("--y-texto", type=int, default=400, help="altura da 1ª linha da pergunta e da resposta")
+    p.add_argument("--gancho-imediato", action="store_true",
+                   help="pergunta inteira já no quadro zero (aprendizados 038 e da ampulheta)")
     a = p.parse_args()
+    ABERTURA, FINAL = a.abertura_s, a.final_s
     saida = Path(a.saida) if a.saida else estilo.PASTA / "saida" / "facetas.mp4"
     saida.parent.mkdir(parents=True, exist_ok=True)
 
@@ -103,15 +110,15 @@ def main():
                         camada_texto([(f"{i + 1:02d}", f_num, estilo.DOURADO, (CX, Y_NOME - 105))])))
     f1, f2 = estilo.serifa(80, 600), estilo.serifa_italica(100, 600)
     perg = a.pergunta.split("|")
-    c_perg = camada_texto([(l, f1, estilo.BRANCO, (CX, 400 + 95 * i)) for i, l in enumerate(perg)])
-    c_qual = camada_texto([(a.qual, f2, estilo.DOURADO, (CX, 400 + 95 * len(perg) + 40))])
+    c_perg = camada_texto([(l, f1, estilo.BRANCO, (CX, a.y_texto + 95 * i)) for i, l in enumerate(perg)])
+    c_qual = camada_texto([(a.qual, f2, estilo.DOURADO, (CX, a.y_texto + 95 * len(perg) + 40))])
     resp = a.resposta.split("|")
     c_resp = []
     for i, l in enumerate(resp):
         dourada = l.startswith("*") and l.endswith("*")
         c_resp.append(camada_texto([(l.strip("*"), f2 if dourada else f1,
                                      estilo.DOURADO if dourada else estilo.BRANCO, (CX, 430 + 110 * i))]))
-    c_assin = camada_assinatura(430 + 110 * len(resp) + 30)
+    c_assin = camada_assinatura(1800 if a.y_texto < 400 else 430 + 110 * len(resp) + 30)
 
     t_fim = ABERTURA + POR_FACETA * len(fotos)
     duracao = t_fim + FINAL
@@ -120,9 +127,10 @@ def main():
     for k in range(int(duracao * FPS)):
         t = k / FPS
         if t < ABERTURA:
-            q = zoom(capa, 1.0 + 0.03 * t / ABERTURA)
-            c_perg.compor(q, aparece(t, 0.3, 0.8) * (1 - aparece(t, ABERTURA - 0.5, 0.4)))
-            c_qual.compor(q, aparece(t, 2.0, 0.7) * (1 - aparece(t, ABERTURA - 0.5, 0.4)))
+            q = zoom(capa, 1.0 + (0.06 if a.gancho_imediato else 0.03) * t / ABERTURA)
+            ent1, ent2 = (1.0, 1.0) if a.gancho_imediato else (aparece(t, 0.3, 0.8), aparece(t, 2.0, 0.7))
+            c_perg.compor(q, ent1 * (1 - aparece(t, ABERTURA - 0.5, 0.4)))
+            c_qual.compor(q, ent2 * (1 - aparece(t, ABERTURA - 0.5, 0.4)))
             if t > ABERTURA - TROCA:
                 m = aparece(t, ABERTURA - TROCA, TROCA)
                 q = q * (1 - m) + zoom(fotos[0], 1.0) * m
