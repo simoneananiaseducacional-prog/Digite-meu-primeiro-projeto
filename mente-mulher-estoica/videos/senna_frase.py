@@ -1,7 +1,7 @@
 """Reel Senna, uma foto + uma frase (mesmo formato do Senna de 161 mil visualizações: sépia, zoom lento, frase em 2 linhas).
 Contexto: Spa, 1992, Senna parou o carro para socorrer Érik Comas (ver pesquisas/2026-11-28-senna-era-estoico.md).
 Foto: Instituto Ayrton Senna, CC BY 2.0, Wikimedia Commons. Sem áudio: a música entra no Instagram.
-Uso: python3 senna_frase.py saida.mp4 capa.png ["linha 1" "linha 2"] [foto] [crédito]
+Uso: python3 senna_frase.py saida.mp4 capa.png ["linha 1" "linha 2"] [foto] [crédito] ["contexto linha 1|linha 2"]
 """
 import sys, numpy as np
 sys.path.insert(0, '/home/user/Digite-meu-primeiro-projeto/mente-mulher-estoica/videos')
@@ -13,6 +13,7 @@ a = sys.argv[1:]
 saida, capa = Path(a[0]), Path(a[1])
 L1, L2 = (a[2], a[3]) if len(a) > 3 else ('A corrida podia esperar.', 'Uma vida, não.')
 FOTO = Path(a[4]) if len(a) > 4 else Path(__file__).parent.parent / 'posts' / 'fotos_terceiros' / 'senna_instituto.jpg'
+CTX = a[6].split('|') if len(a) > 6 else []
 CRED = a[5] if len(a) > 5 else 'Foto: Instituto Ayrton Senna, CC BY 2.0'
 
 def sepia(im):
@@ -39,6 +40,8 @@ def quadro(t):
     im = BASE.crop(((W - w) / 2, (H - h) * 0.35, (W + w) / 2, (H - h) * 0.35 + h)).resize((W, H), Image.BICUBIC).convert('RGBA')
     lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
     a1, a2 = 1.0, ap(t, 1.2, 0.7)   # 1ª linha já no quadro zero
+    for j, c in enumerate(CTX):
+        d.text((W / 2, 1150 + j * 46), c, font=estilo.sem_serifa(32, 400), fill=(232, 222, 205, 235), anchor='mm')
     d.text((W / 2, 1300), L1, font=F1, fill=CREME + (int(255 * a1),), anchor='mm')
     d.text((W / 2, 1400 + 12 * (1 - a2)), L2, font=F2, fill=OURO + (int(255 * a2),), anchor='mm')
     estilo.texto_espacado(d, (W / 2, 1560), 'MENTE_MULHER_ESTOICA', estilo.sem_serifa(24, 400), (225, 215, 198, 190), 6)
