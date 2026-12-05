@@ -1,7 +1,7 @@
 """Montagem "vídeo em cima, foto embaixo": vídeo de outro criador (com crédito) no alto e a foto da Simone
 embaixo, apontando para ele. Rótulo no topo desde o quadro zero e citação no fim, sobre a foto.
 A foto e o vídeo ficam fora do repositório.
-Uso: python3 video_em_cima.py video.mp4 foto.png saida.mp4 capa.png [foco_x 0-1]
+Uso: python3 video_em_cima.py video.mp4 foto.png saida.mp4 capa.png [foco_x 0-1] [cortar_em_s]
 """
 import sys, subprocess, numpy as np
 sys.path.insert(0, '/home/user/Digite-meu-primeiro-projeto/mente-mulher-estoica/videos')
@@ -16,7 +16,7 @@ def ap(t, t0, d=0.5): return estilo.suavizar((t - t0) / d) if t > t0 else 0.0
 a = sys.argv[1:]
 video, foto, saida, capa = Path(a[0]), Path(a[1]), Path(a[2]), Path(a[3])
 FX = float(a[4]) if len(a) > 4 else 0.5
-T = midia.duracao(video)
+T = min(midia.duracao(video), float(a[5])) if len(a) > 5 else midia.duracao(video)   # corta o encerramento do criador
 TOPO, VH = 330, 608                 # vídeo 16:9 ocupa 1080x608
 FY = TOPO + VH                      # foto começa aqui
 FH = H - FY
@@ -46,8 +46,10 @@ def quadro(t, vq):
     im.paste(foto_quadro(t), (0, FY))
     im = im.convert('RGBA')
     lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
-    d.text((W / 2, 150), 'Memento mori', font=ebg('Italic', 92), fill=DOURADO + (255,), anchor='mm')
-    d.text((W / 2, 240), 'lembre-se de que a vida acaba', font=ebg('Regular', 44), fill=BRANCO + (230,), anchor='mm')
+    # gancho em "você" (aprendizado 043: conceito abstrato rende menos); memento mori pequeno acima
+    d.text((W / 2, 70), 'MEMENTO MORI', font=estilo.sem_serifa(26, 500), fill=(200, 190, 175, 220), anchor='mm')
+    d.text((W / 2, 150), 'Você não vai ter', font=ebg('Regular', 76), fill=BRANCO + (255,), anchor='mm')
+    d.text((W / 2, 245), 'outra vida.', font=ebg('Italic', 88), fill=DOURADO + (255,), anchor='mm')
     d.text((W - 30, TOPO + VH - 22), 'vídeo: @erickalencar', font=estilo.sem_serifa(22, 500),
            fill=(255, 255, 255, 200), anchor='rm', stroke_width=2, stroke_fill=(0, 0, 0, 160))
     ac = ap(t, T_CIT, 0.8)
@@ -70,15 +72,16 @@ def quadro(t, vq):
 
 mudo = saida.with_suffix('.mudo.mp4')
 ff = midia.gravador(mudo, estatico=False)
+NMAX = int(T * FPS)
 n = W * VH * 3; k = 0; ult = None
 while True:
     b = pr.stdout.read(n)
-    if len(b) < n: break
+    if len(b) < n or k >= NMAX: break
     ult = Image.frombytes('RGB', (W, VH), b)
     q = quadro(k / FPS, ult)
     if k == int(1.0 * FPS): q.save(capa)
     ff.stdin.write(q.tobytes()); k += 1
 ff.stdin.close(); ff.wait()
 subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', str(mudo), '-i', str(video), '-map', '0:v', '-map', '1:a',
-                '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', str(saida)], check=True)
+                '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-af', f'afade=t=out:st={T - 0.8:.2f}:d=0.8', '-shortest', str(saida)], check=True)
 print('ok', saida, f'{k / FPS:.1f}s')
