@@ -144,6 +144,7 @@ Dica arquivada em 24/11/2026 a partir de um vídeo de referência de 30 segundos
 - [05/11/2026: animação, ou ação ou texto](registros/2026-11-05-animacao-acao-ou-texto.md)
 - [05/11/2026: linguagem para todos](registros/2026-11-05-linguagem-para-todos.md)
 - [02/11/2026: gancho com caixinha de pergunta (@petjordan)](registros/2026-11-02-gancho-caixinha-de-pergunta.md)
+- [05/12/2026: reel diário até o Natal (@afonsomolina)](registros/2026-12-05-reel-diario-afonsomolina.md) e [plano](reel-diario-ate-natal.md)
 - [02/11/2026: curiosidade genuína (@giportugaldesigner)](registros/2026-11-02-curiosidade-genuina.md)
 
 ## Auditoria das configurações do Instagram

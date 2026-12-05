@@ -536,3 +536,6 @@ Relato sem verificação, vindo de post de venda. Testar formatos e planejar por
 
 ### 045. Selfie com frase curta (referências salvas, 03/12)
 Nos salvos da Simone, os posts de rosto expressivo com uma frase curta em primeira pessoa somam de mil a 73 mil curtidas. A graça vem da autoconfiança com autoironia. Na página, só com frase própria (ou crédito), sem desprezo pelo outro e com o conceito estoico na legenda. Hipótese em teste: foto dos óculos, versões "drama" e "eu ligo". Registro: `registros/2026-12-03-referencias-selfie-com-frase.md`.
+
+### 046. Reel diário com cena do dia a dia (dica externa, 05/12)
+Método de @afonsomolina: 1 reel por dia até o Natal, cena aleatória da criadora com uma dor escrita na tela e música; o conteúdo vai na legenda ("Eu aprendi na dor..."). Muda só a dor. Hipótese em teste, conta dentro do limite de 2 posts por dia. Registro: `registros/2026-12-05-reel-diario-afonsomolina.md`; plano: `reel-diario-ate-natal.md`.
