@@ -1,7 +1,7 @@
 """Reel Senna, uma foto + uma frase (mesmo formato do Senna de 161 mil visualizações: sépia, zoom lento, frase em 2 linhas).
 Contexto: Spa, 1992, Senna parou o carro para socorrer Érik Comas (ver pesquisas/2026-11-28-senna-era-estoico.md).
 Foto: Instituto Ayrton Senna, CC BY 2.0, Wikimedia Commons. Sem áudio: a música entra no Instagram.
-Uso: python3 senna_frase.py saida.mp4 capa.png ["linha 1" "linha 2"] [foto]
+Uso: python3 senna_frase.py saida.mp4 capa.png ["linha 1" "linha 2"] [foto] [crédito]
 """
 import sys, numpy as np
 sys.path.insert(0, '/home/user/Digite-meu-primeiro-projeto/mente-mulher-estoica/videos')
@@ -13,7 +13,7 @@ a = sys.argv[1:]
 saida, capa = Path(a[0]), Path(a[1])
 L1, L2 = (a[2], a[3]) if len(a) > 3 else ('A corrida podia esperar.', 'Uma vida, não.')
 FOTO = Path(a[4]) if len(a) > 4 else Path(__file__).parent.parent / 'posts' / 'fotos_terceiros' / 'senna_instituto.jpg'
-CRED = 'Foto: Instituto Ayrton Senna, CC BY 2.0'
+CRED = a[5] if len(a) > 5 else 'Foto: Instituto Ayrton Senna, CC BY 2.0'
 
 def sepia(im):
     g = ImageOps.autocontrast(im.convert('L'), cutoff=1)
