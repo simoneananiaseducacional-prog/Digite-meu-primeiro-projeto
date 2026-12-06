@@ -105,6 +105,9 @@ ADESIVOS = {
     'bom_dia_calma': [('t', 'mais um dia de trabalho,', gfina(70), BR),
                       ('seg', [('porque ', False), ('a calma', True)], ggrossa(100)),
                       ('t', 'também é força', ggrossa(100), BR)],
+    'bom_dia_domingo': [('t', 'bom dia de domingo,', gfina(70), BR),
+                        ('seg', [('descansar', True), (' sem culpa', False)], ggrossa(100)),
+                        ('t', 'também é sabedoria', ggrossa(100), BR)],
 }
 for nome, itens in ADESIVOS.items():
     montar(itens).save(out / f'{nome}.png')
