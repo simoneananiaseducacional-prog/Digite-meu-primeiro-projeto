@@ -1,8 +1,8 @@
 {"titulo":"SENNA E PROST",
- "cenas":[{"imagem":"posts/fotos_terceiros/senna_1993_martin_lee.jpg (aplicar sépia)","dur":12},{"imagem":"/tmp/claude-0/s/917900966315/scratchpad/senna_prost/senna_instituto_sepia.png","dur":11.5}],
+ "cenas":[{"imagem":"posts/fotos_terceiros/senna_1993_martin_lee.jpg (aplicar sépia)","dur":11.5},{"imagem":"/tmp/claude-0/s/917900966315/scratchpad/senna_prost/senna_instituto_sepia.png","dur":11.5}],
  "versos":[
-  {"t":0,"ate":3.5,"en":"","pt":"Até os grandes erram."},
-  {"t":3.5,"ate":8,"en":"Suzuka, 1990","pt":"Senna bateu em Prost\nde propósito.\nDepois, admitiu."},
-  {"t":8,"ate":12.5,"en":"Adelaide, 1993","pt":"Chamou o maior rival\npara o alto do pódio.\nE o abraçou."},
-  {"t":12.5,"ate":17.5,"en":"","pt":"O ego esconde o erro.\nA grandeza o reconhece."},
-  {"t":17.5,"ate":23.5,"en":"Marco Aurélio, Meditações, 6.21","pt":"Se alguém me mostrar\nque estou errado,\nmudarei com alegria."}]}
+  {"t":0,"ate":4,"en":"","pt":"Por que Senna puxou Prost\npara o degrau mais alto?"},
+  {"t":4,"ate":8,"en":"Suzuka, 1990","pt":"Senna e Prost\nse tocaram na pista."},
+  {"t":8,"ate":13,"en":"Adelaide, 1993","pt":"Na última corrida\ndos dois juntos,\nSenna venceu.\nProst ficou em segundo."},
+  {"t":13,"ate":17.5,"en":"","pt":"No pódio, Senna\npuxou o rival\npara o degrau mais alto."},
+  {"t":17.5,"ate":23,"en":"","pt":"Reconhecer o rival\nnão diminui\na própria vitória."}]}
