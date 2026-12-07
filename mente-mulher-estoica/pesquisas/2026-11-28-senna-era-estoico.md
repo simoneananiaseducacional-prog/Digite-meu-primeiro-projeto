@@ -35,3 +35,9 @@ Confirma o enquadramento, não os fatos biográficos (esses vêm da imprensa, ac
 
 - Reel publicado: só as atitudes (Spa e Instituto) + "ninguém é estoico, a gente está estoico" (escolha da Simone).
 - Suzuka 1990 fica para um post próprio sobre raiva e vingança premeditada (Sêneca, Sobre a ira, 2.4; Vogt 2006; Braicovich 2017), na linha do "Raiva é emoção. Agressão é escolha."
+
+## Adelaide, 1993: a reconciliação (07/12/2026)
+
+- GP da Austrália, 07/11/1993, última corrida de Prost: Senna venceu, Prost foi segundo, e Senna puxou Prost para o degrau mais alto do pódio. Foi o primeiro gesto de paz depois de anos de rivalidade. Senna: "Our attitude on the podium speaks for itself." [Formula 1, Tremayne](https://www.formula1.com/en/latest/article/tremayne-remembering-sennas-final-win-and-his-reconciliation-with-his.H0ueJGAr0vAhMHLMfUNuO); [Motorsport.com](https://www.motorsport.com/f1/news/archive-why-prost-and-sennas-bitter-feud-healed/10605454/); [Goodwood](https://www.goodwood.com/grr/f1/prost-vs-senna-a-friendship-after-bitter-rivalry/)
+- Reel de 07/12: "Em 1990, a vingança. Em 1993, o abraço." Ponte: Marco Aurélio, *Meditações*, 6.6 ("a melhor vingança é não se tornar igual a quem te feriu"); Sêneca, *Sobre a ira*, 2.4.
+- A frase "Tenha humildade para não se colocar acima de ninguém..." que circula atribuída a Senna não tem fonte primária: não usar.
