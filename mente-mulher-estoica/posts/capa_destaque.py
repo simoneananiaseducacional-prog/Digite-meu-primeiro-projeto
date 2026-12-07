@@ -96,3 +96,22 @@ d.ellipse((LX - 55 - r, LY - r, LX - 55 + r, LY + r), outline=B, width=10)
 d.ellipse((LX + 55 - r, LY - r, LX + 55 + r, LY + r), outline=B, width=10)
 im.convert('RGB').save(out / 'destaque-relacoes.png')
 print('ok relacoes')
+
+# SENNA: volante só no contorno (sem capacete nem marca), centro dourado e uma bandeira quadriculada pequena
+im, d = tela()
+vx, vy, r = CX - 40, CY + 40, 250
+d.ellipse((vx - r, vy - r, vx + r, vy + r), outline=B, width=14)
+d.ellipse((vx - r + 40, vy - r + 40, vx + r - 40, vy + r - 40), outline=B + (90,), width=3)
+for ang in (180, 0, 90):
+    a = math.radians(ang)
+    d.line([(vx + 70 * math.cos(a), vy + 70 * math.sin(a)), (vx + (r - 8) * math.cos(a), vy + (r - 8) * math.sin(a))], fill=B, width=12)
+d.ellipse((vx - 70, vy - 70, vx + 70, vy + 70), outline=G, width=10)
+d.ellipse((vx - 22, vy - 22, vx + 22, vy + 22), fill=G)
+fx, fy, q = CX + 120, CY - 290, 34
+d.line([(fx, fy), (fx, fy + 260)], fill=G, width=7)
+for i in range(4):
+    for j in range(3):
+        x0, y0 = fx + 4 + i * q, fy + j * q
+        if (i + j) % 2 == 0: d.rectangle((x0, y0, x0 + q, y0 + q), fill=G)
+        else: d.rectangle((x0, y0, x0 + q, y0 + q), outline=G, width=3)
+im.convert('RGB').save(out / 'destaque-senna.png')
