@@ -63,6 +63,46 @@ Fonte dos seis modelos desta seção: capturas de ianagringa.com enviadas por Sy
 
 > Use a selfie original como referência. Na versão editada, o que mudou foi [por exemplo, o desenho dos dentes ou a altura de um canto da boca]. Recupere esse detalhe observando o contorno dos lábios, quanto dos dentes aparece e as linhas que o sorriso forma nas bochechas. Preserve a luz e o enquadramento que já aprovei.
 
+## Prompts extraídos da captura de @maestroprompts
+
+Fonte: captura enviada por Sy em 7 de dezembro de 2026. O cartão de abertura anuncia uma coleção de 50 prompts, mas a imagem mostra nove prompts completos. A transcrição abaixo preserva os campos editáveis entre colchetes.
+
+### 13. Retrato na hora dourada
+
+> Transforme minha foto em um retrato feito durante a hora dourada em [local]. Preserve meu rosto, cabelo, tom de pele e proporções. Simule sol baixo e quente, com sombras coerentes, realces suaves e cores naturais. Ajuste a perspectiva do fundo e inclua detalhes do local. Evite tons alaranjados demais e mantenha a pele com textura natural.
+
+### 14. Retrato profissional para LinkedIn, site ou marca pessoal
+
+> Crie um retrato profissional para LinkedIn, site ou marca pessoal usando a foto enviada. Preserve meu rosto, cabelo e tom de pele. Enquadre do peito para cima, com câmera na altura dos olhos, expressão natural e luz suave. Use fundo neutro, olhos nítidos e textura realista na pele, com separação sutil entre a pessoa e o fundo.
+
+### 15. Substituição realista de cenário
+
+> Substitua o cenário da foto enviada por [local], mantendo meu rosto, cabelo, roupa e proporções. Ajuste a luz, as sombras, os reflexos e a perspectiva para que eu pareça integrado ao novo ambiente. Cuide do contorno do cabelo e do contato com o chão. Mantenha a textura natural da pele e use um desfoque de fundo coerente com a distância.
+
+### 16. Restauração de foto antiga
+
+> Restaure a foto antiga que enviei e dê a ela a nitidez de um retrato atual. Preserve a identidade, a expressão e os traços originais. Reduza riscos, manchas e ruído, ajuste a exposição e recupere detalhes que ainda estão visíveis. Mantenha a textura da pele, o fundo e o enquadramento. Evite reconstruir feições que a foto não mostra com clareza.
+
+### 17. Editorial de moda
+
+> Use minha foto como base para um editorial de moda. Preserve meu rosto, cabelo e tom de pele. Vista-me com [roupa ou estilo] e proponha uma pose elegante. Use luz de estúdio, sombras controladas e textura natural na pele e no tecido. Deixe espaço livre na composição para uma eventual manchete. Entregue só o retrato, sem tipografia ou logotipos.
+
+### 18. Retrato de viagem
+
+> Recrie a foto que enviei como um retrato de viagem em [destino]. Mantenha meu rosto e meus traços reconhecíveis. Ajuste a direção da luz, as sombras, a perspectiva e a roupa ao clima do local. Enquadre a cena de modo que o destino apareça com clareza. Use cores naturais, detalhes do entorno e um desfoque discreto para destacar a pessoa sem apagar o cenário.
+
+### 19. Editorial de estilo de vida em local de luxo
+
+> Transforme minha foto em um retrato editorial de estilo de vida. Coloque-me em [local de luxo], usando [roupa], com uma pose natural. Preserve minhas feições e meu tom de pele. Use iluminação suave, detalhes realistas no ambiente, desfoque discreto e cores bem equilibradas. Passe a sensação de uma produção sofisticada, com pele natural e retoque leve.
+
+### 20. Retrato cinematográfico
+
+> Use minha foto como referência e crie um retrato cinematográfico em [cena]. Preserve minhas feições e meu tom de pele. Trabalhe com luz dramática de origem visível, sombras naturais e fundo levemente desfocado. Use uma paleta que combine com a cena, roupas com textura e enquadramento de filme, mantendo o aspecto de uma fotografia real.
+
+### 21. Retrato profissional com câmera DSLR
+
+> Transforme a foto que enviei em um retrato profissional feito com câmera DSLR. Preserve meu rosto, minhas proporções faciais, meu tom de pele e meu cabelo. Coloque-me em [local], com luz coerente com o ambiente, textura natural da pele e foco nítido nos olhos. Use desfoque suave no fundo, perspectiva de lente realista e composição de retrato. Evite suavizar demais a pele.
+
 ## Como conferir o resultado
 
 Compare a primeira edição com a selfie antes de usá-la para criar outras versões. Observe a linha do cabelo, a distância entre os olhos, o desenho do sorriso e as marcas da pele. Para corrigir, indique uma diferença por vez. Na mesma conversa, identifique a selfie como referência do rosto e o retrato aprovado como referência do estilo. Se mudar de conversa, anexe os dois novamente.
