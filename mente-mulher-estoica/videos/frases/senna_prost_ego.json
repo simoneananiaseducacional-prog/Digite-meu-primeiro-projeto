@@ -1,8 +1,1 @@
-{"titulo":"SENNA E PROST",
- "cenas":[{"imagem":"posts/fotos_terceiros/senna_1993_martin_lee.jpg (aplicar sépia)","dur":11.5},{"imagem":"/tmp/claude-0/s/917900966315/scratchpad/senna_prost/senna_instituto_sepia.png","dur":11.5}],
- "versos":[
-  {"t":0,"ate":4,"en":"","pt":"Por que Senna puxou Prost\npara o degrau mais alto?"},
-  {"t":4,"ate":8,"en":"Suzuka, 1990","pt":"Senna e Prost\nse tocaram na pista."},
-  {"t":8,"ate":13,"en":"Adelaide, 1993","pt":"Na última corrida\ndos dois juntos,\nSenna venceu.\nProst ficou em segundo."},
-  {"t":13,"ate":17.5,"en":"","pt":"No pódio, Senna\npuxou o rival\npara o degrau mais alto."},
-  {"t":17.5,"ate":23,"en":"","pt":"Reconhecer o rival\nnão diminui\na própria vitória."}]}
+{"titulo": "SENNA E PROST", "cenas": [{"imagem": "posts/fotos_terceiros/senna_1993_martin_lee.jpg (aplicar sépia)", "dur": 11.5}, {"imagem": "/tmp/claude-0/s/917900966315/scratchpad/senna_prost/senna_instituto_sepia.png", "dur": 7.0}], "versos": [{"t": 0, "ate": 4, "en": "", "pt": "Por que Senna puxou Prost\npara o degrau mais alto?"}, {"t": 4, "ate": 8, "en": "Suzuka, 1990", "pt": "Senna e Prost\nse tocaram na pista."}, {"t": 8, "ate": 13, "en": "Adelaide, 1993", "pt": "Na última corrida\ndos dois juntos,\nSenna venceu.\nProst ficou em segundo."}, {"t": 13, "ate": 18.5, "en": "", "pt": "No pódio, Senna\npuxou o rival\npara o degrau mais alto."}]}
