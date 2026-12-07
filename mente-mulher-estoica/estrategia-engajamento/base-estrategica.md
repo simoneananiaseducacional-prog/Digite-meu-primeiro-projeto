@@ -539,3 +539,6 @@ Nos salvos da Simone, os posts de rosto expressivo com uma frase curta em primei
 
 ### 046. Reel diário com cena do dia a dia (dica externa, 05/12)
 Método de @afonsomolina: 1 reel por dia até o Natal, cena aleatória da criadora com uma dor escrita na tela e música; o conteúdo vai na legenda ("Eu aprendi na dor..."). Muda só a dor. Hipótese em teste, conta dentro do limite de 2 posts por dia. Registro: `registros/2026-12-05-reel-diario-afonsomolina.md`; plano: `reel-diario-ate-natal.md`.
+
+### 047. Resposta padrão a quem reposta story (ideia da Simone, 07/12)
+Todo repost recebe a mesma mensagem salva: "Obrigada pelo repost 🤍 Fica com a gente, toda manhã tem uma reflexão nova." Primeira resposta gerou retorno no mesmo dia. Em teste. [Registro](registros/2026-12-07-resposta-padrao-repost.md)
