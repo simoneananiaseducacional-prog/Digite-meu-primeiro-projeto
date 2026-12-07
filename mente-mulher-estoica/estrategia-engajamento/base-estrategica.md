@@ -542,3 +542,6 @@ Método de @afonsomolina: 1 reel por dia até o Natal, cena aleatória da criado
 
 ### 047. Resposta padrão a quem reposta story (ideia da Simone, 07/12)
 Todo repost recebe a mesma mensagem salva: "Obrigada pelo repost 🤍 Fica por aqui comigo, sempre tem uma reflexão nova." Primeira resposta gerou retorno no mesmo dia. Em teste. [Registro](registros/2026-12-07-resposta-padrao-repost.md)
+
+### 048. Instagram na TV e vídeos longos (notícia verificada, 07/12)
+"Features" (até 90 min, horizontal) e Instagram para TV estão em teste fora do Brasil; Reels verticais continuam. Não explica a queda dos Reels de teste. Manter vídeos curtos e testar narrativos de 30 a 60 s com medição. [Registro](registros/2026-12-07-instagram-tv-e-videos-longos.md)
