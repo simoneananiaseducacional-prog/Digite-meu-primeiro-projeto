@@ -147,6 +147,7 @@ Dica arquivada em 24/11/2026 a partir de um vídeo de referência de 30 segundos
 - [05/12/2026: reel diário até o Natal (@afonsomolina)](registros/2026-12-05-reel-diario-afonsomolina.md) e [plano](reel-diario-ate-natal.md)
 - [07/12/2026: resposta padrão a quem reposta story](registros/2026-12-07-resposta-padrao-repost.md)
 - [07/12/2026: Instagram na TV e vídeos longos](registros/2026-12-07-instagram-tv-e-videos-longos.md)
+- [08/12/2026: fila de reels que deram certo](registros/2026-12-08-fila-reels-que-deram-certo.md)
 - [02/11/2026: curiosidade genuína (@giportugaldesigner)](registros/2026-11-02-curiosidade-genuina.md)
 
 ## Auditoria das configurações do Instagram

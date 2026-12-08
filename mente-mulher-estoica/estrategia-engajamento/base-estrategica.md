@@ -545,3 +545,6 @@ Todo repost recebe a mesma mensagem salva: "Obrigada pelo repost 🤍 Fica por a
 
 ### 048. Instagram na TV e vídeos longos (notícia verificada, 07/12)
 "Features" (até 90 min, horizontal) e Instagram para TV estão em teste fora do Brasil; Reels verticais continuam. Não explica a queda dos Reels de teste. Manter vídeos curtos e testar narrativos de 30 a 60 s com medição. [Registro](registros/2026-12-07-instagram-tv-e-videos-longos.md)
+
+### 049. Repetir formatos que já deram certo (ideia da Simone, 08/12)
+Dois reels antigos com envios e salvos altos: cena com rosto humano + frase curta destacada (11,3 mil) e pegadas douradas com citação de Sêneca (65,3 mil, 882 envios). Fila: primeiro o formato do rosto (com vídeo livre de direitos), depois o das pegadas com variação. [Registro](registros/2026-12-08-fila-reels-que-deram-certo.md)
