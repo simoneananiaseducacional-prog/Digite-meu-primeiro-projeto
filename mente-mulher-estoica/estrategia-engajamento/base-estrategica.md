@@ -548,3 +548,6 @@ Todo repost recebe a mesma mensagem salva: "Obrigada pelo repost 🤍 Fica por a
 
 ### 049. Repetir formatos que já deram certo (ideia da Simone, 08/12)
 Dois reels antigos com envios e salvos altos: cena com rosto humano + frase curta destacada (11,3 mil) e pegadas douradas com citação de Sêneca (65,3 mil, 882 envios). Fila: primeiro o formato do rosto (com vídeo livre de direitos), depois o das pegadas com variação. [Registro](registros/2026-12-08-fila-reels-que-deram-certo.md)
+
+### 050. Reel "aula" no quadro branco (ideia da Simone, 08/12)
+Fundo branco, canetas coloridas, desenho surgindo aos poucos como professora no quadro, uma ideia só. Alternativa aos mapas escuros, que estão com alcance baixo. Primeiro teste: dicotomia do controle (Epicteto, Manual, 1). Formato inspirado em @intervalocriativo. [Registro](registros/2026-12-08-reel-aula-quadro-branco.md)
