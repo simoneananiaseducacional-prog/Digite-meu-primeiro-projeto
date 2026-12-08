@@ -43,3 +43,10 @@ Confirma o enquadramento, não os fatos biográficos (esses vêm da imprensa, ac
 - A frase "Tenha humildade para não se colocar acima de ninguém..." que circula atribuída a Senna não tem fonte primária: não usar.
 - Versão final (decisão da Simone): o foco é reconhecer o erro e o ego, não a vingança. Roteiro em `videos/frases/senna_prost_ego.json`. Fecho: Marco Aurélio, *Meditações*, 6.21 ("se alguém me mostrar que não penso ou ajo bem, mudarei com alegria"). Cuidado: em 1991 Senna admitiu que a batida foi deliberada, mas não pediu desculpas. Escrever "admitiu", nunca "se arrependeu".
 - Versão publicada (07/12): sem julgamento na tela. "Senna e Prost se tocaram na pista" (Suzuka) e fecho autoral "Reconhecer o rival não diminui a própria vitória". Gancho: "Por que Senna puxou Prost para o degrau mais alto?". Motivo: fãs do Senna reagem mal a crítica.
+
+## Consensus, 08/12/2026 (busca da Simone após comentários no reel)
+- O acervo acadêmico não descreve o pódio de Adelaide 1993; o registro está na imprensa esportiva (Tremayne, F1). Ausência em artigo científico não é desmentido.
+- A mídia construiu Senna como "piloto invencível" e modelo de brasilidade; os textos sobre ele operam mais pelo imaginário que pela exatidão. De Deus Leite, J. (2010). Discursivizações sobre Ayrton Senna e certa representação de brasilidade. UFU.
+- Rivalidades documentadas; três dias de luto nacional em 1994. Shah, V. (2016). Ayrton Senna: The Legacy of a Global Racing Icon. University Press of Mississippi. https://doi.org/10.14325/mississippi/9781496809889.003.0013
+- Redes transformam fãs em comentaristas da F1. Boyle, R., & Haynes, R. (2024). Streaming the Formula 1 Rivalry. Peter Lang. https://doi.org/10.3726/b21634
+- Uso na página: fato com fonte na tela; empatia e reflexão como leitura em primeira pessoa (legenda e respostas).
