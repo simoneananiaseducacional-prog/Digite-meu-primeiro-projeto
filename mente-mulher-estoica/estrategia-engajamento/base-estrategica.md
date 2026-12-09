@@ -561,3 +561,6 @@ Campo Nome com palavras de busca (ex.: estoicismo, emoções), e bio em três li
 ### 053. Queda de crescimento: volume alto e poucos envios (check-up de 09/12)
 De 115 a 217 seguidores por dia (fim de novembro) para 19 em 08/12. Foram 49 posts em 8 dias (até 9 por dia) e os envios e salvamentos caíram 3 vezes. Plano de 7 dias: 2 posts por dia (1 história real + 1 relacional), sem repetições, Stories diários e Collab. Medir em 16/12. [Registro](registros/2026-12-09-checkup-queda.md)
 - **Decisão após teste:**
+
+### 054. Série "Estátuas reais" (ideia da Simone, 09/12)
+Foto de estátua real (domínio público, com crédito), fundo liso nos tons da estátua e uma frase curta, simples, que toca numa dor comum, com fonte exata. A beleza atrai, mas o texto precisa ser entendido por qualquer pessoa na primeira leitura. [Registro](registros/2026-12-09-serie-estatuas-reais.md)
