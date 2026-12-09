@@ -551,3 +551,6 @@ Dois reels antigos com envios e salvos altos: cena com rosto humano + frase curt
 
 ### 050. Reel "aula" no quadro branco (ideia da Simone, 08/12)
 Fundo branco, canetas coloridas, desenho surgindo aos poucos como professora no quadro, uma ideia só. Alternativa aos mapas escuros, que estão com alcance baixo. Primeiro teste: dicotomia do controle (Epicteto, Manual, 1). Formato inspirado em @intervalocriativo. [Registro](registros/2026-12-08-reel-aula-quadro-branco.md)
+
+### 051. Bio com nome pesquisável (dica de @lucasviraliza, 09/12)
+Campo Nome com palavras de busca (ex.: estoicismo, emoções), e bio em três linhas: transformação, autoridade real, chamada para o link. Autoridade sem título que a Simone não tem (nunca "psicóloga"). Hipótese em teste. [Registro](registros/2026-12-09-prompt-bio-lucasviraliza.md)
