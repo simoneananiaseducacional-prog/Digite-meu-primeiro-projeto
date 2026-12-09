@@ -1,6 +1,6 @@
 {"fundo": [22, 30, 28], "creme": [236, 230, 218], "cinza": [150, 156, 150],
  "credito_foto": "Foto: Jean-Pol Grandmont, CC BY-SA 3.0, via Wikimedia Commons",
- "capa": ["Ele não queria ser lembrado.", "O tempo guardou a estátua dele."],
+ "capa": ["Ele não queria", "ser lembrado.", "", "O tempo guardou", "a estátua dele."],
  "laminas": [
   {"texto": ["Marco Aurélio foi imperador", "de Roma de 161 a 180 d.C.", "", "Tinha poder para exigir", "que todos o admirassem."]},
   {"texto": ["Mas, à noite, escrevia", "lembretes só para si mesmo.", "", "Um deles dizia:"]},

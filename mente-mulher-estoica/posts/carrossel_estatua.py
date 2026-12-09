@@ -3,7 +3,7 @@ Capa com a foto da estátua (licença livre, crédito obrigatório) sobre fundo 
 demais lâminas só com texto, frases curtas e fonte exata.
 
     python3 carrossel_estatua.py roteiro.json pasta_saida [foto.jpg]
-Sem foto, a capa sai com um espaço marcado "FOTO" (para conferir o layout).
+Sem foto, a capa sai só com tipografia (sem crédito de foto).
 """
 import sys, json
 from pathlib import Path
@@ -27,7 +27,16 @@ def bloco(d, linhas, y, f, cor, centro=True):
 def rodape(d, c, k, n):
     d.text((W // 2, H - 70), f"@mente_mulher_estoica   {k}/{n}", font=ebg('Regular', 30), fill=tuple(c['cinza']), anchor='ms')
 
+def capa_texto(c):
+    """Capa só com tipografia, quando não há foto livre disponível."""
+    im, d = fundo(c)
+    d.text((W // 2, 300), 'MARCO AURÉLIO', font=ebg('Medium', 44), fill=estilo.DOURADO, anchor='ma')
+    d.line((W // 2 - 90, 380, W // 2 + 90, 380), fill=estilo.DOURADO, width=2)
+    bloco(d, c['capa'], 520, ebg('Medium', 78), tuple(c['creme']))
+    return im
+
 def capa(c, foto):
+    if not foto: return capa_texto(c)
     im, d = fundo(c)
     area = (90, 90, W - 90, 900)
     if foto:
