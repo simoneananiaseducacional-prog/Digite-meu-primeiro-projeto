@@ -85,3 +85,12 @@ Não inventar citações, não atribuir “movimento solidário” a Sêneca ou 
 - Vídeo de origem relatado pela autora: https://youtu.be/B0l6dCIIfCE (transcrição integral não verificada).
 
 **Síntese editorial:** O conhecimento não precisa terminar em quem o adquire. Compartilhá-lo de maneira responsável é uma forma de solidariedade.
+
+## 8. Atualização (Simone, 09/12/2026): o conceito central é EMPATIA SOLIDÁRIA
+
+Conferido por Simone nas legendas da aula (vídeo `20261209-2113-58.4083709.mp4`, de 4min40s a 6min), na aula do professor Raul sobre os cinco pilares da inteligência emocional de Daniel Goleman. Três níveis:
+- **Empatia cognitiva:** compreender o que o outro sente.
+- **Empatia emocional:** sentir ou compartilhar, de alguma forma, a emoção do outro.
+- **Empatia solidária:** ir além, mobilizando-se para contribuir. Expressões da aula: "Eu entro no estado de solidariedade", "Eu faço algo por isso, eu me movo", "Para contribuir em alguma coisa", "É um estado de serviço". Ele a diferencia de pena.
+
+**Movimento solidário** é a ação que nasce da empatia solidária. Estado de serviço não é submissão, obrigação ou dependência emocional: é a disposição consciente de oferecer o que se tem (tempo, conhecimento, habilidades, escuta, recursos), respeitando os próprios limites e a autonomia do outro. Serenidade não é indiferença; autonomia não é individualismo.
