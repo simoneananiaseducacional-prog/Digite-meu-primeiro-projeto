@@ -18,6 +18,8 @@ Nenhuma dessas imagens é usada: são fotos de outras pessoas.
 4. **Fonte exata.** Obra, livro e seção. Os fatos sobre a estátua só entram com referência conferida (museu ou fonte oficial).
 5. **Tamanho.** Feed 4:5, ou Story e Reels 9:16 para testar antes.
 
+**Linguagem neutra (Simone, 09/12):** o público tem homens, mulheres, pessoas LGBT. Nada de "aplaudida", "você mesma": usar formas que servem a todos ("do aplauso de todos", "com quem você é").
+
 ## Fila sugerida
 | # | Estátua | Frase-base | Fonte |
 |---|---|---|---|
