@@ -150,6 +150,7 @@ Dica arquivada em 24/11/2026 a partir de um vídeo de referência de 30 segundos
 - [08/12/2026: fila de reels que deram certo](registros/2026-12-08-fila-reels-que-deram-certo.md)
 - [08/12/2026: reel "aula" no quadro branco](registros/2026-12-08-reel-aula-quadro-branco.md)
 - [09/12/2026: prompt para revisar a bio](registros/2026-12-09-prompt-bio-lucasviraliza.md)
+- [09/12/2026: post padrão (moldura dourada) e consulta antes de criar](registros/2026-12-09-post-padrao-e-consulta.md)
 - [02/11/2026: curiosidade genuína (@giportugaldesigner)](registros/2026-11-02-curiosidade-genuina.md)
 
 ## Auditoria das configurações do Instagram

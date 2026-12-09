@@ -554,3 +554,6 @@ Fundo branco, canetas coloridas, desenho surgindo aos poucos como professora no 
 
 ### 051. Bio com nome pesquisável (dica de @lucasviraliza, 09/12)
 Campo Nome com palavras de busca (ex.: estoicismo, emoções), e bio em três linhas: transformação, autoridade real, chamada para o link. Autoridade sem título que a Simone não tem (nunca "psicóloga"). Hipótese em teste. [Registro](registros/2026-12-09-prompt-bio-lucasviraliza.md)
+
+### 052. Post padrão = moldura dourada com foto em círculo (Simone, 09/12)
+"Post padrão" é o card com foto em círculo de aro dourado, nome em serifa e frase dentro de caixa de borda dourada (`posts/post_padrao.py`). Não é o card tweet. Antes de qualquer pedido: consultar a pasta de engajamento no GitHub, o Drive (pós, materiais e certificados) e o Asana. [Registro](registros/2026-12-09-post-padrao-e-consulta.md)
