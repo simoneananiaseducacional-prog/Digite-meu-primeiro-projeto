@@ -2,13 +2,15 @@
 A versão anterior teve boas visualizações, mas cortava palavras nas bordas. Aqui todo texto passa por
 quebrar_linhas com margem fixa e há checagem de largura (assert).
 Fontes: Platão, Apologia, 38a (a vida sem exame); Epicteto, Manual, 51 (até quando adiar o melhor de si). Paráfrases.
-Sem áudio (música escolhida no Instagram). Uso: python3 mapa_conhecer_se.py saida.mp4 [t ...para prévias png]
+Duração final 42 s (o roteiro de 28 s esticado 1,5x para dar tempo de ler). Sem áudio (música escolhida no Instagram). Uso: python3 mapa_conhecer_se.py saida.mp4 [t ...para prévias png]
 """
 import sys, math, numpy as np
 sys.path.insert(0, '/home/user/Digite-meu-primeiro-projeto/mente-mulher-estoica/videos')
 import estilo, midia
 from PIL import Image, ImageDraw
-W, H, FPS, T = 1080, 1920, 30, 28.0
+W, H, FPS = 1080, 1920, 30
+T = 28.0            # tempo do roteiro
+LENTO = 1.5         # Simone, 09/12: 28 s ficou rápido demais para ler; o vídeo final tem 42 s
 FUNDO, BR, CZ, G = (10, 10, 14), (236, 232, 224), (150, 148, 145), estilo.DOURADO
 MARG = 120
 def cl(x): return max(0.0, min(1.0, x))
@@ -60,6 +62,7 @@ def boneco(d, x, yb, passo, cor=BR):
 
 f_rot, f_top, f_pe = estilo.playfair(40, True), estilo.sem_serifa(28, 500), estilo.sem_serifa(28, 400)
 def quadro(t):
+    t = t / LENTO
     im = Image.new('RGBA', (W, H), FUNDO + (255,)); d = ImageDraw.Draw(im)
     estilo.texto_espacado(d, (W / 2, 150), 'MENTE MULHER ESTOICA', f_top, CZ, 4)
     for (a, b, *_), lay in zip(FRASES, CAMADAS):
@@ -94,8 +97,8 @@ def quadro(t):
 
 if __name__ == '__main__':
     if len(sys.argv) > 2:
-        for tt in sys.argv[2:]: Image.fromarray(quadro(float(tt))).save(f'/tmp/claude-0/s/917900966315/scratchpad/mapa_refazer/q_{tt}.png')
+        for tt in sys.argv[2:]: Image.fromarray(quadro(float(tt) * LENTO)).save(f'/tmp/claude-0/s/917900966315/scratchpad/mapa_refazer/q_{tt}.png')
         sys.exit()
     g = midia.gravador(sys.argv[1], estatico=False)
-    for i in range(int(T * FPS)): g.stdin.write(quadro(i / FPS).tobytes())
+    for i in range(int(T * LENTO * FPS)): g.stdin.write(quadro(i / FPS).tobytes())
     g.stdin.close(); g.wait()
