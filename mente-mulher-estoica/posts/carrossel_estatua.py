@@ -39,6 +39,13 @@ def capa(c, foto):
     if not foto: return capa_texto(c)
     im, d = fundo(c)
     area = (90, 90, W - 90, 900)
+    fi = Image.open(foto)
+    if fi.mode == 'RGBA':   # estátua recortada: solta sobre o fundo, sem moldura
+        fi.thumbnail((W - 140, 860), Image.LANCZOS)
+        im.paste(fi, ((W - fi.width) // 2, 900 - fi.height), fi)
+        bloco(d, c['capa_foto'], 950, ebg('Medium', 62), tuple(c['creme']))
+        d.text((W // 2, H - 120), c['credito_foto'], font=ebg('Italic', 26), fill=tuple(c['cinza']), anchor='ms')
+        return im
     if foto:
         f = ImageOps.fit(Image.open(foto).convert('RGB'), (area[2] - area[0], area[3] - area[1]), Image.LANCZOS, centering=(0.5, 0.35))
         im.paste(f, area[:2])
