@@ -153,6 +153,7 @@ Dica arquivada em 24/11/2026 a partir de um vídeo de referência de 30 segundos
 - [09/12/2026: post padrão (moldura dourada) e consulta antes de criar](registros/2026-12-09-post-padrao-e-consulta.md)
 - [09/12/2026: check-up da queda de crescimento](registros/2026-12-09-checkup-queda.md)
 - [09/12/2026: série "Estátuas reais"](registros/2026-12-09-serie-estatuas-reais.md)
+- [10/12/2026: carrossel editorial](registros/2026-12-10-carrossel-editorial.md)
 - [02/11/2026: curiosidade genuína (@giportugaldesigner)](registros/2026-11-02-curiosidade-genuina.md)
 
 ## Auditoria das configurações do Instagram

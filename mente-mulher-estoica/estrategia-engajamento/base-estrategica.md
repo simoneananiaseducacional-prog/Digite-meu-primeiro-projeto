@@ -564,3 +564,7 @@ De 115 a 217 seguidores por dia (fim de novembro) para 19 em 08/12. Foram 49 pos
 
 ### 054. Série "Estátuas reais" (ideia da Simone, 09/12)
 Foto de estátua real (domínio público, com crédito), fundo liso nos tons da estátua e uma frase curta, simples, que toca numa dor comum, com fonte exata. A beleza atrai, mas o texto precisa ser entendido por qualquer pessoa na primeira leitura. [Registro](registros/2026-12-09-serie-estatuas-reais.md)
+
+### 055. Carrossel editorial, não só texto (Simone, 10/12)
+Carrossel com cara de marca pessoal: foto da própria Simone em P&B, tipografia que mistura fino, negrito e itálico, card de notas, linha em L e etiquetas no rodapé. Alternar slides de foto, claros e escuros. Texto em fundo liso sozinho fica pobre. [Registro](registros/2026-12-10-carrossel-editorial.md)
+- **Decisão após teste:**
