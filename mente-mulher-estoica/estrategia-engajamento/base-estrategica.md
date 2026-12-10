@@ -568,3 +568,6 @@ Foto de estátua real (domínio público, com crédito), fundo liso nos tons da 
 ### 055. Carrossel editorial, não só texto (Simone, 10/12)
 Carrossel com cara de marca pessoal: foto da própria Simone em P&B, tipografia que mistura fino, negrito e itálico, card de notas, linha em L e etiquetas no rodapé. Alternar slides de foto, claros e escuros. Texto em fundo liso sozinho fica pobre. [Registro](registros/2026-12-10-carrossel-editorial.md)
 - **Decisão após teste:**
+
+### 056. Design de referência em tudo (Simone, 10/12)
+Fundo com textura (dourado granulado ou foto clara desfocada), serifada grande com sem serifa fina, palavras-chave em negrito ou itálico, linha em L, listas em caixas de contorno fino, foto em moldura com sombra, faixa lateral "arraste para o lado", assinatura espaçada no rodapé e último slide com pedido de comentário. Vale para post, capa e vídeo com texto. Referências: @beladuque.design, @larissacamposmkt, Lorena Diana (@joaovictor.growth e @entrenos_studio_). [Registro](registros/2026-12-10-referencias-design.md)
