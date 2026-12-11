@@ -106,3 +106,26 @@ esforço para validar, e o protótipo em `prototipo/index.html` já mostra o vis
 - Textos falam só com mulheres ("calada", "pronta", "filha, mãe", "defeito feminino"). Revisar para o público misto, mantendo Musônio Rufo como origem histórica.
 - Referências científicas: espaço reservado vazio. Preencher com estudos verificados antes de publicar.
 - Cortar travessões dos textos.
+
+## Concorrentes (lista colada pela Simone em 11/12/2026, resultado de busca do Google com IA, não verificado)
+
+| App | O que oferece |
+|---|---|
+| Stoic (getstoic.com) | Diário guiado com IA, saúde mental, iOS e web. Em inglês |
+| Roots | Lição de filosofia de 2 a 3 min por dia, vários pensadores |
+| Stoicus | Frases e exercícios, Android |
+| Memento Mori: Caminho Estoico | Diário, metas, citações, chatbot com estoicos (4,6, 1.635 avaliações) |
+| Estoicismo: Frases e Sabedoria | Frase do dia, widgets, quizzes, IA (4,4, 8.744 avaliações) |
+| Estoicismo (App Store) | Áudios e reflexões diárias |
+
+**O que todos já fazem:** frase do dia, diário, citações. Isso não diferencia.
+
+**Diferencial possível do nosso app:**
+1. Autoria e voz da Simone (educadora, desenvolvimento humano), não banco de frases genérico.
+2. Fonte verificada em cada citação e a parte "o que isto não significa" (contra estoicismo como repressão).
+3. Trilhas temáticas sobre relações, limites, impulso e reconstrução, ligadas aos temas que mais engajam no Instagram.
+4. Comunidade que já existe: a página e o grupo levam as primeiras assinantes.
+5. Em português, pensado para o Brasil.
+
+**O que não copiar:** chatbot que "fala como Marco Aurélio" (risco de inventar citação), quiz raso.
+**Próximo passo:** baixar 2 deles (Memento Mori e Estoicismo: Frases e Sabedoria) e anotar o que irrita e o que prende.
