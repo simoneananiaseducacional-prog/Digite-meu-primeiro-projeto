@@ -129,3 +129,27 @@ esforço para validar, e o protótipo em `prototipo/index.html` já mostra o vis
 
 **O que não copiar:** chatbot que "fala como Marco Aurélio" (risco de inventar citação), quiz raso.
 **Próximo passo:** baixar 2 deles (Memento Mori e Estoicismo: Frases e Sabedoria) e anotar o que irrita e o que prende.
+
+## Ideia da Simone (11/12/2026): registros do dia + relatório da noite
+
+Base estoica: o exame da noite de Sêneca (De Ira, livro III, 36): ao fim do dia, perguntar que mal curei hoje, a que vício resisti, em que estou melhor.
+
+**Durante o dia (registro rápido, 1 toque + frase curta opcional)**
+- Pausei antes de reagir
+- Separei o que depende de mim do que não depende
+- Mantive um limite
+- Descrevi o fato sem julgamento
+- Agi pelo impulso (sem culpa: é dado, não nota)
+- Gratidão / algo bom
+
+**Na hora escolhida pela pessoa (ex.: 21 h): relatório do dia**
+- Quantos registros de cada tipo e em que horário.
+- O que se repetiu na semana (ex.: impulso sempre à noite).
+- As 3 perguntas de Sêneca, com espaço para responder.
+- Uma frase de fecho com fonte.
+- Sem pontuação, sem ranking, sem "você falhou".
+
+**Decisões técnicas sugeridas**
+- Relatório montado por regras simples, sem IA no início: mais barato e o diário não sai da conta da pessoa.
+- Lembrete da noite: notificação só depois de publicar como app instalável (PWA).
+- Recurso pago (premium) depois dos 7 dias grátis.
