@@ -176,3 +176,10 @@ Crédito: ideia observada em @duelos_filosoficos. Não copiar textos nem visual.
 - Conferido no código: a Biblioteca pública não lê a tabela de livros. Só o painel da autora (admin) usa "books". Ebook cadastrado não aparece para o público.
 - Cuidado: o livro é cadastrado com um link de arquivo (file_url). Se for link aberto, quem tiver o link baixa o ebook pago sem assinar. Guardar os ebooks em armazenamento privado e liberar só para assinantes.
 - Primeiro teste antes de subir o acervo: cadastrar 1 ebook no painel, ver na Biblioteca e abrir no celular.
+
+## Pedido enviado ao Lovable (11/12/2026)
+Itens 1 e 4 da lista única (`app-pendencias.md`), juntos porque mexem em quem acessa o quê:
+1. Assinatura: a pessoa só altera "lista de espera"; plano e status só por admin ou pagamento.
+2. Conteúdo premium protegido no banco (não só na tela).
+3. E-books na Biblioteca, com arquivo em armazenamento privado e link temporário.
+Em paralelo: Simone revisa o livro. Teste do caminho completo com o Diário de 30 dias.
