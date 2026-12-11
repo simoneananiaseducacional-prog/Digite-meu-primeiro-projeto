@@ -183,3 +183,11 @@ Itens 1 e 4 da lista única (`app-pendencias.md`), juntos porque mexem em quem a
 2. Conteúdo premium protegido no banco (não só na tela).
 3. E-books na Biblioteca, com arquivo em armazenamento privado e link temporário.
 Em paralelo: Simone revisa o livro. Teste do caminho completo com o Diário de 30 dias.
+
+## Conferência do Lovable (11/12/2026, noite)
+- Outro assistente (ChatGPT) já tinha pedido ao Lovable um reforço de segurança. Resultado: arquivo `docs/phase1-hardening.sql`, **ainda não aplicado** porque o Lovable Cloud (banco) está pausado.
+- O que esse arquivo resolve: a pessoa não consegue mais se dar plano pago (trigger que bloqueia mudança de plano para quem não é admin). Diário, favoritos e progresso seguem só da dona.
+- O que ele **não** resolve: conteúdo premium continua aberto (leituras e dias de trilha publicados são lidos sem checar assinatura); livro premium não aparece para assinante (só livros "compartilháveis"); não há armazenamento privado para os ebooks.
+- O pedido do Claude (bloqueio premium + ebooks em armazenamento privado) está na fila, posição 1, com a fila pausada.
+- Para andar: Simone reativa o Lovable Cloud e libera a fila no editor.
+- Manuscrito do livro: PDF de 22 páginas gerado no ChatGPT ("Ebook_Mente_Mulher_Estoica_Manuscrito.pdf"). O link "sandbox:" só abre lá; precisa ser baixado e anexado aqui.
