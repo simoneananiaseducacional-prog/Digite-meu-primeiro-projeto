@@ -170,3 +170,9 @@ Base estoica: o exame da noite de Sêneca (De Ira, livro III, 36): ao fim do dia
 
 Diferença que fica nossa: trilhas de 21 dias, diário com exame da noite, "o que isto não significa" e a voz autoral da Simone. Eles são enciclopédia; o nosso é prática.
 Crédito: ideia observada em @duelos_filosoficos. Não copiar textos nem visual.
+
+## Confirmado em 11/12/2026
+- O app que a Simone está criando é este mesmo (Lovable "Mente Estoica Mulher", b085929e). A outra análise colada por ela confere com a minha.
+- Conferido no código: a Biblioteca pública não lê a tabela de livros. Só o painel da autora (admin) usa "books". Ebook cadastrado não aparece para o público.
+- Cuidado: o livro é cadastrado com um link de arquivo (file_url). Se for link aberto, quem tiver o link baixa o ebook pago sem assinar. Guardar os ebooks em armazenamento privado e liberar só para assinantes.
+- Primeiro teste antes de subir o acervo: cadastrar 1 ebook no painel, ver na Biblioteca e abrir no celular.
