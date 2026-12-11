@@ -24,6 +24,18 @@
 
 
 
+## Referências salvas: selfie com frase — 03/12/2026
+
+- [Selfie com frase curta em primeira pessoa](registros/2026-12-03-referencias-selfie-com-frase.md): de mil a 73 mil curtidas nos prints; autoironia funciona melhor que desprezo; só frase própria; teste com a foto dos óculos.
+
+## Dica externa: cinco hábitos de crescimento — 03/12/2026
+
+- [Cinco hábitos de @paulodygital](registros/2026-12-03-cinco-habitos-paulodygital.md): relato sem verificação; interação diária com o nicho em teste; resposta aos comentários na primeira hora; nove posts por dia no feed não adotado.
+
+## Check-up do perfil — 03/12/2026
+
+- [Check-up Windsor de 23/11 a 03/12](registros/2026-12-03-checkup-windsor.md): 73 posts, 88% do alcance em um único Reels; cena ou fala no primeiro quadro e citação exata lideram; repostagens, textos abstratos e posts de identidade rendem menos. Recomendações em teste, com revisão em 10/12.
+
 ## Balanço semanal e decisão editorial — 30/11/2026
 
 - [Resultados Windsor e decisão de refinamento](registros/2026-11-30-balanco-semanal-windsor-e-decisao-editorial.md): 936 novos seguidores em seis dias, mediana de alcance de 294; comparação entre formatos ainda pendente. **Refinar, sem ampliar o volume por enquanto.** Priorizar crescimento qualificado e medir janelas equivalentes.
@@ -97,6 +109,55 @@ Dica arquivada em 24/11/2026 a partir de um vídeo de referência de 30 segundos
 ## Dicas de engajamento recebidas em 04/11/2026
 
 - [SEO, hashtags, frequência e reaproveitamento entre formatos — @jessicadomarktingg e @afonsomolina](registros/2026-11-04-dicas-seo-frequencia-reaproveitamento.md): sete capturas de publicações de terceiros, com dicas extraídas, autoria, classificação de evidências, aplicações originais e testes sugeridos. **Prioridade editorial:** transformar temas que já funcionaram em formatos complementares, com valor novo e linguagem natural. Não tratar como regras do algoritmo as afirmações absolutas de que hashtags não funcionam, contas pequenas são favorecidas, ou três posts diários são obrigatórios. Testar cadência sustentável e resultados após 24 h e 72 h.
+
+## Onde fica cada coisa (comece por aqui)
+- [Skill de crescimento do perfil](skills/crescimento-instagram/SKILL.md): checklist antes e depois de postar, formatos que funcionam, reel de teste. **Nome da skill: `crescimento-instagram`.**
+- [Skill de auditoria de configurações](skills/instagram-auditoria-configuracoes/SKILL.md). **Nome da skill: `instagram-auditoria-configuracoes`.**
+- [Base estratégica](base-estrategica.md): aprendizados numerados (001 em diante), protocolo de testes e histórico de experimentos.
+- [Banco de ganchos](banco-de-ganchos.md): ganchos prontos por tipo, com tabela de resultados.
+- [Publicados](publicados.md): o que já foi ao ar, para não repetir.
+- [Registros](registros/): uma nota por dica recebida, com data.
+- Legendas publicadas: `mente-mulher-estoica/posts/textos/legendas-<mês>-<ano>.md`.
+
+**Regra:** antes de criar qualquer post, consultar esta biblioteca. Toda dica nova entra aqui. Registro em `registros/`, número novo na base estratégica e, se mudar o processo, ajuste na skill de crescimento.
+
+## Registros de dicas
+- [28/11/2026: seis prompts de gestão do perfil (@maestroprompts), formato Identidade/Contexto/Tarefa/Regra (aprendizado 040)](registros/2026-11-28-prompts-maestroprompts.md)
+- [23/11/2026: matriz de ganchos para reels de teste (@brunamalucelli)](registros/2026-11-23-matriz-reels-de-teste.md)
+- [23/11/2026: a fala da Simone vira conteúdo verificado (aprendizado 035)](registros/2026-11-23-fala-vira-conteudo-verificado.md)
+- [26/11/2026: diagnóstico da semana, menos posts e a fórmula que viralizou (aprendizado 036)](registros/2026-11-26-diagnostico-semana.md)
+- [26/11/2026: série "Padrões em relacionamentos" (pesquisa Consensus e plano de episódios)](registros/2026-11-26-serie-relacionamentos-toxicos.md)
+- [27/11/2026: primeiro quadro em ação e volume controlado (aprendizado 038)](registros/2026-11-27-primeiro-quadro-e-volume.md)
+- [22/11/2026: revisão da semana 16 a 22/11 (Senna 12,4 mil)](registros/2026-11-22-revisao-semana-16-22.md)
+- [21/11/2026: Higgsfield (vídeo com IA) e "comenta uma palavra"](registros/2026-11-21-higgsfield-e-comenta-palavra.md)
+- [20/11/2026: resumo de novembro por tipo e semana (Windsor)](registros/2026-11-20-resumo-novembro-windsor.md)
+- [20/11/2026: leitura dos reels de teste](registros/2026-11-20-reels-de-teste.md)
+- [19/11/2026: adesivos de story sobre foto real, estilo aprovado](registros/2026-11-19-adesivos-story.md)
+- [06/11/2026: série Estoicismo nos relacionamentos e cuidado com a evidência](registros/2026-11-06-serie-relacionamentos.md)
+- [06/11/2026: carrossel-ensaio (@unvellum)](registros/2026-11-06-carrossel-ensaio.md)
+- [15/11/2026: vídeo-mapa em capítulos, gancho para seguir (decisão da Simone)](base-estrategica.md)
+- [15/11/2026: micro-história antes da informação (@erikammello)](registros/2026-11-15-micro-historia.md)
+- [14/11/2026: carrossel de 2 fotos, frase + orientação para hoje (@paulodygital)](registros/2026-11-14-carrossel-duas-fotos.md)
+- [13/11/2026: o desenho mostra o que o automático esconde (hipótese da Simone)](registros/2026-11-13-desenho-que-revela.md)
+- [12/11/2026: série "Estoicos sem saber" (ícones como exemplo)](registros/2026-11-12-estoicos-sem-saber.md)
+- [05/11/2026: palavras salpicadas sobre a fala (@mateus.salvadori)](registros/2026-11-05-palavras-salpicadas.md)
+- [05/11/2026: animação, ou ação ou texto](registros/2026-11-05-animacao-acao-ou-texto.md)
+- [05/11/2026: linguagem para todos](registros/2026-11-05-linguagem-para-todos.md)
+- [02/11/2026: gancho com caixinha de pergunta (@petjordan)](registros/2026-11-02-gancho-caixinha-de-pergunta.md)
+- [05/12/2026: reel diário até o Natal (@afonsomolina)](registros/2026-12-05-reel-diario-afonsomolina.md) e [plano](reel-diario-ate-natal.md)
+- [14 a 20/12/2026: calendário "Li a mensagem. Preciso responder agora?"](calendario-2026-12-14-responder-agora.md)
+- [07/12/2026: resposta padrão a quem reposta story](registros/2026-12-07-resposta-padrao-repost.md)
+- [07/12/2026: Instagram na TV e vídeos longos](registros/2026-12-07-instagram-tv-e-videos-longos.md)
+- [08/12/2026: fila de reels que deram certo](registros/2026-12-08-fila-reels-que-deram-certo.md)
+- [08/12/2026: reel "aula" no quadro branco](registros/2026-12-08-reel-aula-quadro-branco.md)
+- [09/12/2026: prompt para revisar a bio](registros/2026-12-09-prompt-bio-lucasviraliza.md)
+- [09/12/2026: post padrão (moldura dourada) e consulta antes de criar](registros/2026-12-09-post-padrao-e-consulta.md)
+- [09/12/2026: check-up da queda de crescimento](registros/2026-12-09-checkup-queda.md)
+- [09/12/2026: série "Estátuas reais"](registros/2026-12-09-serie-estatuas-reais.md)
+- [10/12/2026: carrossel editorial](registros/2026-12-10-carrossel-editorial.md)
+- [10/12/2026: referências de design](registros/2026-12-10-referencias-design.md)
+- [11/12/2026: tempo de leitura em Reels com música](registros/2026-12-11-tempo-de-leitura-musica.md)
+- [02/11/2026: curiosidade genuína (@giportugaldesigner)](registros/2026-11-02-curiosidade-genuina.md)
 
 ## Auditoria das configurações do Instagram
 - [Skill: Instagram — Auditoria de Configurações e Alcance](skills/instagram-auditoria-configuracoes/SKILL.md): fluxo para conferir Status da Conta, filtragem de spam, indexação em buscadores, compartilhamento, repost e reutilização, sem confundir elegibilidade com distribuição real.
