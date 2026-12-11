@@ -27,6 +27,23 @@ Post no Instagram → dados no Windsor (envios, salvos) → os melhores viram le
 
 O que não vira app: reflexão genérica sem gancho (100 a 300 de alcance).
 
+### Atualização com Windsor (últimos 90 dias, posts com 40+ envios, puxado em 11/12/2026)
+
+| Post | Data | Alcance | Envios | Salvos |
+|---|---|---|---|---|
+| "Há algo muito profundo em olhar para alguém e enxergar um futuro" (envelhecer juntos, Sêneca Carta 9 + CNV) | 29/11 | 488.643 | 13.696 | 12.224 |
+| Senna: chuva, pista e o que depende de nós (foto, Epicteto 1) | 21/11 | 182.078 | 2.382 | 1.571 |
+| "Vocês podem gostar um do outro e ainda querer futuros diferentes" | 10/11 | 144.498 | 2.391 | 2.620 |
+| "Põe o pé que Deus coloca o chão" (fé + Sêneca 13) | 08/11 | 52.161 | 894 | 642 |
+| "Desculpa. Eu vou mudar." (ampulheta) | 14/11 | 49.097 | 438 | 308 |
+| "O pedido de desculpas importa" | 12/11 | 44.705 | 399 | 573 |
+| "Quanto da sua energia foi para o que já passou?" (Sêneca, brevidade) | 29/10 | 36.816 | 626 | 503 |
+| "Primeiro ela duvida do que viu" (gaslighting) | 13/11 | 23.473 | 96 | 170 |
+
+Leitura: **relações é o tema dono da página** (4 dos 6 maiores). Por isso "Amar sem se perder" deve ser a primeira trilha nova e o principal motivo para assinar.
+Nenhum post de dezembro chegou a 40 envios: confirma a queda do check-up de 09/12.
+O exame da noite (22/11, Sêneca Sobre a ira 3.36) teve 69 envios: o recurso do relatório da noite já tem um post pronto para divulgar.
+
 ## Fases até o lançamento
 
 | Fase | O que fazer | Quem | Pronto quando |
