@@ -74,3 +74,17 @@ esforço para validar, e o protótipo em `prototipo/index.html` já mostra o vis
 2. Escolher o produto de estreia (sugestão: diário digital em PDF).
 3. Evoluir o protótipo HTML para as telas do MVP.
 4. Reunir o conteúdo das primeiras reflexões diárias (30 a 90 dias).
+
+---
+
+## Decisão de 11/12/2026
+
+- Base escolhida: projeto do Lovable **"Mente Estoica Mulher"** (b085929e). Já tem login, Supabase, diário, biblioteca, trilhas de 21 dias e área administrativa.
+- "Sabedoria Florescente" fica arquivado, para não confundir.
+- Ainda não está publicado. A tela de assinatura (R$ 39/mês ou R$ 297/ano) é só demonstrativa e o botão está desligado.
+- Ordem até a primeira mensalidade:
+  1. Piloto de 7 dias (tarefa do Asana) com duas contas de teste: cadastro, leitura, diário e privacidade dos registros.
+  2. Definir a entrega mensal que sustenta a renovação (sugestão: uma trilha temática nova por mês). Começar com um único plano mensal.
+  3. Publicar e ligar a cobrança juntas, testando pagamento, renovação e cancelamento.
+- Ajuste pendente: o público da página é misto. Revisar textos do app que falam só com mulheres.
+- Lucidez segue como projeto separado (gratuito, sem cadastro).
