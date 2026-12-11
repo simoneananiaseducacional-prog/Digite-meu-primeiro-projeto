@@ -19,9 +19,9 @@ Levantamento de 11/12/2026 (GitHub + Google Drive). Pedido da Simone: todo o mat
 
 | Material | Situação |
 |---|---|
-| Ebooks "A Mulher que Não se Abandona", "Bíblia e Estoicismo vol. 1", "O Fim da Comparação", "Amor não é Esforço Excessivo" | Só título e promessa em `produtos.md`. Nenhum texto encontrado |
+| Ebooks "A Mulher que Não se Abandona", "Bíblia e Estoicismo vol. 1", "O Fim da Comparação", "Amor não é Esforço Excessivo" | Só título e promessa em `04-produtos-e-precos.md`. Nenhum texto encontrado |
 | Série / ebook "Diário das Mulheres Estoicas" | Planejamento em PDF (`serie-mulheres-estoicas/`) |
-| Cursos curtos | Só a lista em `produtos.md` |
+| Cursos curtos | Só a lista em `04-produtos-e-precos.md` |
 
 ## Precisa de decisão da Simone antes de entrar
 
@@ -39,6 +39,6 @@ Levantamento de 11/12/2026 (GitHub + Google Drive). Pedido da Simone: todo o mat
 
 ## Antes de subir qualquer coisa
 
-- Corrigir os 2 bloqueios de cobrança (ver `app.md`), senão o conteúdo pago fica aberto.
+- Corrigir os 2 bloqueios de cobrança (ver `01-decisoes-e-revisoes.md`), senão o conteúdo pago fica aberto.
 - Revisar linguagem para público misto e tirar travessões.
 - Conferir fonte de cada citação.

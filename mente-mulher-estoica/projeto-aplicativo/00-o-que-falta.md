@@ -2,7 +2,7 @@
 
 Consolidada em 11/12/2026, juntando duas análises (esta conversa e outra conversa colada pela Simone).
 Meta da Simone: o projeto mais importante, melhor do que todos os apps estoicos existentes.
-Base do app: Lovable "Mente Estoica Mulher" (b085929e). Detalhes em `app.md`, `app-roteiro-construcao.md` e `app-inventario-conteudo.md`.
+Base do app: Lovable "Mente Estoica Mulher" (b085929e). Detalhes em `01-decisoes-e-revisoes.md`, `02-roteiro-construcao.md` e `03-inventario-conteudo.md`.
 
 ## Novidades trazidas pela Simone em 11/12
 - **Livro próprio terminado, ainda sem revisão.** Entra como ebook autoral ("manuscrito concluído, aguardando revisão"). Falta saber o arquivo e onde está.

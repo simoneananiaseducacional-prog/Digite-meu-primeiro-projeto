@@ -58,7 +58,7 @@ Nada definido ainda. Opções, do mais simples ao mais completo:
 | **App nativo** (Flutter, React Native) | Experiência completa nas lojas | Mais trabalho, deixar para depois de validar. |
 
 **Recomendação:** começar como **PWA** (um site que instala no celular). É o menor
-esforço para validar, e o protótipo em `prototipo/index.html` já mostra o visual.
+esforço para validar, e o protótipo em `prototipo-antigo/index.html` já mostra o visual.
 
 ## Estética e voz (não negociáveis)
 
@@ -70,7 +70,7 @@ esforço para validar, e o protótipo em `prototipo/index.html` já mostra o vis
 
 ## Próximos passos
 
-1. Aprovar o catálogo de produtos (`produtos.md`).
+1. Aprovar o catálogo de produtos (`04-produtos-e-precos.md`).
 2. Escolher o produto de estreia (sugestão: diário digital em PDF).
 3. Evoluir o protótipo HTML para as telas do MVP.
 4. Reunir o conteúdo das primeiras reflexões diárias (30 a 90 dias).
@@ -178,7 +178,7 @@ Crédito: ideia observada em @duelos_filosoficos. Não copiar textos nem visual.
 - Primeiro teste antes de subir o acervo: cadastrar 1 ebook no painel, ver na Biblioteca e abrir no celular.
 
 ## Pedido enviado ao Lovable (11/12/2026)
-Itens 1 e 4 da lista única (`app-pendencias.md`), juntos porque mexem em quem acessa o quê:
+Itens 1 e 4 da lista única (`00-o-que-falta.md`), juntos porque mexem em quem acessa o quê:
 1. Assinatura: a pessoa só altera "lista de espera"; plano e status só por admin ou pagamento.
 2. Conteúdo premium protegido no banco (não só na tela).
 3. E-books na Biblioteca, com arquivo em armazenamento privado e link temporário.

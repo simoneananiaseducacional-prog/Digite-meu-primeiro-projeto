@@ -60,7 +60,7 @@ O exame da noite (22/11, Sêneca Sobre a ira 3.36) teve 69 envios: o recurso do 
 - **Segunda:** Claude puxa os números da semana e lista os 3 posts com mais envios e salvos.
 - **Terça a quinta:** esses 3 viram leitura ou dia de trilha (Claude rascunha, Simone dá a voz).
 - **Sexta:** um pedido ao Lovable por semana (um bloco de cada vez, para gastar menos crédito e testar melhor).
-- Cada etapa registrada em `app.md` e commit.
+- Cada etapa registrada em `01-decisoes-e-revisoes.md` e commit.
 
 ## Checklist "melhor do que os existentes"
 
