@@ -153,3 +153,20 @@ Base estoica: o exame da noite de Sêneca (De Ira, livro III, 36): ao fim do dia
 - Relatório montado por regras simples, sem IA no início: mais barato e o diário não sai da conta da pessoa.
 - Lembrete da noite: notificação só depois de publicar como app instalável (PWA).
 - Recurso pago (premium) depois dos 7 dias grátis.
+
+## Referência: app de @duelos_filosoficos (prints enviados pela Simone, 11/12/2026)
+
+"O Minuto de Filosofia para Não Filósofos", gratuito no Google Play, divulgado em Reels com filósofos feitos por IA (com aviso "cenas criadas com apoio de IA").
+
+| Recurso deles | Levar para o nosso? |
+|---|---|
+| Reflexão diária no horário que a pessoa escolhe | Sim. Casa com o relatório da noite |
+| Glossário: palavra difícil em dourado, toca e vê o significado com exemplo | **Sim, prioridade.** Combina com a Simone educadora (linguagem simples, inclusão) |
+| Gerador de card com a frase (1:1, 4:5, 9:16; tema escuro ou dourado), para baixar e postar | **Sim.** A seguidora posta e divulga o app de graça. Usar o padrão 056 e assinatura da página |
+| 102 perfis de filósofos | Em versão menor: só estoicos (Zenão, Epicteto, Sêneca, Marco Aurélio, Musônio Rufo, Hiérocles) + mulheres estoicas |
+| 74 vertentes filosóficas | Não. Foco é estoicismo aplicado |
+| Favoritos, pastas e busca | Favoritos já existe. Busca depois |
+| Divulgação com filósofo de IA falando | Possível, sempre com o aviso de IA e sem inventar citação |
+
+Diferença que fica nossa: trilhas de 21 dias, diário com exame da noite, "o que isto não significa" e a voz autoral da Simone. Eles são enciclopédia; o nosso é prática.
+Crédito: ideia observada em @duelos_filosoficos. Não copiar textos nem visual.
