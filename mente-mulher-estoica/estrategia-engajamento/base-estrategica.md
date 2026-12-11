@@ -571,3 +571,6 @@ Carrossel com cara de marca pessoal: foto da própria Simone em P&B, tipografia 
 
 ### 056. Design de referência em tudo (Simone, 10/12)
 Fundo com textura (dourado granulado ou foto clara desfocada), serifada grande com sem serifa fina, palavras-chave em negrito ou itálico, linha em L, listas em caixas de contorno fino, foto em moldura com sombra, faixa lateral "arraste para o lado", assinatura espaçada no rodapé e último slide com pedido de comentário. Vale para post, capa e vídeo com texto. Referências: @beladuque.design, @larissacamposmkt, Lorena Diana (@joaovictor.growth e @entrenos_studio_). [Registro](registros/2026-12-10-referencias-design.md)
+
+### 057. Frase com música: tempo para ler (Simone, 11/12)
+Em Reels de frase sobre música conhecida, cada cena fica de 7 a 9 s e o vídeo pode chegar a 40 s, porque a pessoa curte a música e precisa ler com calma. Hipótese em teste contra a regra dos 30 s; comparar retenção e envios em 48 h. [Registro](registros/2026-12-11-tempo-de-leitura-musica.md)
