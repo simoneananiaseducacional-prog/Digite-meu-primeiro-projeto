@@ -88,3 +88,21 @@ esforço para validar, e o protótipo em `prototipo/index.html` já mostra o vis
   3. Publicar e ligar a cobrança juntas, testando pagamento, renovação e cancelamento.
 - Ajuste pendente: o público da página é misto. Revisar textos do app que falam só com mulheres.
 - Lucidez segue como projeto separado (gratuito, sem cadastro).
+
+## Revisão do código no Lovable (11/12/2026, só leitura)
+
+**O que está bom**
+- Diário, favoritos e progresso: cada conta só lê e grava os próprios registros (regras de acesso do banco ativas).
+- Leitura só aparece publicada se tiver autor e obra preenchidos. Livro só é publicado com direito autoral resolvido.
+- 7 leituras com fonte (Epicteto, Sêneca, Marco Aurélio, Musônio Rufo), cada uma com "o que isto não significa" e aviso de cuidado.
+- 4 trilhas de 21 dias (Reconstrução, Limites sem culpa, Autodomínio, Do impulso à direção). Dias 1 a 7 grátis, 8 a 21 premium.
+
+**O que bloqueia a cobrança (corrigir antes de vender)**
+1. A pessoa consegue se dar acesso premium sozinha. A regra "Own subscription waitlist update" deixa a conta alterar qualquer campo da própria assinatura, inclusive status e access_level. Só o sistema de pagamento deveria mudar esses campos.
+2. O conteúdo premium não está protegido no banco. Leituras e dias de trilha publicados são lidos por qualquer pessoa, até sem login, mesmo marcados como premium. Hoje o bloqueio é só visual.
+3. O diário também fica guardado no aparelho. Em celular ou computador compartilhado, outra pessoa pode ler. Avisar na tela e oferecer "apagar dados deste aparelho" ao sair.
+
+**Ajustes de conteúdo**
+- Textos falam só com mulheres ("calada", "pronta", "filha, mãe", "defeito feminino"). Revisar para o público misto, mantendo Musônio Rufo como origem histórica.
+- Referências científicas: espaço reservado vazio. Preencher com estudos verificados antes de publicar.
+- Cortar travessões dos textos.
