@@ -577,3 +577,6 @@ Em Reels de frase sobre música conhecida, cada cena fica de 7 a 9 s e o vídeo 
 
 ### 058. Sem marrom: paleta da marca validada (Simone, 12/12)
 O fundo marrom/dourado do tema "ouro" (056) saiu. Toda arte segue `prompts-referencia/mente-mulher-estoica/carrosseis/modelos-visuais/PADRAO_VISUAL.md`: preto, off-white, dourado só em detalhe, vinho opcional, Cormorant + Montserrat, foto natural, 7 cards, texto aprovado antes da arte. [Registro](registros/2026-12-12-paleta-sem-marrom.md)
+
+### 059. Fonte com peso e um modelo validado por card (Simone, 12/12)
+As fontes variáveis abrem finas: sempre definir Bold ou SemiBold. Cada card parte de um modelo da pasta `marca-validada`, dito em voz alta antes da arte. Registro: `registros/2026-12-12-fonte-fraca-modelos.md`.
