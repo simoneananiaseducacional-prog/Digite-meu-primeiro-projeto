@@ -583,3 +583,6 @@ As fontes variáveis abrem finas: sempre definir Bold ou SemiBold. Cada card par
 
 ### 060. Formato tweet com lista curta (Simone, 12/12)
 Fundo branco, foto redonda, frase de identidade e lista de palavras curtas em fonte grossa, postado como Reel parado com música do Instagram. Referência: @lucasslevon (1.219 envios em 4 dias). Só a estrutura; texto e design sempre da marca (versão clara escolhida). Registro: `registros/2026-12-12-formato-tweet-lista.md`.
+
+### 061. Check-up 12/12: alcance parou de cair, volume continua alto
+Alcance diário estável em 8 a 9 mil; 5 a 6 posts por dia, envios em 1,6 por post. Destaques: valores e limites (carrossel dos princípios, 695 de alcance). Decisão: 1 post forte por dia até 16/12. Registro: `registros/2026-12-12-checkup-pagina.md`.
