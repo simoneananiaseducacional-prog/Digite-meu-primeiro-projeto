@@ -157,6 +157,7 @@ Dica arquivada em 24/11/2026 a partir de um vídeo de referência de 30 segundos
 - [10/12/2026: carrossel editorial](registros/2026-12-10-carrossel-editorial.md)
 - [10/12/2026: referências de design](registros/2026-12-10-referencias-design.md)
 - [11/12/2026: tempo de leitura em Reels com música](registros/2026-12-11-tempo-de-leitura-musica.md)
+- [12/12/2026: paleta sem marrom, seguir a marca validada](registros/2026-12-12-paleta-sem-marrom.md)
 - [02/11/2026: curiosidade genuína (@giportugaldesigner)](registros/2026-11-02-curiosidade-genuina.md)
 
 ## Auditoria das configurações do Instagram

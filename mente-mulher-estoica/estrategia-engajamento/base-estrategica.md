@@ -574,3 +574,6 @@ Fundo com textura (dourado granulado ou foto clara desfocada), serifada grande c
 
 ### 057. Frase com música: tempo para ler (Simone, 11/12)
 Em Reels de frase sobre música conhecida, cada cena fica de 7 a 9 s e o vídeo pode chegar a 40 s, porque a pessoa curte a música e precisa ler com calma. Hipótese em teste contra a regra dos 30 s; comparar retenção e envios em 48 h. [Registro](registros/2026-12-11-tempo-de-leitura-musica.md)
+
+### 058. Sem marrom: paleta da marca validada (Simone, 12/12)
+O fundo marrom/dourado do tema "ouro" (056) saiu. Toda arte segue `prompts-referencia/mente-mulher-estoica/carrosseis/modelos-visuais/PADRAO_VISUAL.md`: preto, off-white, dourado só em detalhe, vinho opcional, Cormorant + Montserrat, foto natural, 7 cards, texto aprovado antes da arte. [Registro](registros/2026-12-12-paleta-sem-marrom.md)
