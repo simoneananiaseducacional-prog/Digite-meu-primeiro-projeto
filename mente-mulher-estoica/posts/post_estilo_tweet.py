@@ -1,25 +1,33 @@
-"""Post estilo tweet (aprendizado 060). Uso: python3 post_estilo_tweet.py foto.jpg pasta_saida"""
-from PIL import Image, ImageDraw, ImageFont, ImageOps
-F='/home/user/Digite-meu-primeiro-projeto/mente-mulher-estoica/videos/fontes/Montserrat.ttf'
-def M(s,v): f=ImageFont.truetype(F,s); f.set_variation_by_name(v); return f
-import sys
-FOTO=sys.argv[1]  # foto pessoal: so por argumento
-W,H=1080,1920; X=64
-im=Image.new('RGB',(W,H),'white'); d=ImageDraw.Draw(im)
-gancho=['Estoicismo não é frieza.','É escolher, todos os dias:']
-lista=['Pausa antes de reagir.','Limites sem culpa.','Coerência.','Humildade para rever.','Gratidão.','Responsabilidade pelo que faz.']
-fg=M(54,'Bold'); fl=M(58,'Bold'); lh_g=72; lh_l=80
-total=170+40+len(gancho)*lh_g+60+len(lista)*lh_l
-y=(H-total)//2
-av=ImageOps.fit(Image.open(FOTO),(170,170),centering=(0.55,0.28))
-mask=Image.new('L',(170,170),0); ImageDraw.Draw(mask).ellipse((0,0,169,169),fill=255)
-im.paste(av,(X,y),mask)
-d.text((X+200,y+85),'mente_mulher_estoica',font=M(46,'Bold'),fill=(15,20,25),anchor='lm')
-w=d.textlength('mente_mulher_estoica',font=M(46,'Bold'))
-d.text((X+215+w,y+85),'agora',font=M(42,'Regular'),fill=(140,148,156),anchor='lm')
-y+=170+40
-for t in gancho: d.text((X,y),t,font=fg,fill=(15,20,25)); y+=lh_g
-y+=60
-for t in lista: d.text((X,y),t,font=fl,fill=(15,20,25)); y+=lh_l
-out=sys.argv[2].rstrip('/')+'/'
-im.save(out+'estoicismo_nao_e_frieza_9x16.png')
+"""Post estilo tweet com o design da marca (aprendizado 060, versão clara escolhida pela Simone).
+Uso: python3 post_estilo_tweet.py foto.jpg pasta_saida
+"""
+import sys; sys.path.insert(0,'/tmp/claude-0/s/917900966315/scratchpad')
+from PIL import Image, ImageDraw, ImageOps
+import importlib.util
+spec=importlib.util.spec_from_file_location('r','/home/user/Digite-meu-primeiro-projeto/mente-mulher-estoica/posts/carrossel_escolhas.py')
+sys.argv=[sys.argv[0]]+sys.argv[1:3]
+src=open('/home/user/Digite-meu-primeiro-projeto/mente-mulher-estoica/posts/carrossel_escolhas.py').read().split('# 1 capa')[0]
+g={}; exec(src,g)
+W,H=1080,1920
+OFF,PRETO,OURO,VINHO,TINTA,CINZA=g['OFF'],g['PRETO'],g['OURO'],g['VINHO'],g['TINTA'],g['CINZA']
+SB,SBI,SM,MB,MX,MS=g['SB'],g['SBI'],g['SM'],g['MB'],g['MX'],g['MS']
+def build(fundo,texto,sub,acento,nome):
+    im=Image.new('RGB',(W,H),fundo)
+    n=Image.effect_noise((W,H),12).convert('L'); im=Image.blend(im,ImageOps.colorize(n,(0,0,0),(255,255,255)),0.03)
+    d=ImageDraw.Draw(im); X=90
+    y=470
+    av=ImageOps.fit(Image.open(g['FOTO']),(176,176),centering=(0.55,0.28))
+    mk=Image.new('L',(176,176),0); ImageDraw.Draw(mk).ellipse((0,0,175,175),fill=255)
+    d.ellipse((X-8,y-8,X+184,y+184),outline=OURO,width=4); im.paste(av,(X,y),mk)
+    d.text((X+220,y+60),'Mente Mulher Estoica',font=SB(56),fill=texto,anchor='lm')
+    d.text((X+220,y+122),'@mente_mulher_estoica  ·  agora',font=MS(30),fill=sub,anchor='lm')
+    y+=250
+    d.text((X,y),'Estoicismo não é frieza.',font=SB(82),fill=texto); y+=96
+    d.text((X,y),'É escolher, todos os dias:',font=SBI(78),fill=acento); y+=140
+    d.line((X,y-40,X+110,y-40),fill=OURO,width=3)
+    for t in ['Pausa antes de reagir.','Limites sem culpa.','Coerência.','Humildade para rever.','Gratidão.','Responsabilidade pelo que faz.']:
+        g['estrela'](d,X+12,y+33,12,OURO); d.text((X+48,y),t,font=MX(49),fill=texto); y+=90
+    d.text((W//2,H-150),'M E N T E   M U L H E R   E S T O I C A',font=SM(28),fill=sub,anchor='mm')
+    im.save(g['out']+f'{nome}.png')
+build(OFF,TINTA,(110,100,90),VINHO,'tweet_marca_claro')
+build(PRETO,OFF,CINZA,OURO,'tweet_marca_escuro')

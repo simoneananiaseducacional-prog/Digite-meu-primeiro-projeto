@@ -15,3 +15,6 @@
 **Classificação:** formato para testar, alternando com o carrossel da marca validada.
 
 **Decisão:** postar como Reel de 9 s com música do Instagram, num dia com no máximo 2 posts, e comparar envios e republicações com o carrossel "As escolhas".
+
+## Ajuste da Simone (12/12)
+A primeira versão saiu em fundo branco liso, igual à referência. A Simone corrigiu: "dê design nas minhas coisas". Regra: da referência copiamos só a estrutura (frase de impacto e lista curta). O visual é sempre o da marca: off-white com textura, título em Cormorant Bold com itálico em vinho, estrelas douradas na lista, foto com aro dourado e assinatura no rodapé. A Simone escolheu a versão clara.
