@@ -76,7 +76,7 @@ im.save(out+'01.jpg',quality=95)
 
 # 2 numero grande (Firmeza)
 im=papel(); d=ImageDraw.Draw(im)
-d.text((M-14,60),'01',font=SB(400),fill=(226,208,200))
+d.text((M-6,90),'01',font=MX(330),fill=(232,218,206))
 etiqueta(d,'01  ·  EMOÇÃO',VINHO,y=96)
 d.text((M,440),'Ela sente.',font=SBI(170),fill=VINHO)
 y=bloco(d,M,650,'Mas não deixa a emoção decidir por ela.',MX(64),TINTA,W-2*M,1.2)
@@ -134,7 +134,7 @@ d.text((M,490),'Mas responde pelo que faz.',font=SBI(66),fill=VINHO)
 y=640
 for i,t in enumerate(['O que aconteceu?','O que depende de mim?','Qual é a minha parte?'],1):
     d.rounded_rectangle((M+30,y,W-M,y+108),54,outline=(120,105,95),width=2)
-    d.ellipse((M,y+4,M+100,y+104),fill=VINHO); d.text((M+50,y+54),str(i),font=SB(60),fill=OFF,anchor='mm')
+    d.ellipse((M,y+4,M+100,y+104),fill=VINHO); d.text((M+50,y+54),str(i),font=MB(44),fill=OFF,anchor='mm')
     d.text((M+130,y+54),t,font=SB(50),fill=TINTA,anchor='lm'); y+=138
 d.text((M,y+16),'Pergunte antes de agir.',font=SMI(44),fill=TINTA)
 d.text((M,y+76),'EPICTETO  ·  MANUAL, 1',font=MB(20),fill=VINHO)

@@ -15,3 +15,4 @@
 **Classificação:** regra de produção para todo carrossel.
 
 **Decisão:** antes de qualquer arte, abrir as imagens da `marca-validada` em tamanho grande e dizer qual modelo cada card segue.
+- **Números sempre em Montserrat.** Os algarismos da Cormorant são antigos: o "01" parece "OI" (Simone, 12/12).
