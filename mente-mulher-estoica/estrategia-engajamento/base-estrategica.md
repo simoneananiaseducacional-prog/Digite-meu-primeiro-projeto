@@ -580,3 +580,6 @@ O fundo marrom/dourado do tema "ouro" (056) saiu. Toda arte segue `prompts-refer
 
 ### 059. Fonte com peso e um modelo validado por card (Simone, 12/12)
 As fontes variáveis abrem finas: sempre definir Bold ou SemiBold. Cada card parte de um modelo da pasta `marca-validada`, dito em voz alta antes da arte. Registro: `registros/2026-12-12-fonte-fraca-modelos.md`.
+
+### 060. Formato tweet com lista curta (Simone, 12/12)
+Fundo branco, foto redonda, frase de identidade e lista de palavras curtas em fonte grossa, postado como Reel parado com música do Instagram. Referência: @lucasslevon (1.219 envios em 4 dias). Só o formato; texto sempre nosso. Registro: `registros/2026-12-12-formato-tweet-lista.md`.
