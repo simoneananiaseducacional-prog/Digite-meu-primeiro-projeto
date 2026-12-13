@@ -586,3 +586,6 @@ Fundo branco, foto redonda, frase de identidade e lista de palavras curtas em fo
 
 ### 061. Check-up 12/12: alcance parou de cair, volume continua alto
 Alcance diário estável em 8 a 9 mil; 5 a 6 posts por dia, envios em 1,6 por post. Destaques: valores e limites (carrossel dos princípios, 695 de alcance). Decisão: 1 post forte por dia até 16/12. Registro: `registros/2026-12-12-checkup-pagina.md`.
+
+### 062. Sem atalho mágico: "código" pago e "caminho de postagem" (13/12)
+"Código Viral" e similares são cursos com funil (calculadora com promessa de ~10x, oferta de R$ 197). Postar pelo menu "Boas práticas" não tem evidência de aumentar alcance; ali são aulas oficiais. O que move a página continua sendo gancho com movimento, tema de relação e pedido de envio. Registro: `registros/2026-12-13-mitos-codigo-e-caminho-de-postagem.md`.
