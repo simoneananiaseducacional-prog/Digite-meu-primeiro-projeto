@@ -22,3 +22,21 @@ Cuidados: a avó não aparece nem vira vilã; o filho mostra que o ciclo pode mu
 - Separação: medo da opinião da família.
 - Descanso: culpa por parar.
 - Namoro sob aprovação materna.
+
+## v3: texto da Simone (13/12, noite) + versão em telas para caber em 40 s
+
+Texto original da Simone (diálogo + narração), guardado na íntegra:
+- Filho: Nossa, mãe! Ficou lindo seu cabelo!
+- Mãe: Ai, meu filho… Quero só ver o que sua avó vai falar quando me vir assim.
+- Filho: Mas, mãe… Você gostou? (silêncio, ela se olha no espelho)
+- Narração: Quantas pessoas chegam aos 50, 60 ou 70 anos ainda sentindo que precisam de permissão para viver? Deixam de estudar, de viajar, de construir relacionamentos e de realizar sonhos por medo de desagradar. Algumas nem percebem. Outras percebem, sofrem, querem mudar, mas não conseguem. Essa dificuldade pode estar associada a diversos fatores: experiências familiares, inseguranças, controle psicológico, influências culturais e até predisposições genéticas que, embora possam influenciar nossos vínculos, não determinam nosso futuro. Não é simplesmente falta de coragem ou de força de vontade. Romper esses padrões é possível, mas pode exigir tempo, apoio e acompanhamento psicológico. O estoicismo nos lembra que a vida é finita. Você pode amar seus pais, respeitar sua história e, ainda assim, construir a sua própria vida.
+
+Sem gravação, a narração vira texto na tela. Na íntegra daria cerca de 55 s; versão condensada (cerca de 40 s), para aprovação:
+1. Quantas pessoas chegam aos 50, 60, 70 anos ainda sentindo que precisam de permissão para viver?
+2. Deixam de estudar, viajar, amar e sonhar por medo de desagradar.
+3. Algumas nem percebem. Outras percebem, sofrem, querem mudar… e não conseguem.
+4. Não é falta de coragem. Pode estar associado a experiências familiares, controle psicológico, cultura e até genética. Nada disso determina o futuro.
+5. Romper esses padrões é possível, mas pode exigir tempo, apoio e acompanhamento psicológico.
+6. O estoicismo nos lembra: a vida é finita. (Marco Aurélio, Meditações, 4.17)
+7. Você pode amar seus pais, respeitar sua história e, ainda assim, construir a sua própria vida.
+Fontes na legenda: Haines & Schutte, 2022; Choe et al., 2020; Dugan et al., 2025; Fraley et al., 2021.
