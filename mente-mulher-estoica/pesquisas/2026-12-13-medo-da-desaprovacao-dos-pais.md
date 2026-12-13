@@ -17,8 +17,17 @@ Cuidado de linguagem: são associações e fatores de risco, não destino. Dizer
 
 ## Materiais do Drive (formações de Simone)
 - CNV (Rosenberg; apostila de Raul Pedro): pilares autenticidade, empatia, conexão, autocompaixão. Em *Comunicação Não Violenta*, no capítulo sobre assumir a responsabilidade pelos próprios sentimentos, Rosenberg descreve três estágios: **escravidão emocional** (achar que somos responsáveis pelo que o outro sente), estágio "ranzinza" (raiva por ter vivido assim) e **libertação emocional** (responder às necessidades do outro por escolha, não por medo, culpa ou vergonha).
-- Desenvolvimento Humano e Neurociência (Raul Pedro): base para falar de padrões aprendidos na infância.
-- Hipnose Ericksoniana: guardar para um próximo conteúdo (metáforas e ressignificação); não usar neste reel.
+- **Livro Desenvolvimento Humano (Raul Pedro, Centro de Mediadores), lido em 13/12:**
+  - 6.6 Aprendizagem social (Bandura): aprendemos observando modelos, na família inclusive, muitas vezes sem perceber. Base para "amor = obedecer foi aprendido em casa".
+  - 5.2.2 Neuroplasticidade: o cérebro se adapta; com ajuda, hábitos e padrões podem ser reprogramados. Base para "o que foi aprendido pode ser reaprendido".
+  - 6.8.2 Barreiras afetivas: medo de errar, de ser julgado e de repreensão, vindos da necessidade de se sentir aceito.
+  - 10.1 Hipnose ericksoniana: a pessoa é responsável direta pela reversão dos próprios conflitos; terapeuta trabalha com a linguagem e as experiências dela.
+  - 10.2 "Sete bloqueadores" (pontos de energia, elementos terra, água, fogo...): sem base científica; **não usar** em conteúdo.
+  - 11 Abordagens sistêmicas: olhar a família como sistema; combina com Bowen (diferenciação do self).
+- **Hipnose Ericksoniana (pasta do Drive):** do Roteiro de Atendimento, duas perguntas boas para legenda: "O que esse problema obriga você a viver?" e "Tem alguém envolvido nesse problema?". Arquivo de metáforas: usar a lógica da metáfora (história curta que a pessoa aplica a si), sem fazer indução.
+- **Pós-graduação Centro de Mediadores / Inteligência Emocional:** já sintetizada em `pesquisas/2026-12-01-inteligencia-emocional-filosofia-e-transformacao.md` (aulas "Influência do meio e desenvolvimento" e "Resistência e compromisso").
+- **Conciliação e Mediação:** não pertinente a este tema.
+- Pastas de pós em drives compartilhados (Educação Matemática, Engenharia Civil, Computação na Educação etc.) são institucionais do IF, não formações da Simone.
 
 ## Estoicismo
 - Marco Aurélio, *Meditações*, 12.4: muitas vezes se admira de que cada um se ame mais que a todos os outros e, ainda assim, dê menos valor à própria opinião sobre si do que à opinião dos outros.
