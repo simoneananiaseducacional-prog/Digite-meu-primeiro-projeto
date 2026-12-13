@@ -34,3 +34,17 @@ Fontes: Davidai & Gilovich, 2018 (Emotion, seis estudos); Epicteto, Manual, 1.
 | 8 | Memento mori | Quanto tempo da sua vida você ainda pretende gastar tentando agradar aos outros? | Sêneca, Sobre a brevidade da vida | conferir passagem |
 
 Cuidados: "tende a", nunca "causa"; não culpar os pais; cada episódio com menos de 30 s e um pedido no fim.
+
+## Texto final do reel de abertura (escolha da Simone, 13/12, substitui a versão enxuta acima)
+
+1. Na infância, você queria agradar seus pais.
+2. Na adolescência, queria ser aceito pelos amigos.
+3. Na vida adulta, passou a tentar corresponder às expectativas do parceiro, da família e da sociedade.
+4. E, enquanto tentava não decepcionar ninguém, quantas vezes decepcionou a si mesmo?
+5. Pesquisas em psicologia indicam que alguns dos nossos arrependimentos mais duradouros estão relacionados àquilo que desejávamos ser, mas não nos permitimos viver. (Davidai & Gilovich, 2018)
+6. E é aqui que o estoicismo nos convida a refletir.
+7. Você não controla o que os outros pensam sobre suas escolhas, mas pode decidir quais escolhas fará. (Epicteto, Manual, 1)
+8. Não espere envelhecer para perceber que passou a vida buscando autorização para viver.
+9. Você pode respeitar os outros sem abandonar a si mesmo.
+
+Duração estimada: cerca de 45 s de leitura na tela (acima dos 30 s da regra; texto mantido por escolha da Simone).
