@@ -15,3 +15,13 @@
 
 ## Linguagem
 "Tende a acalmar", "em estudos de laboratório", "associado a". Não dizer "desliga a amígdala".
+
+## Material da Simone (apostila de CNV do Centro de Mediadores, Raul Pedro; Drive). Só resumo, sem copiar.
+- Sentimentos estão ligados a necessidades: atendidas geram sentimentos bons; não atendidas, desconfortáveis (seções 4.11, 9.3).
+- Frase de Rosenberg citada na apostila: toda violência é expressão trágica de uma necessidade não satisfeita (9.3). Conferir no livro antes de usar entre aspas.
+- Lista de necessidades da apostila (descanso, apoio, reconhecimento, respeito, presença, afeto, autonomia, segurança...).
+- Empatia em Rosenberg: compreensão respeitosa do que o outro vive (10.1). Pilar da CNV (12.2).
+- Somos treinados culturalmente a esconder sentimentos, até de nós mesmos (12.2.5).
+- Autoempatia: enxergar a si mesmo é o caminho para dar empatia aos outros (5.1).
+- Bloqueios de empatia: aconselhar, competir pelo sofrimento, consolar, contar a própria história, positivar, mudar de assunto (12.2.6). Bom para um carrossel.
+- Biologia da empatia: neurônios-espelho (Rizzolatti, Parma). Ressalva: o papel exato dos neurônios-espelho na empatia humana ainda é debatido; usar "estudos sugerem".
