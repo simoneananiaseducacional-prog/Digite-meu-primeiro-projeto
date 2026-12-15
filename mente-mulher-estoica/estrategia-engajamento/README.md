@@ -24,6 +24,10 @@
 
 
 
+## Banco de pautas filosóficas — 15/12/2026
+
+- [A filosofia da amizade: cinco pautas para posts, Reels e carrosséis](registros/2026-12-15-filosofia-da-amizade.md): referência externa recebida pela autora, síntese e propostas autorais sobre reciprocidade, amizade e qualidade das conversas. Kant e Sêneca (Carta 38) com traduções a conferir; desenvolvimento e teste pendentes.
+
 ## Balanço semanal e decisão editorial — 30/11/2026
 
 - [Resultados Windsor e decisão de refinamento](registros/2026-11-30-balanco-semanal-windsor-e-decisao-editorial.md): 936 novos seguidores em seis dias, mediana de alcance de 294; comparação entre formatos ainda pendente. **Refinar, sem ampliar o volume por enquanto.** Priorizar crescimento qualificado e medir janelas equivalentes.
