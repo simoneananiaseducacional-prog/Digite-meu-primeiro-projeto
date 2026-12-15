@@ -20,3 +20,8 @@
 
 ## Classificação e decisão
 Palavras-chave visíveis: **adotar como teste**. Texto escondido: **não adotar**. Medir em 7 dias a origem "Pesquisa/Explorar" nos insights dos reels com e sem a linha de palavras-chave.
+
+## Segundo vídeo (mesma criadora, "Veja se seu perfil está no caminho certo", 1 min 18 s)
+Analisado pelos quadros; o áudio não foi transcrito.
+1. **Status da Conta** (Painel profissional > Ferramentas): conferir se tudo está verde (recursos, remoções, qualificação de recomendação, menores de 18, monetização). Vermelho em "Qualificação de recomendação" significa que o post não é mostrado a quem não segue. Já está na skill `instagram-auditoria-configuracoes`. **Adotar:** pedir print à Simone.
+2. **Post agendado:** o vídeo mostra um trecho de Adam Mosseri e a tela "Programar este post". A fala dele não foi ouvida aqui; Mosseri já disse em público que agendar não reduz alcance. **Adotar com cautela:** agendar é permitido; o que pesa é o post, não o modo de publicar.
