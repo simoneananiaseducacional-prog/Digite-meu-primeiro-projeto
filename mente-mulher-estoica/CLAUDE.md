@@ -47,3 +47,6 @@ Atualizações aprovadas pela Simone devem chegar à main (por pull request revi
 
 ## Pesquisa antes da produção (aprendizado 042, 30/11/2026)
 Antes de escrever roteiro, vídeo, carrossel ou legenda: consultar `pesquisas/` e os registros do tema no GitHub, verificar com fonte toda afirmação nova e mostrar à Simone a tabela de conferência com as referências. Só depois produzir a arte. Sem isso, é achismo.
+
+## Bom dia sem repetir (Simone, 15/12/2026)
+Antes de criar o story de bom dia, ler `videos/frases/matinais/` e não repetir fonte nem ideia já usadas. Variar os estoicos: além de Epicteto, Marco Aurélio e Sêneca, usar Musônio Rufo, Catão, Cleantes, Hiérocles, Zenão e as mulheres da série (Pórcia, Fânia e outras), sempre com fonte específica. Gerar com `videos/dicas_matinais.py` e guardar o .json do dia.
