@@ -163,6 +163,7 @@ Dica arquivada em 24/11/2026 a partir de um vídeo de referência de 30 segundos
 - [12/12/2026: check-up da página](registros/2026-12-12-checkup-pagina.md)
 - [15/12/2026: alcance sem hashtag, palavras-chave visíveis e não ao texto escondido (@meuigbonito)](registros/2026-12-15-seo-palavras-chave-meuigbonito.md)
 - [15/12/2026: checagem completa do perfil, lista de prints e resultados](registros/2026-12-15-checagem-perfil.md)
+- [15/12/2026: aba Inspiração e busca pela lupa (@lorenadescomplica)](registros/2026-12-15-inspiracao-e-lupa-lorenadescomplica.md)
 - [02/11/2026: curiosidade genuína (@giportugaldesigner)](registros/2026-11-02-curiosidade-genuina.md)
 
 ## Auditoria das configurações do Instagram
