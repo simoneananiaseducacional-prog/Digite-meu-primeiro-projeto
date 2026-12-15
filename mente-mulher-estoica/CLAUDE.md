@@ -53,3 +53,6 @@ Antes de criar o story de bom dia, ler `videos/frases/matinais/` e não repetir 
 
 ## Legenda com SEO, sem hashtag (Simone, 15/12/2026, aprendizados 063 e 064)
 Toda legenda: primeira linha com palavras de busca do tema; nenhuma hashtag; no fim, uma linha corrida de palavras-chave (o que a pessoa digitaria na lupa). Nunca texto escondido no vídeo.
+
+## Fonte: Cormorant desenha o "ê" deslocado (15/12/2026)
+A CormorantGaramond variável (videos/fontes/) solta o circunflexo do "ê" ("você") tanto no PIL quanto no Sharp. Para títulos usar EBGaramond-Medium / EBGaramond-Italic (mesma pasta), que renderizam certo. Antes de exportar, ampliar uma palavra com "ê" e conferir.
