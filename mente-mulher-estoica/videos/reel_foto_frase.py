@@ -6,6 +6,7 @@ import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from midia import gravador
 from estilo import LARGURA as W, ALTURA as H, FPS
+import estilo
 F='/home/user/Digite-meu-primeiro-projeto/mente-mulher-estoica/videos/fontes/'
 def fv(n,s,v):
     f=ImageFont.truetype(F+n,s); f.set_variation_by_name(v); return f
@@ -43,18 +44,20 @@ def desenhar(t,final=False):
     im=sombra_topo(quadro_foto(t)); ov=Image.new('RGBA',(W,H),(0,0,0,0)); d=ImageDraw.Draw(ov)
     a1=1 if final else fade(t,0,10.2); a2=1 if final else fade(t,3.2,10.2)
     if a1:
-        y=texto(d,250,L1,SERIF(96),OFF,a1)
+        y=texto(d,380,L1,SERIF(96),OFF,a1)
         texto(d,y+10,L2,ITAL(92),OURO,a2 if not final else 1)
     a3=0 if final else fade(t,10.8,DUR+1)
     if a3:
-        y=texto(d,280,['Algumas coisas','dependem de nós.'],SERIF(96),OFF,a3)
+        y=texto(d,400,['Algumas coisas','dependem de nós.'],SERIF(96),OFF,a3)
         y=texto(d,y+10,['Outras não.'],ITAL(96),OURO,a3)
         texto(d,y+40,['EPICTETO, MANUAL, 1'],MONT(30),OFF,a3*0.9)
-    a4=1 if final else fade(t,13.0,DUR+1)
-    if a4: texto(d,H-300,['@mente_mulher_estoica'],MONT(36),OFF,a4*0.95)
+    ov.alpha_composite(MARCA)
     sh=ov.filter(ImageFilter.GaussianBlur(6)); sd=Image.new('RGBA',(W,H),(0,0,0,0)); sd.putalpha(sh.split()[3].point(lambda v:int(v*0.55)))
     im=im.convert('RGBA'); im.alpha_composite(sd); im.alpha_composite(ov)
     return im.convert('RGB')
+MARCA=estilo.moldura()
+_d=ImageDraw.Draw(MARCA); _d.rectangle((0,estilo.BASE_SEGURA+10,W,estilo.BASE_SEGURA+70),fill=(0,0,0,0))
+_d.text((W//2,estilo.BASE_SEGURA+40),'@mente_mulher_estoica',font=MONT(34),fill=OFF+(240,),anchor='mm')
 p=gravador(saida,estatico=False)
 for i in range(N): p.stdin.write(desenhar(i/FPS).tobytes())
 p.stdin.close(); p.wait()
