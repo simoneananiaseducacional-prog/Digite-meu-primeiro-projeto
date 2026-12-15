@@ -53,10 +53,14 @@ Ou ação, ou texto: o desenho para enquanto a frase aparece. Fala sai de balão
 
 A página não é só para mulheres. Conferir se o texto do vídeo, do card e da legenda serve para qualquer pessoa: "ter amor" em vez de "ser amada", "quem precisou" em vez de "a mulher que". (base 016)
 
-## Hashtags
+## Legenda com palavras-chave (sem hashtag)
 
-Não usar #mentemulherestoica nem #mulheresestoicas: quase ninguém busca, e o objetivo não é atrair só quem se identifica como "mulher estoica". Usar de 3 a 5 hashtags de tema, escolhidas pelo assunto do post:
-#estoicismo #filosofia #autoconhecimento #inteligenciaemocional, mais o nome do filósofo citado (#seneca, #epicteto, #marcoaurelio). #psicanalise e #neurociencia só quando o post tocar esses temas de fato. Não usar #comportamentohumano (posicionamento de 02/11).
+Decisão da Simone em 15/12/2026 (aprendizados 063 e 064). Toda legenda segue três regras:
+1. **Primeira linha** com palavras que as pessoas pesquisam sobre o tema (ex.: "Limites e amor-próprio: dizer não também liberta").
+2. **Nenhuma hashtag.**
+3. **Última linha** corrida de palavras-chave, o que a pessoa digitaria na lupa (ex.: "Limites, amor-próprio, como dizer não, estoicismo, inteligência emocional, autoconhecimento").
+
+Nunca esconder texto no vídeo. Nenhum post sai sem legenda. A palavra do tema também aparece no primeiro quadro.
 
 ## Banco de ganchos
 
