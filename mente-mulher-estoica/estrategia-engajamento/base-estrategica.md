@@ -591,7 +591,7 @@ Alcance diário estável em 8 a 9 mil; 5 a 6 posts por dia, envios em 1,6 por po
 "Código Viral" e similares são cursos com funil (calculadora com promessa de ~10x, oferta de R$ 197). Postar pelo menu "Boas práticas" não tem evidência de aumentar alcance; ali são aulas oficiais. O que move a página continua sendo gancho com movimento, tema de relação e pedido de envio. Registro: `registros/2026-12-13-mitos-codigo-e-caminho-de-postagem.md`.
 
 ### 063. Palavras-chave visíveis sim, texto escondido não (15/12)
-Busca dá alcance, não engajamento. Conferir o Status da Conta (tudo verde) e agendar sem medo. Adotar: primeira linha da legenda com palavras do tema e palavra visível no primeiro quadro. Não adotar "palavras-chave escondidas" no reel (sem comprovação). Medir origem "Pesquisa" em 7 dias. Registro: `registros/2026-12-15-seo-palavras-chave-meuigbonito.md`.
+Sem hashtag: linha de palavras-chave no fim da legenda (decisão da Simone). Busca dá alcance, não engajamento. Conferir o Status da Conta (tudo verde) e agendar sem medo. Adotar: primeira linha da legenda com palavras do tema e palavra visível no primeiro quadro. Não adotar "palavras-chave escondidas" no reel (sem comprovação). Medir origem "Pesquisa" em 7 dias. Registro: `registros/2026-12-15-seo-palavras-chave-meuigbonito.md`.
 
 ### 064. Aba Inspiração e lupa: escolher tema pelo que já funciona (15/12)
 Pesquisar a palavra do nicho, anotar gancho, assunto e formato dos vídeos mais vistos e recriar com voz própria (crédito de formato quando reconhecível). Uma vez por semana, com prints da Simone. Registro: `registros/2026-12-15-inspiracao-e-lupa-lorenadescomplica.md`.

@@ -50,3 +50,6 @@ Antes de escrever roteiro, vídeo, carrossel ou legenda: consultar `pesquisas/` 
 
 ## Bom dia sem repetir (Simone, 15/12/2026)
 Antes de criar o story de bom dia, ler `videos/frases/matinais/` e não repetir fonte nem ideia já usadas. Variar os estoicos: além de Epicteto, Marco Aurélio e Sêneca, usar Musônio Rufo, Catão, Cleantes, Hiérocles, Zenão e as mulheres da série (Pórcia, Fânia e outras), sempre com fonte específica. Gerar com `videos/dicas_matinais.py` e guardar o .json do dia.
+
+## Legenda com SEO, sem hashtag (Simone, 15/12/2026, aprendizados 063 e 064)
+Toda legenda: primeira linha com palavras de busca do tema; nenhuma hashtag; no fim, uma linha corrida de palavras-chave (o que a pessoa digitaria na lupa). Nunca texto escondido no vídeo.
