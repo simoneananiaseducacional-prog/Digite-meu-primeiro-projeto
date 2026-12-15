@@ -595,3 +595,6 @@ Sem hashtag: linha de palavras-chave no fim da legenda (decisão da Simone). Bus
 
 ### 064. Aba Inspiração e lupa: escolher tema pelo que já funciona (15/12)
 Pesquisar a palavra do nicho, anotar gancho, assunto e formato dos vídeos mais vistos e recriar com voz própria (crédito de formato quando reconhecível). Uma vez por semana, com prints da Simone. Registro: `registros/2026-12-15-inspiracao-e-lupa-lorenadescomplica.md`.
+
+### 065. Limpeza de perfil: o que vale e o que é mito (@afonsomolina, 15/12)
+IA que "limpa o perfil sozinha" não foi demonstrada e não se dá senha a app de terceiros. Seguir só 300 a 400 e apagar posts antigos não têm fonte oficial. Adotar: destaques organizados (Desafio primeiro), arquivar só o que destoa da marca, remover à mão apenas fakes evidentes. Registro: `registros/2026-12-15-limpeza-de-perfil-afonsomolina.md`.
