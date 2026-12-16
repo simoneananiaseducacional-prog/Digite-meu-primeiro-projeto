@@ -11,21 +11,22 @@ W, H, X = 1080, 1920, 90
 CREME, BR, CZ, G = (245, 238, 226), (225, 222, 216), (150, 150, 150), estilo.DOURADO
 c = json.loads(Path(sys.argv[1]).read_text())
 im = Image.new('RGB', (W, H), (10, 10, 10)); d = ImageDraw.Draw(im)
-fs, ft, fc, ff = ebg('Italic', 56), ebg('Medium', 86), ebg('Regular', 56), ebg('Medium', 70)
+# tamanhos maiores (Simone, 16/12: 'muito pequenininho')
+fs, ft, fc, ff = ebg('Italic', 60), ebg('Medium', 136), ebg('Regular', 84), ebg('Medium', 100)
 def largura(l, f): assert d.textlength(l, font=f) < W - 2 * X, l
 # selo
 d.text((W // 2, 250), 'Dicas matinais', font=fs, fill=G, anchor='mm')
 d.line((W // 2 - 70, 300, W // 2 + 70, 300), fill=G, width=2)
 # bloco centralizado na vertical
-alt = len(c['titulo']) * 96 + 60 + sum(len(p) * 70 + 44 for p in c['corpo']) + 30 + len(c['fecho']) * 82
+alt = len(c['titulo']) * 150 + 70 + sum(len(p) * 104 + 50 for p in c['corpo']) + 40 + len(c['fecho']) * 118
 y = max(380, (H - alt) // 2 + 40)
-for l in c['titulo']: largura(l, ft); d.text((X, y), l, font=ft, fill=CREME); y += 96
-y += 60
+for l in c['titulo']: largura(l, ft); d.text((X, y), l, font=ft, fill=CREME); y += 150
+y += 70
 for p in c['corpo']:
-    for l in p: largura(l, fc); d.text((X, y), l, font=fc, fill=BR); y += 70
-    y += 44
-y += 30
-for l in c['fecho']: largura(l, ff); d.text((X, y), l, font=ff, fill=G); y += 82
+    for l in p: largura(l, fc); d.text((X, y), l, font=fc, fill=BR); y += 104
+    y += 50
+y += 40
+for l in c['fecho']: largura(l, ff); d.text((X, y), l, font=ff, fill=G); y += 118
 assert y < H - 300, y
 d.text((X, H - 250), '@mente_mulher_estoica', font=ebg('Italic', 44), fill=BR)
 if c.get('credito'): d.text((X, H - 190), c['credito'], font=ebg('Italic', 36), fill=CZ)
