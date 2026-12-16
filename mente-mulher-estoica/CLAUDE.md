@@ -56,3 +56,6 @@ Toda legenda: primeira linha com palavras de busca do tema; nenhuma hashtag; no 
 
 ## Fonte: Cormorant desenha o "ê" deslocado (15/12/2026)
 A CormorantGaramond variável (videos/fontes/) solta o circunflexo do "ê" ("você") tanto no PIL quanto no Sharp. Para títulos usar EBGaramond-Medium / EBGaramond-Italic (mesma pasta), que renderizam certo. Antes de exportar, ampliar uma palavra com "ê" e conferir.
+
+## Opções antes de criar (Simone, 16/12/2026)
+Antes de criar qualquer post (bom dia, reel, carrossel, legenda), mostrar 2 ou 3 opções curtas de texto, em linguagem simples, e esperar a Simone escolher. Só depois gerar a arte. Evitar frases complexas ou filosóficas demais.
