@@ -1,23 +1,5 @@
-{
- "titulo": [
-  "Bom dia,",
-  "quarta."
- ],
- "corpo": [
-  [
-   "Cuidado com aquilo que",
-   "você normaliza. O absurdo,",
-   "repetido, parece aceitável."
-  ],
-  [
-   "Mesmo quando tudo é",
-   "sentimento, pare e pergunte:",
-   "isso me faz bem?"
-  ]
- ],
- "fecho": [
-  "Descobrir quem a pessoa é",
-  "também liberta."
- ],
- "credito": "Inspirado em Sêneca, Cartas a Lucílio, 39.6"
-}
+{"titulo": ["Bom dia,", "quarta."],
+ "corpo": [["Marco Aurélio ensinava", "a ver as coisas como", "elas realmente são."],
+           ["A maturidade está em", "conseguir abandonar aquilo", "que desejávamos quando a", "realidade nos mostra que não", "era aquilo que imaginávamos."]],
+ "fecho": ["Não insista na ilusão", "quando a realidade já", "lhe deu a resposta."],
+ "credito": "Marco Aurélio, Meditações, 3.11"}
