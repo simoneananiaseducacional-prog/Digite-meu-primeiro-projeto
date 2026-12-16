@@ -35,6 +35,9 @@
 ## Check-up do perfil — 03/12/2026
 
 - [Check-up Windsor de 23/11 a 03/12](registros/2026-12-03-checkup-windsor.md): 73 posts, 88% do alcance em um único Reels; cena ou fala no primeiro quadro e citação exata lideram; repostagens, textos abstratos e posts de identidade rendem menos. Recomendações em teste, com revisão em 10/12.
+## Banco de pautas filosóficas — 15/12/2026
+
+- [A filosofia da amizade: cinco pautas para posts, Reels e carrosséis](registros/2026-12-15-filosofia-da-amizade.md): referência externa recebida pela autora, síntese e propostas autorais sobre reciprocidade, amizade e qualidade das conversas. Kant e Sêneca (Carta 38) com traduções a conferir; desenvolvimento e teste pendentes.
 
 ## Balanço semanal e decisão editorial — 30/11/2026
 
