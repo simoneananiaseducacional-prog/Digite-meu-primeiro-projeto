@@ -168,6 +168,7 @@ Dica arquivada em 24/11/2026 a partir de um vídeo de referência de 30 segundos
 - [15/12/2026: checagem completa do perfil, lista de prints e resultados](registros/2026-12-15-checagem-perfil.md)
 - [15/12/2026: aba Inspiração e busca pela lupa (@lorenadescomplica)](registros/2026-12-15-inspiracao-e-lupa-lorenadescomplica.md)
 - [15/12/2026: limpeza de perfil, o que vale e o que é mito (@afonsomolina)](registros/2026-12-15-limpeza-de-perfil-afonsomolina.md)
+- [17/12/2026: stories que pedem resposta (@thalassacoutinho)](registros/2026-12-17-stories-que-pedem-resposta-thalassacoutinho.md)
 - [02/11/2026: curiosidade genuína (@giportugaldesigner)](registros/2026-11-02-curiosidade-genuina.md)
 
 ## Auditoria das configurações do Instagram

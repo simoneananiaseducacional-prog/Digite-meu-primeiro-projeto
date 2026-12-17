@@ -598,3 +598,6 @@ Pesquisar a palavra do nicho, anotar gancho, assunto e formato dos vídeos mais 
 
 ### 065. Limpeza de perfil: o que vale e o que é mito (@afonsomolina, 15/12)
 IA que "limpa o perfil sozinha" não foi demonstrada e não se dá senha a app de terceiros. Seguir só 300 a 400 e apagar posts antigos não têm fonte oficial. Adotar: destaques organizados (Desafio primeiro), arquivar só o que destoa da marca, remover à mão apenas fakes evidentes. Registro: `registros/2026-12-15-limpeza-de-perfil-afonsomolina.md`.
+
+### 066. Stories que pedem resposta (@thalassacoutinho, 17/12)
+Quase todo story com uma figurinha, caixinha ou pergunta. Sequência diária: bom dia, curiosidade, resposta com link, caixinha, convite (Desafio ou série). A página não vende produto. Dica a testar por 7 dias; comparar respostas e alcance dos stories. Registro: `registros/2026-12-17-stories-que-pedem-resposta-thalassacoutinho.md`.
