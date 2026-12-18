@@ -11,3 +11,5 @@
 **Adaptação:** frases curtas sobre amizade e presença, ligadas ao estoicismo com fonte (Sêneca, Cartas a Lucílio, 3.2), sobre vídeo de estrada da própria Simone. No fim: "Me segue para [benefício]". Nunca copiar a frase de @daniellemalaquias.
 
 **Classificação:** dica externa com evidência (10,1 mil envios). **Decisão:** testar no próximo reel.
+
+**Música (Simone, 18/12):** "Everything On Fire", de Maia Toakley, é a mesma que já bombou na página dela. Usar nos reels de estrada e frase para enviar.

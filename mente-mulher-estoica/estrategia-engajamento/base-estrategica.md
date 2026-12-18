@@ -612,4 +612,5 @@ Quase todo story com uma figurinha, caixinha ou pergunta. Sequência diária: bo
 **Classificação:** Dica externa com evidência. @daniellemalaquias: frase "para mandar a alguém" sobre vídeo de estrada, 10,1 mil envios. @paulodygital: dizer o que a pessoa ganha ao seguir.
 - Texto que faz pensar numa pessoa ("tem gente que...") é enviado.
 - Chamada final: "Me segue para [benefício]", não só "me segue".
+- Música que já bombou na página: "Everything On Fire", Maia Toakley.
 [Registro](registros/2026-12-18-motivo-para-seguir-e-frase-para-enviar.md)
