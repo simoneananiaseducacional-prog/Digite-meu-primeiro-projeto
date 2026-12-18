@@ -1,4 +1,4 @@
-"""Reel "Tem gente que eu queria por perto todo dia" sobre vídeo de estrada da Simone.
+"""Reel "Tem gente que eu queria por perto todo dia" sobre vídeo de estrada da Simone (texto no preto de cima).
 O vídeo base já tem um texto antigo no meio; uma faixa desfocada e escura cobre essa área
 e recebe o texto novo. Uso: python3 gente_por_perto.py entrada.mov saida.mp4 [t1,t2]"""
 import sys
@@ -44,15 +44,15 @@ def quadro(k):
     t = k / FPS
     fr = quadros[min(int(t * fps_in), len(quadros) - 1)]
     rgb = cv2.cvtColor(fr, cv2.COLOR_BGR2RGB).astype(np.float32)
-    borr = cv2.GaussianBlur(rgb, (0, 0), 28) * 0.38
+    borr = cv2.GaussianBlur(rgb, (0, 0), 28) * 0.55
     base = rgb * (1 - mask) + borr * mask
     img = Image.fromarray(base.clip(0, 255).astype(np.uint8)).convert('RGBA')
     camada = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(camada)
-    txt(d, 1190, 'Tem gente que eu queria', SER(70), B, 1.0)
-    txt(d, 1275, 'por perto todo dia.', SER(70), B, 1.0)
-    txt(d, 1400, 'Não pra resolver nada.', SER(60), B, ap(t, 3.4))
-    txt(d, 1490, 'Só pra ficar em paz junto.', ITA(68), G, ap(t, 6.6))
+    txt(d, 190, 'Tem gente que eu queria', SER(70), B, 1.0)
+    txt(d, 275, 'por perto todo dia.', SER(70), B, 1.0)
+    txt(d, 390, 'Não pra resolver nada.', SER(60), B, ap(t, 3.4))
+    txt(d, 470, 'Só pra ficar em paz junto.', ITA(68), G, ap(t, 6.6))
     a4 = ap(t, 10.4)
     txt(d, 1610, 'Me segue para ter mais paz nas suas relações.', ITA(36), (215, 205, 190), a4)
     if a4 > 0:
