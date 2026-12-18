@@ -607,3 +607,9 @@ Quase todo story com uma figurinha, caixinha ou pergunta. Sequência diária: bo
 - Senna com vídeo dele em movimento, tom sépia da série, texto em cima e frase estoica com fonte.
 - Falta envio (só 1): no próximo, fechar com pedido claro de mandar para alguém.
 [Registro](registros/2026-12-18-senna-suzuka-destravou.md)
+
+### 068. Frase sobre alguém gera envio; pedir para seguir com motivo (18/12)
+**Classificação:** Dica externa com evidência. @daniellemalaquias: frase "para mandar a alguém" sobre vídeo de estrada, 10,1 mil envios. @paulodygital: dizer o que a pessoa ganha ao seguir.
+- Texto que faz pensar numa pessoa ("tem gente que...") é enviado.
+- Chamada final: "Me segue para [benefício]", não só "me segue".
+[Registro](registros/2026-12-18-motivo-para-seguir-e-frase-para-enviar.md)
