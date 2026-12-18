@@ -601,3 +601,9 @@ IA que "limpa o perfil sozinha" não foi demonstrada e não se dá senha a app d
 
 ### 066. Stories que pedem resposta (@thalassacoutinho, 17/12)
 Quase todo story com uma figurinha, caixinha ou pergunta. Sequência diária: bom dia, curiosidade, resposta com link, caixinha, convite (Desafio ou série). A página não vende produto. Dica a testar por 7 dias; comparar respostas e alcance dos stories. Registro: `registros/2026-12-17-stories-que-pedem-resposta-thalassacoutinho.md`.
+
+### 067. Senna em vídeo, em sépia, destrava o teste (18/12)
+**Classificação:** Resultado medido (1 caso). Reel de teste do Senna em Suzuka: 3,1 mil visualizações em cerca de 6 h, contra o teto de 400 a 500 dos outros.
+- Senna com vídeo dele em movimento, tom sépia da série, texto em cima e frase estoica com fonte.
+- Falta envio (só 1): no próximo, fechar com pedido claro de mandar para alguém.
+[Registro](registros/2026-12-18-senna-suzuka-destravou.md)
