@@ -5,7 +5,7 @@ Uso: python3 senna_suzuka.py entrada.mp4 saida.mp4 [t1,t2]
 import sys, cv2, numpy as np
 sys.path.insert(0, '/home/user/Digite-meu-primeiro-projeto/mente-mulher-estoica/videos')
 import estilo, midia
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 from pathlib import Path
 
 W, H, FPS, T = 1080, 1920, 30, 13.0
@@ -35,9 +35,15 @@ while len(quadros) < int(T * FPS):
     quadros.append(cv2.cvtColor(fr, cv2.COLOR_BGR2RGB))
 
 
+def sepia(im):
+    # mesmo tom dos outros posts do Senna (senna_frase.py)
+    g = ImageOps.autocontrast(im.convert('L'), cutoff=1)
+    return ImageOps.colorize(g, (28, 20, 12), (236, 214, 178), mid=(130, 104, 72))
+
+
 def quadro(k):
     t = k / FPS
-    v = Image.fromarray(quadros[min(k, len(quadros) - 1)])
+    v = sepia(Image.fromarray(quadros[min(k, len(quadros) - 1)]))
     fundo = v.resize((W, int(W * v.height / v.width))).resize((W * 2, int(W * 2 * v.height / v.width)))
     fundo = fundo.crop(((fundo.width - W) // 2, 0, (fundo.width - W) // 2 + W, H)).filter(ImageFilter.GaussianBlur(30))
     img = Image.blend(Image.new('RGB', (W, H)), fundo, 0.18).convert('RGBA')
