@@ -13,7 +13,7 @@ FON = Path(__file__).parent / 'fontes'
 SER = lambda s: ImageFont.truetype(str(FON / 'EBGaramond-Medium.ttf'), s)
 ITA = lambda s: ImageFont.truetype(str(FON / 'EBGaramond-Italic.ttf'), s)
 B, G = (245, 241, 233), estilo.DOURADO
-Y0, Y1 = 1080, 2100          # faixa que esconde o texto antigo (y 1170 a 1720) até o fim da tela
+Y0, Y1 = 950, 2100           # do y 1150 para baixo fica preto e esconde o texto antigo
 
 entrada, saida = sys.argv[1], Path(sys.argv[2])
 cap = cv2.VideoCapture(entrada)
@@ -26,7 +26,7 @@ while len(quadros) < int(T * fps_in) + 2:
     quadros.append(cv2.resize(fr, (W, H), interpolation=cv2.INTER_LANCZOS4))
 
 yy = np.arange(H)[:, None, None].astype(np.float32)
-mask = np.clip(np.minimum((yy - Y0) / 110, (Y1 - yy) / 110), 0, 1)
+mask = np.clip((yy - Y0) / 200, 0, 1)
 
 
 def ap(t, t0, d=0.6): return estilo.suavizar((t - t0) / d) if t > t0 else 0.0
@@ -44,7 +44,7 @@ def quadro(k):
     t = k / FPS
     fr = quadros[min(int(t * fps_in), len(quadros) - 1)]
     rgb = cv2.cvtColor(fr, cv2.COLOR_BGR2RGB).astype(np.float32)
-    borr = cv2.GaussianBlur(rgb, (0, 0), 28) * 0.55
+    borr = cv2.GaussianBlur(rgb, (0, 0), 28) * 0.06
     base = rgb * (1 - mask) + borr * mask
     img = Image.fromarray(base.clip(0, 255).astype(np.uint8)).convert('RGBA')
     camada = Image.new('RGBA', (W, H), (0, 0, 0, 0))
