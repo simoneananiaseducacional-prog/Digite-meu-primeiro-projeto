@@ -34,7 +34,9 @@ while len(quadros) < int(T * fps_in) + 2:
 
 
 # escurece o alto da tela para o texto (vídeos sem faixa preta)
-TOPO = (1 - 0.82 * np.clip(1 - (np.arange(H) - 720) / 300, 0, 1))[:, None, None].astype(np.float32)
+_y = np.arange(H)
+# alto escuro para a frase; rodapé escuro para o "me segue" (acima da área da legenda do Instagram)
+TOPO = (1 - 0.82 * np.clip(1 - (_y - 720) / 300, 0, 1) - 0.6 * np.clip((_y - 1200) / 250, 0, 1))[:, None, None].clip(0.1, 1).astype(np.float32)
 
 
 def ap(t, t0, d=0.6): return estilo.suavizar((t - t0) / d) if t > t0 else 0.0
@@ -61,9 +63,9 @@ def quadro(k):
     txt(d, 430, 'Não pra resolver nada.', SER(60), B, ap(t, T2))
     txt(d, 510, 'Só pra ficar em paz junto.', ITA(68), G, ap(t, T3))
     a4 = ap(t, T4)
-    txt(d, 610, 'Me segue para ter mais paz nas suas relações.', ITA(40), (215, 205, 190), a4)
+    txt(d, 1420, 'Me segue para ter mais paz nas suas relações.', ITA(40), (215, 205, 190), a4)
     if a4 > 0:
-        estilo.texto_espacado(d, (W / 2, 685), '@MENTE_MULHER_ESTOICA', estilo.sem_serifa(22, 600),
+        estilo.texto_espacado(d, (W / 2, 1500), '@MENTE_MULHER_ESTOICA', estilo.sem_serifa(22, 600),
                               G + (int(230 * a4),), 6)
     img = Image.alpha_composite(img, camada)
     return np.asarray(img.convert('RGB'), np.float32) * (1 - ap(t, T - 0.4, 0.4))
