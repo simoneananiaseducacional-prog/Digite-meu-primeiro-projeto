@@ -18,7 +18,7 @@ BR = (248, 246, 240)
 
 entrada, saida, critica, numero = sys.argv[1], Path(sys.argv[2]), sys.argv[3].split('|'), sys.argv[4]
 INICIO = float(sys.argv[5]) if len(sys.argv) > 5 else 0.0   # segundo do vídeo de entrada onde começa o trecho
-T1, T2, T = 3.6, 7.6, 10.8   # fim do vídeo, início do @, fim
+T1, T2, T = 3.0, 6.8, 10.8   # fim do vídeo, ícone grande no centro, fim (tempos do modelo)
 
 cap = cv2.VideoCapture(entrada)
 cap.set(cv2.CAP_PROP_POS_MSEC, INICIO * 1000)
@@ -44,11 +44,42 @@ def centro(d, y, s, f, cor, a=1.0, stroke=0):
     d.text(((W - w) / 2, y), s, font=f, fill=cor + (int(255 * a),), stroke_width=stroke, stroke_fill=(0, 0, 0, int(180 * a)))
 
 
-def icone(d, cx, cy, r, a):
-    c = (255, 255, 255, int(255 * a))
-    d.rounded_rectangle((cx - r, cy - r, cx + r, cy + r), radius=int(r * .55), outline=c, width=max(3, r // 7))
-    d.ellipse((cx - r * .45, cy - r * .45, cx + r * .45, cy + r * .45), outline=c, width=max(3, r // 7))
-    d.ellipse((cx + r * .52 - r * .1, cy - r * .55 - r * .1, cx + r * .52 + r * .1, cy - r * .55 + r * .1), fill=c)
+AMAR = (237, 249, 179)            # amarelo-claro da frase no modelo
+CONDENSADA = lambda s: ImageFont.truetype(str(FON / 'BebasNeue-Regular.ttf'), s)
+ARROBA = '@MENTE_MULHER_ESTOICA'
+
+
+def gradiente(tam):
+    g = np.zeros((tam, tam, 3), np.float32)
+    cores = [(254, 218, 117), (250, 126, 30), (214, 41, 118), (150, 47, 191), (79, 91, 213)]
+    yy, xx = np.mgrid[0:tam, 0:tam]
+    u = ((tam - yy) + xx) / (2 * tam) * (len(cores) - 1)
+    for k in range(len(cores) - 1):
+        m = np.clip(u - k, 0, 1)[..., None] * ((u >= k) & (u < k + 1))[..., None]
+        sel = ((u >= k) & (u < k + 1))[..., None]
+        g = np.where(sel, np.array(cores[k]) * (1 - m) + np.array(cores[k + 1]) * m, g)
+    return Image.fromarray(g.astype(np.uint8)).convert('RGBA')
+
+
+def icone(base, cx, cy, r, a, cor=0.0):
+    """Ícone do Instagram em contorno; cor=1 pinta com o degradê do app."""
+    tam = 2 * r + 8
+    m = Image.new('L', (tam, tam), 0); d = ImageDraw.Draw(m); c = r + 4; lw = max(3, int(r * .16))
+    d.rounded_rectangle((c - r, c - r, c + r, c + r), radius=int(r * .55), outline=255, width=lw)
+    d.ellipse((c - r * .46, c - r * .46, c + r * .46, c + r * .46), outline=255, width=lw)
+    d.ellipse((c + r * .5 - r * .12, c - r * .5 - r * .12, c + r * .5 + r * .12, c - r * .5 + r * .12), fill=255)
+    m = m.point(lambda v: int(v * a))
+    branco = Image.new('RGBA', (tam, tam), (255, 255, 255, 255))
+    pint = Image.blend(branco, gradiente(tam), cor) if cor > 0 else branco
+    pint.putalpha(m)
+    base.alpha_composite(pint, (int(cx - c), int(cy - c)))
+
+
+def pulso(t, t0, t1):
+    """0 -> 1 -> 0 entre t0 e t1 (o ícone fica colorido e volta ao branco)."""
+    if t <= t0 or t >= t1: return 0.0
+    u = (t - t0) / (t1 - t0)
+    return estilo.suavizar(min(u * 3, 1)) * estilo.suavizar(min((1 - u) * 3, 1))
 
 
 rec = midia.gravador(saida, estatico=False)
@@ -60,23 +91,29 @@ for i in range(int(T * FPS)):
     else:
         im = Image.new('RGBA', (W, H), (0, 0, 0, 255))
     lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    canto = 1.0 if t < T2 else 1 - 0.8 * ap(t, T2, 0.4)          # canto e painel apagam quando o ícone grande entra
+    # frase entre aspas, só sobre o vídeo
     if t < T1:
-        f = SER(78)
+        f = SER(80)
         for k, l in enumerate(critica):
             s = ('“' if k == 0 else '') + l + ('”' if k == len(critica) - 1 else '')
-            centro(d, 300 + k * 92, s, f, BR, 1.0, 2)
-    elif t < T2:
-        a = ap(t, T1 + 0.3)
-        x0, y0, x1, y1 = 70, 780, W - 70, 980
-        d.rounded_rectangle((x0, y0, x1, y1), radius=22, fill=(38, 39, 44, int(255 * a)))
-        d.text((x0 + 44, y0 + 38), 'Seu painel', font=SANS(46, True), fill=(255, 255, 255, int(255 * a)))
-        d.text((x0 + 44, y0 + 116), '↗', font=SANS(38), fill=(90, 200, 110, int(255 * a)))
-        d.text((x0 + 92, y0 + 118), numero, font=SANS(34), fill=(190, 190, 196, int(255 * a)))
-    else:
-        a = ap(t, T2)
-        icone(d, W // 2, 860, 90, a)
-        centro(d, 1000, '@MENTE_MULHER_ESTOICA', SANS(44, True), (255, 255, 255), a)
-    im = Image.alpha_composite(im, lay).convert('RGB')
-    rec.stdin.write(im.tobytes())
+            centro(d, 392 + k * 84, s, f, AMAR, 1.0, 1)
+    # ícone e @ no canto direito, desde o começo
+    fa = CONDENSADA(40); wa = d.textlength(ARROBA, font=fa)
+    d.text((992 - wa, 582), ARROBA, font=fa, fill=(255, 255, 255, int(255 * canto)), stroke_width=1 if t < T1 else 0, stroke_fill=(0, 0, 0, 120))
+    # painel, depois que o vídeo acaba
+    if t >= T1:
+        a = canto
+        d.rectangle((60, 948, 1019, 1083), fill=(10, 7, 15, int(255 * a)))
+        d.rounded_rectangle((96, 957, 983, 1077), radius=18, fill=(30, 31, 36, int(255 * a)))
+        d.text((129, 976), 'Seu painel', font=SANS(34, True), fill=(255, 255, 255, int(255 * a)))
+        d.text((129, 1022), numero, font=SANS(29), fill=(170, 170, 176, int(255 * a)))
+    im = Image.alpha_composite(im, lay)
+    icone(im, 964, 516, 28, canto, pulso(t, T1 - 0.2, T1 + 1.2))
+    if t >= T2:
+        a = ap(t, T2, 0.35)
+        icone(im, W // 2, 921, 88, a, pulso(t, T2 + 0.5, T2 + 2.4))
+        d2 = ImageDraw.Draw(im); centro(d2, 1062, ARROBA, CONDENSADA(46), (255, 255, 255), a)
+    rec.stdin.write(im.convert('RGB').tobytes())
 rec.stdin.close(); rec.wait()
 print('ok', saida)
