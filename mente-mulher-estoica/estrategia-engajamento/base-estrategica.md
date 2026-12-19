@@ -614,3 +614,6 @@ Quase todo story com uma figurinha, caixinha ou pergunta. Sequência diária: bo
 - Chamada final: "Me segue para [benefício]", não só "me segue".
 - Música que já bombou na página: "Everything On Fire", Maia Toakley.
 [Registro](registros/2026-12-18-motivo-para-seguir-e-frase-para-enviar.md)
+
+### 069. Crítica entre aspas e resposta com prova (@luisedu.gomes, 19/12)
+Gancho: a crítica que a pessoa ouve, entre aspas, sobre a cena dela. Resposta sem discussão: uma prova (número real) ou uma frase estoica sobre não depender da opinião alheia, e o @ no fim. Curto (cerca de 10 s), humor de "deixa falar". Testar no teste. Registro: `registros/2026-12-19-critica-e-resposta-com-prova-luisedu.md`.

@@ -171,6 +171,7 @@ Dica arquivada em 24/11/2026 a partir de um vídeo de referência de 30 segundos
 - [17/12/2026: stories que pedem resposta (@thalassacoutinho)](registros/2026-12-17-stories-que-pedem-resposta-thalassacoutinho.md)
 - [18/12/2026: Senna em Suzuka destravou o teste (3,1 mil)](registros/2026-12-18-senna-suzuka-destravou.md)
 - [18/12/2026: motivo para seguir (@paulodygital) e frase para enviar (@daniellemalaquias)](registros/2026-12-18-motivo-para-seguir-e-frase-para-enviar.md)
+- [19/12/2026: crítica entre aspas e resposta com prova (@luisedu.gomes)](registros/2026-12-19-critica-e-resposta-com-prova-luisedu.md)
 - [02/11/2026: curiosidade genuína (@giportugaldesigner)](registros/2026-11-02-curiosidade-genuina.md)
 
 ## Auditoria das configurações do Instagram
