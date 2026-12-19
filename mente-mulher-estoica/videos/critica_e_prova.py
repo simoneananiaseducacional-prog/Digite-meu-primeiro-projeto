@@ -17,9 +17,11 @@ SANS = lambda s, b=False: ImageFont.truetype('/usr/share/fonts/truetype/dejavu/D
 BR = (248, 246, 240)
 
 entrada, saida, critica, numero = sys.argv[1], Path(sys.argv[2]), sys.argv[3].split('|'), sys.argv[4]
+INICIO = float(sys.argv[5]) if len(sys.argv) > 5 else 0.0   # segundo do vídeo de entrada onde começa o trecho
 T1, T2, T = 3.6, 7.6, 10.8   # fim do vídeo, início do @, fim
 
 cap = cv2.VideoCapture(entrada)
+cap.set(cv2.CAP_PROP_POS_MSEC, INICIO * 1000)
 quadros = []
 while True:
     ok, fr = cap.read()
