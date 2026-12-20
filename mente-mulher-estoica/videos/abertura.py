@@ -25,6 +25,11 @@ import estilo
 import midia
 
 TEMPO_FOTO, TRANSICAO, TEMPO_FINAL = 3.0, 0.5, 4.5
+
+# A Cormorant variável desloca o circunflexo do "ê" (regra do CLAUDE.md): títulos em EB Garamond.
+from PIL import ImageFont as _IF
+estilo.serifa = lambda tamanho, peso=400: _IF.truetype(str(estilo.FONTES / "EBGaramond-Medium.ttf"), tamanho)
+estilo.serifa_italica = lambda tamanho, peso=500: _IF.truetype(str(estilo.FONTES / "EBGaramond-Italic.ttf"), tamanho)
 ZOOM = 0.06
 
 
@@ -131,7 +136,7 @@ def gerar(video, foto, saida, texto, final, autor="", credito="", ate=None,
         regiao = q[Y_FOTO:]
         regiao *= 1 - alfa_foto
         regiao += np.asarray(img, np.float32) * alfa_foto
-        op = min(1.0, t / 0.4)
+        op = 1.0  # a frase já aparece no quadro zero (regra do primeiro quadro)
         return abertura.compor(q, op)
 
     # 1. Foto
@@ -176,6 +181,7 @@ def gerar(video, foto, saida, texto, final, autor="", credito="", ate=None,
 
 
 def main():
+    global TEMPO_FOTO, TEMPO_FINAL
     p = argparse.ArgumentParser(description="Sua foto com uma frase, o vídeo, e um fecho estoico")
     p.add_argument("video")
     p.add_argument("--foto", required=True)
@@ -188,7 +194,10 @@ def main():
                    help="parte da foto na horizontal: 0 = esquerda, 0.5 = centro (padrão 0.15)")
     p.add_argument("--colorida", action="store_true")
     p.add_argument("--saida")
+    p.add_argument("--tempo-foto", type=float, default=TEMPO_FOTO, help="segundos da foto (padrão 3)")
+    p.add_argument("--tempo-final", type=float, default=TEMPO_FINAL, help="segundos da tela final (padrão 4,5)")
     a = p.parse_args()
+    TEMPO_FOTO, TEMPO_FINAL = a.tempo_foto, a.tempo_final
 
     saida = Path(a.saida) if a.saida else estilo.PASTA / "saida" / f"{Path(a.video).stem[:40]}-abertura.mp4"
     saida.parent.mkdir(parents=True, exist_ok=True)
