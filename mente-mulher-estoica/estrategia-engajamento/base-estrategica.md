@@ -617,3 +617,13 @@ Quase todo story com uma figurinha, caixinha ou pergunta. Sequência diária: bo
 
 ### 069. Crítica entre aspas e resposta com prova (@luisedu.gomes, 19/12)
 Gancho: a crítica que a pessoa ouve, entre aspas, sobre a cena dela. Resposta sem discussão: uma prova (número real) ou uma frase estoica sobre não depender da opinião alheia, e o @ no fim. Curto (cerca de 10 s), humor de "deixa falar". Testar no teste. Registro: `registros/2026-12-19-critica-e-resposta-com-prova-luisedu.md`.
+
+### 070. Simples na tela, sem se gabar, sem excluir; tempo para ler (20 e 21/12)
+**Classificação:** Decisões da Simone e dado medido (Windsor: 1,75 mi de visualizações desde 23/01; só 0,4% visita o perfil).
+- Gancho simples na tela; estoico e fonte na legenda.
+- Nada de "sentem inveja de mim": falar da leitora.
+- Metáforas (salto alto) sem excluir quem não usa.
+- Reel só com texto: cerca de 4 s por frase; ler bem vale mais que 30 s.
+- Teste só para Reels; dica matinal é só story.
+[Registro](registros/2026-12-21-aprendizados-20-e-21-12.md)
+
