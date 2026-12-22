@@ -627,3 +627,9 @@ Gancho: a crítica que a pessoa ouve, entre aspas, sobre a cena dela. Resposta s
 - Teste só para Reels; dica matinal é só story.
 [Registro](registros/2026-12-21-aprendizados-20-e-21-12.md)
 
+### 071. Gancho triplo: contexto, inclinação, virada contrária (@filipeyabok, 22/12)
+**Classificação:** dica de terceiro (anúncio), não medida ainda.
+- Contexto no primeiro segundo: contexto atrasado faz mais gente pular.
+- Gancho em 3 tempos: contexto, inclinação (o que a leitora espera), virada contrária (a resposta estoica inesperada).
+- Prender com curiosidade, um número real ou uma dor da leitora.
+[Registro](registros/2026-12-22-gancho-triplo-filipeyabok.md)

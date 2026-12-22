@@ -63,6 +63,7 @@ Antes de criar qualquer post (bom dia, reel, carrossel, legenda), mostrar 2 ou 3
 
 ## Conteúdo inteligente para pessoas burras (Simone, 20/12/2026)
 O público decide em 1 segundo. Na tela, gancho simples e curto (2 linhas). A parte inteligente (o estoico com a fonte) vai na legenda.
+Gancho triplo (base 071): contexto no primeiro segundo, depois a inclinação (o que a leitora espera) e a virada contrária (a resposta estoica inesperada). Para prender: curiosidade, um número real ou uma dor da leitora.
 
 ## Sem se gabar, foco em quem lê (Simone, 20/12/2026)
 Legenda e texto não podem soar como "a mulher que se acha" (ex.: "sentem inveja de mim"). Deixar subentendido e falar da leitora.
