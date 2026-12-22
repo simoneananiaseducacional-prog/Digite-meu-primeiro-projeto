@@ -1,5 +1,27 @@
-{"titulo": ["Bom dia,", "terça."],
- "corpo": [["Sêneca dizia que o sinal", "de uma mente organizada", "é conseguir parar", "e ficar consigo mesma."],
-           ["Hoje, 5 minutos", "sem celular.", "Só você."]],
- "fecho": ["Quem se escuta", "decide melhor."],
- "credito": ["Sêneca, Cartas a Lucílio, 2.1", "(tradução livre)"]}
+{
+ "titulo": [
+  "Bom dia,",
+  "terça."
+ ],
+ "corpo": [
+  [
+   "Sêneca dizia que o sinal",
+   "de uma mente organizada",
+   "é conseguir parar",
+   "e ficar consigo mesma."
+  ],
+  [
+   "Hoje, antes de abrir",
+   "o celular, se pergunte:",
+   "como eu estou?"
+  ]
+ ],
+ "fecho": [
+  "Quem se escuta",
+  "decide melhor."
+ ],
+ "credito": [
+  "Sêneca, Cartas a Lucílio, 2.1",
+  "(tradução livre)"
+ ]
+}
