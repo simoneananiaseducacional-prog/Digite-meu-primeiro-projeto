@@ -18,8 +18,12 @@ ita = ImageFont.truetype(str(F/'EBGaramond-Italic.ttf'), 62)
 rod = ImageFont.truetype(str(F/'EBGaramond-Italic.ttf'), 40)
 rod2 = ImageFont.truetype(str(F/'EBGaramond-Medium.ttf'), 40)
 X = 90; y = 230 if FEED else 520
+rot = ImageFont.truetype(str(F/'EBGaramond-Italic.ttf'), 50)
+d.text((X, y-110), 'Dicionário Estoico Contemporâneo', font=rot, fill=OURO)
+d.rectangle((X, y-38, X+d.textlength('Dicionário Estoico Contemporâneo', font=rot), y-35), fill=OURO)
 d.text((X, y), v['palavra'], font=pf, fill=BRANCO)
 x2 = X + d.textlength(v['palavra'], font=pf) + 14
+d.text((x2+40, y+10), '*', font=cls, fill=OURO)
 d.ellipse((x2, y+128, x2+30, y+158), fill=OURO)
 y += 200; d.text((X, y), v['classe'], font=cls, fill=CINZA)
 y += 110; d.rectangle((X, y, X+170, y+8), fill=OURO)
@@ -30,7 +34,7 @@ y += 50
 for l in v['exemplo']:
     d.text((X, y), l, font=ita, fill=OURO); y += 78
 y = H - (170 if FEED else 400); d.rectangle((X, y, X+170, y+8), fill=OURO)
-d.text((X, y+40), 'Dicionário da', font=rod, fill=CINZA)
-d.text((X + d.textlength('Dicionário da ', font=rod), y+40), 'Mulher Estoica', font=rod2, fill=BRANCO)
-s = '@mente_mulher_estoica'; d.text((W - X - d.textlength(s, font=rod), y+40), s, font=rod, fill=CINZA)
+d.text((X, y+40), '* Palavra inventada para nomear', font=rod, fill=CINZA)
+d.text((X, y+90), 'o que a gente sente.', font=rod, fill=CINZA)
+s = '@mente_mulher_estoica'; d.text((X, y+160), s, font=rod2, fill=BRANCO)
 im.save(sys.argv[2]); print('ok', sys.argv[2])
