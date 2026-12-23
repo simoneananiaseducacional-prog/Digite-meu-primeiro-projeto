@@ -19,3 +19,7 @@ Pergunta da Simone: traços narcisistas passam de pais para filhos? E o estoicis
 ## Estoicismo
 - Epicteto, Discursos, 3.16: quem convive muito com alguém acaba parecido com ele (imagem da fuligem). Base para escolher a distância.
 - Cuidado: Epicteto, Manual, 43 (as duas alças) pede para ver o irmão "como irmão". Não usar para defender distância.
+
+## Próximo passo
+- Pedido da Simone (23/12): virar carrossel sobre família, narcisismo e distância nas festas. As referências acima vão na legenda.
+- Story do bom dia de 23/12 já usou Epicteto, Discursos 3.16 ("Distância também é paz").
