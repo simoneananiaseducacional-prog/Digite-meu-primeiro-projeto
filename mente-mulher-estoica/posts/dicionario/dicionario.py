@@ -31,6 +31,7 @@ y += 60
 for l in v['definicao']:
     d.text((X, y), l, font=txt, fill=BRANCO); y += 76
 y += 50
+d.text((X, y), 'Exemplo:', font=cls, fill=CINZA); y += 80
 for l in v['exemplo']:
     d.text((X, y), l, font=ita, fill=OURO); y += 78
 y = H - (170 if FEED else 400); d.rectangle((X, y, X+170, y+8), fill=OURO)
