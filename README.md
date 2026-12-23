@@ -45,10 +45,9 @@ de conteúdos estoicos.
 
 Destaques deste acervo:
 - `mente-mulher-estoica/comandos.md` — biblioteca dos 9 comandos prontos da marca.
-- `mente-mulher-estoica/produtos.md` e `app.md` — catálogo de produtos e esboço do app.
+- `mente-mulher-estoica/projeto-aplicativo/`: tudo do app (o que falta, decisões, roteiro, inventário, produtos).
 - `mente-mulher-estoica/diario/` — Diário Estoico de 30 Dias (fonte em Markdown e HTML para PDF).
 - `mente-mulher-estoica/serie-mulheres-estoicas/` — planejamento da série biográfica.
-- `mente-mulher-estoica/prototipo/` — protótipo visual do app.
 
 ## Prompts de referência
 

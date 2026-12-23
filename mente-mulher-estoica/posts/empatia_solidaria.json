@@ -1,0 +1,11 @@
+{"fundo": [74, 70, 67], "creme": [240, 235, 225], "cinza": [190, 184, 176],
+ "laminas": [
+  {"texto": ["A empatia é um dos", "cinco pilares da", "inteligência emocional", "descritos por", "Daniel Goleman."]},
+  {"tam": 52, "texto": ["Ela tem três dimensões:", "", "Cognitiva", "compreender a perspectiva", "e o estado emocional do outro.", "", "Emocional", "ressoar com o que", "o outro vive.", "", "Solidária (preocupação empática)", "mobilizar-se para contribuir."]},
+  {"tam": 72, "texto": ["Dessa última nasce o", "movimento solidário."]},
+  {"texto": ["Não por obrigação.", "Não por pena.", "Não por submissão.", "", "Mas porque todos temos", "algo a oferecer."]},
+  {"tam": 58, "texto": ["O estoicismo não termina", "no domínio de si.", "", "Serenidade não é", "indiferença.", "", "Autonomia não é", "individualismo."]},
+  {"citacao": true, "tam": 58, "texto": ["Nenhum conhecimento,", "por melhor que fosse,", "lhe daria prazer", "se fosse só para ele."], "fonte": "Sêneca, Cartas a Lucílio, 6.4"},
+  {"tam": 56, "texto": ["Encontrei nas redes sociais", "uma maneira de exercer", "a empatia solidária:", "", "compartilhar o que aprendi", "sobre filosofia, estoicismo,", "inteligência emocional", "e desenvolvimento humano."]},
+  {"tam": 60, "texto": ["E você, já pensou", "no que tem a oferecer?", "", "Conte nos comentários."]}
+ ]}
