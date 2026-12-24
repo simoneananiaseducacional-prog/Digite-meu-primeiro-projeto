@@ -75,3 +75,6 @@ Metáforas como salto alto não podem fazer as seguidoras se sentirem inferiores
 
 ## Reel só com texto: tempo para ler (Simone, 21/12/2026)
 Sem voz, as frases precisam de tempo para leitura: cerca de 1,8 s + 0,04 s por letra (uns 4 s por frase). Ler bem vale mais que ficar abaixo de 30 s. Script: `videos/so_texto.py` (fundo preto, EB Garamond, ícone e @ no fim). Música escolhida no Instagram.
+
+## Visual sempre da página (Simone, 24/12/2026)
+Referência de outro perfil serve só para ideia e formato (ex.: várias citações num reel). O visual sai sempre dos modelos da página no GitHub (post padrão, estátuas, pergaminho, so_texto...). Nunca copiar o design de outro criador.
