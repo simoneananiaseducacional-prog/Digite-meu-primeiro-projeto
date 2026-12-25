@@ -14,7 +14,7 @@ T=["O que o estoicismo me ensinou sobre amadurecer emocionalmente.",
 "Você consegue admitir que errou, sem sentir que isso te diminui.",
 "Você passa a valorizar boas conversas, relações recíprocas e a paz de não precisar provar nada a ninguém.",
 "Você deixa de levar tudo para o lado pessoal. Muitas vezes, a atitude do outro fala mais da história dele do que de você.",
-"E, curiosamente, quanto mais você se conhece, menos precisa ser compreendida por todo mundo."]
+"E, curiosamente, quanto mais você se conhece, menos precisa ser compreendido por todo mundo."]
 src=Image.open(foto).convert('RGB'); DES=430
 ph=ImageOps.fit(src,(W,H-DES+60),centering=(0.5,cy))
 base=Image.new('RGB',(W,H),(12,12,12)); base.paste(ph,(0,DES-60))
