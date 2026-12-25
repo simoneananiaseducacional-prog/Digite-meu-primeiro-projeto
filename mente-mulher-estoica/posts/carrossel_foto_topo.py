@@ -5,16 +5,16 @@ sys.path.insert(0,'/home/user/Digite-meu-primeiro-projeto/mente-mulher-estoica/v
 from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageEnhance
 F=estilo.FONTES; W,H=1080,1350; OURO=estilo.DOURADO; OFF=(242,235,221)
 foto=sys.argv[1]; cy=float(sys.argv[2])
-T=["O que ninguém te conta sobre amadurecer emocionalmente.",
-"Você começa a perceber que compreender as feridas de alguém não significa aceitar ser ferido por essa pessoa.",
-"Nem toda relação precisa terminar em conflito. Algumas simplesmente deixam de fazer sentido quando você reconhece suas necessidades.",
-"Você continua tendo dias ruins. A diferença é que deixa de tomar decisões definitivas com base em emoções passageiras.",
-"Você aprende a admirar alguém sem idealizá-lo. Pessoas interessantes também têm falhas, limitações e contradições.",
-"Deixa de assumir a responsabilidade emocional por pessoas que não se responsabilizam pelas próprias atitudes.",
-"Você desenvolve a capacidade de reconhecer que estava errado, sem sentir que isso diminui a sua inteligência.",
-"Você começa a valorizar boas conversas, relações recíprocas e a tranquilidade de não precisar provar nada a ninguém.",
-"Você deixa de interpretar tudo como pessoal. Muitas vezes, o comportamento do outro diz muito mais sobre a história dele do que sobre você.",
-"E, curiosamente, quanto mais você se conhece, menos necessidade sente de ser compreendido por todo mundo."]
+T=["O que o estoicismo me ensinou sobre amadurecer emocionalmente.",
+"Você entende que compreender as feridas de alguém não significa aceitar que essa pessoa te fira.",
+"Nem toda relação termina em briga. Algumas só deixam de fazer sentido quando você reconhece o que precisa.",
+"Os dias ruins continuam vindo. A diferença é que você não toma decisões definitivas com base em emoções que vão passar.",
+"Você aprende a admirar alguém sem colocar num pedestal. Pessoas interessantes também têm falhas, limites e contradições.",
+"Você para de carregar a responsabilidade emocional de quem não se responsabiliza pelas próprias atitudes.",
+"Você consegue admitir que errou, sem sentir que isso te diminui.",
+"Você passa a valorizar boas conversas, relações recíprocas e a paz de não precisar provar nada a ninguém.",
+"Você deixa de levar tudo para o lado pessoal. Muitas vezes, a atitude do outro fala mais da história dele do que de você.",
+"E, curiosamente, quanto mais você se conhece, menos precisa ser compreendida por todo mundo."]
 src=Image.open(foto).convert('RGB'); DES=430
 ph=ImageOps.fit(src,(W,H-DES+60),centering=(0.5,cy))
 base=Image.new('RGB',(W,H),(12,12,12)); base.paste(ph,(0,DES-60))
