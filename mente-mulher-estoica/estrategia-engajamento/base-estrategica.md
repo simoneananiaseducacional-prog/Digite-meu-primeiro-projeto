@@ -640,3 +640,10 @@ Gancho: a crítica que a pessoa ouve, entre aspas, sobre a cena dela. Resposta s
 - Gancho em 3 tempos: tira a culpa ("não foi falta de esforço"), promete o que ninguém conta, mostra prova.
 - Visual sempre dos modelos da página; nunca o meme ou a foto de outra pessoa.
 [Registro](registros/2026-12-26-pergunta-e-resposta-meme-e-anuncio-entrega.md)
+
+### 073. Explicador animado em desenho: uma palavra por cena, metáfora do dia a dia (26/12)
+**Classificação:** hipótese em teste (referência TikTok).
+- Gancho em faixa no primeiro quadro; uma palavra-chave por cena; legenda palavra por palavra; narração.
+- Adaptar com fundo preto, traço creme e dourado, palavras estoicas do glossário. Nunca copiar o traço ou os personagens do criador.
+[Registro](registros/2026-12-26-explicador-animado-em-desenho.md)
+
