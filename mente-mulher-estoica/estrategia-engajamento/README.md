@@ -174,6 +174,7 @@ Dica arquivada em 24/11/2026 a partir de um vídeo de referência de 30 segundos
 - [19/12/2026: crítica entre aspas e resposta com prova (@luisedu.gomes)](registros/2026-12-19-critica-e-resposta-com-prova-luisedu.md)
 - [21/12/2026: simples na tela, sem se gabar, sem excluir, tempo para ler](registros/2026-12-21-aprendizados-20-e-21-12.md)
 - [22/12/2026: gancho triplo, contexto, inclinação e virada (@filipeyabok)](registros/2026-12-22-gancho-triplo-filipeyabok.md)
+- [26/12/2026: pergunta-elogio e resposta-meme (@samaanthack); gancho que tira a culpa (anúncio @segueadi)](registros/2026-12-26-pergunta-e-resposta-meme-e-anuncio-entrega.md)
 - [02/11/2026: curiosidade genuína (@giportugaldesigner)](registros/2026-11-02-curiosidade-genuina.md)
 
 ## Auditoria das configurações do Instagram

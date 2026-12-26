@@ -633,3 +633,10 @@ Gancho: a crítica que a pessoa ouve, entre aspas, sobre a cena dela. Resposta s
 - Gancho em 3 tempos: contexto, inclinação (o que a leitora espera), virada contrária (a resposta estoica inesperada).
 - Prender com curiosidade, um número real ou uma dor da leitora.
 [Registro](registros/2026-12-22-gancho-triplo-filipeyabok.md)
+
+### 072. Pergunta-elogio e resposta-meme em 2 telas; gancho que tira a culpa (26/12)
+**Classificação:** hipótese em teste (@samaanthack: 737 curtidas, 44 envios) e dica de terceiro (anúncio @segueadi).
+- Tela 1: foto dela com uma pergunta entre aspas que mostra uma habilidade sem se gabar. Tela 2: resposta com humor sobre a própria história.
+- Gancho em 3 tempos: tira a culpa ("não foi falta de esforço"), promete o que ninguém conta, mostra prova.
+- Visual sempre dos modelos da página; nunca o meme ou a foto de outra pessoa.
+[Registro](registros/2026-12-26-pergunta-e-resposta-meme-e-anuncio-entrega.md)
