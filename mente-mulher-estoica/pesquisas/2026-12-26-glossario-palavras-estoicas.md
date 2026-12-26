@@ -53,3 +53,14 @@ Pedido da Simone depois de conhecer "prosoché". Cada termo traz o significado s
 ## Cuidado
 - Ataraxia é mais usada por epicuristas e céticos; para estoicos, preferir euthymia ou apatheia.
 - Sempre dizer "a ideia é estoica" quando a expressão for de outro autor (amor fati, memento mori).
+
+## Ideias de formato (pedido da Simone, 26/12)
+- Série de stories "Palavra estoica do dia": palavra, pronúncia, significado em 1 frase, fonte.
+- Histórias em quadrinhos (3 a 4 quadros, situação do dia a dia):
+  - Propatheia: ela recebe a mensagem dele, gela (quadro 2), respira, e não responde no impulso.
+  - Prosoché: no almoço de família, ela está no celular pensando no amanhã; larga e presta atenção.
+  - Premeditatio malorum: antes da reunião difícil, ela imagina o pior e chega calma.
+  - Prohairesis: alguém grita com ela; ela escolhe o tom da resposta.
+  - Apatheia: "você é fria" / "não, eu só não deixo a emoção mandar".
+- Carrossel "Palavras que os estoicos usavam e quase ninguém conhece".
+- Visual sempre nos modelos da página (preto e dourado); quadrinho com traço próprio, sem copiar outro criador.
