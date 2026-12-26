@@ -72,8 +72,19 @@ def legenda(d, linhas, t, t0, a):
     for i, s in enumerate(linhas):
         texto_c(d, 1560 + i * 74, s, f, CREME, a * cl((t - t0 - i * 0.5) / 0.4))
 
+def dur(fr): return 1.8 + 0.045 * len(' '.join(fr))
+def fala(d, frases, t, t0, a):
+    """Mostra uma frase por vez, como legenda de narração."""
+    f = mont(58, 600); x = t0
+    for fr in frases:
+        dd = dur(fr)
+        if x <= t < x + dd:
+            k = cl((t - x) / 0.25) * cl((x + dd - t) / 0.25) * a
+            for i, s in enumerate(fr): texto_c(d, 1560 + i * 80, s, f, CREME, k)
+        x += dd
+    return x
 # ---------- cenas ----------
-CENAS = [(0.0, 5.5), (5.5, 11.0), (11.0, 16.5), (16.5, 23.0), (23.0, 29.5), (29.5, 33.0)]
+CENAS = [(0, 8.09), (8.09, 18.66), (18.66, 30.5), (30.5, 43.83), (43.83, 52.28), (52.28, 55.78)]
 T = CENAS[-1][1]
 def fase(t, i):
     a, b = CENAS[i]; ent = 1.0 if i == 0 else cl((t - a) / 0.35)
@@ -102,9 +113,9 @@ def cena(d, t):
         p = desenhar(d, bonequinha(330, 1350, 'pe', 1.15), 0.8 + 0.2 * cl(lt / 0.6), CREME, 8, 1)
         desenhar(d, boneco(750, 1350, 1.15), 0.8 + 0.2 * cl(lt / 0.6), CREME, 8, 5)
         if lt > 0.8: etiqueta(d, 540, 760 - 20 * math.sin(lt * 2), cl((lt - 0.8) / 0.4))
-        if lt > 2.0:  # ela deixa a etiqueta cair no chão
-            etiqueta(d, 150, 1320, cl((lt - 2.0) / 0.4), 'esqueci', 36)
-        legenda(d, ['Um esqueceu', 'no elevador.'], t, 1.6, a)
+        if lt > 0.3 + 3.87:  # ela deixa a etiqueta cair no chão
+            etiqueta(d, 150, 1320, cl((lt - 0.3 - 3.87) / 0.4), 'esqueci', 36)
+        fala(d, [['Duas pessoas ouviram', 'o mesmo comentário chato.'], ['Uma esqueceu', 'ali mesmo, no elevador.']], t, CENAS[0][0] + 0.3, a)
         return p
     # 2. levou pra casa
     lt, a = fase(t, 1)
@@ -119,8 +130,8 @@ def cena(d, t):
             desenhar(d, [nuvem, arco((400, 930), 22, 0, 2 * math.pi, 30), arco((350, 990), 14, 0, 2 * math.pi, 24)],
                      cl((lt - 1.2) / 0.7), CINZA, 6, 24)
             etiqueta(d, 600, 760, cl((lt - 1.8) / 0.4))
-            if lt > 2.2: d.text((380, 1000), 'z z z', font=mao(50), fill=CINZA, anchor='mm')
-        legenda(d, ['O outro levou até', 'o travesseiro.'], t, CENAS[1][0] + 1.4, a)
+            if lt > 2.2: d.text((440, 1070), 'z z z', font=mao(50), fill=CINZA, anchor='mm')
+        fala(d, [['A outra levou', 'o comentário para casa.'], ['Pensou nele no banho,', 'no jantar...'], ['e até na hora', 'de dormir.']], t, CENAS[1][0] + 0.4, a)
         return p
     # 3. Marco Aurélio e o caderno
     lt, a = fase(t, 2)
@@ -134,7 +145,7 @@ def cena(d, t):
                 desenhar(d, [seg((700 + 95 * math.cos(ang), 830 + 95 * math.sin(ang)), (700 + 130 * math.cos(ang), 830 + 130 * math.sin(ang)), 6)],
                          cl((lt - 1.5) / 0.4), OURO, 6, 34 + k)
             texto_c(d, 760, 'lembrete', mao(54), CREME, a * cl((lt - 1.4) / 0.4)) if False else d.text((380, 760), 'lembrete', font=mao(54), fill=CREME, anchor='mm')
-        legenda(d, ['Imperador de Roma,', 'escrevia num caderno', 'só para ele mesmo.'], t, CENAS[2][0] + 1.2, a)
+        fala(d, [['Marco Aurélio', 'era imperador de Roma.'], ['E também tinha que lidar', 'com gente difícil.'], ['Ele escrevia num caderno,', 'só para ele mesmo.']], t, CENAS[2][0] + 0.4, a)
         return p
     # 4. o lembrete
     lt, a = fase(t, 3)
@@ -144,7 +155,7 @@ def cena(d, t):
         f = mao(64)
         for i, s in enumerate(['"Hoje vou encontrar', 'gente ingrata,', 'arrogante,', 'falsa e invejosa."']):
             texto_c(d, 600 + i * 150, s, f, OURO if i else CREME, a * cl((lt - 0.8 - i * 0.6) / 0.4))
-        legenda(d, ['Não era pessimismo.', 'Era preparo.'], t, CENAS[3][0] + 3.4, a)
+        fala(d, [['Parece pessimismo, né?'], ['Mas era preparo.'], ['Assim, ninguém estragava', 'o dia dele por dentro.']], t, CENAS[3][0] + 3.6, a)
         return p
     # 5. quem você leva
     lt, a = fase(t, 4)
@@ -156,8 +167,8 @@ def cena(d, t):
         if lt > 1.3:
             etiqueta(d, 220, 1270 + 0 * lt, cl((lt - 1.3) / 0.4))
             desenhar(d, [seg((120, 1305), (330, 1305))], cl((lt - 1.3) / 0.4), CINZA, 5, 58)
-        legenda(d, ['Você não escolhe quem encontra.', 'Escolhe quem leva para casa.'], t, CENAS[4][0] + 1.8, a)
-        texto_c(d, 1790, 'Marco Aurélio, Meditações, 2.1', mont(34, 500), CINZA, a * cl((lt - 2.8) / 0.5))
+        fala(d, [['Você não escolhe', 'quem encontra no dia.'], ['Mas escolhe quem leva', 'para casa.']], t, CENAS[4][0] + 1.2, a)
+        texto_c(d, 1790, 'Marco Aurélio, Meditações, 2.1', mont(34, 500), CINZA, a * cl((lt - 1.2 - 3.51) / 0.5))
         return p
     # 6. pedido
     lt, a = fase(t, 5)
