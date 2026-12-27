@@ -647,3 +647,10 @@ Gancho: a crítica que a pessoa ouve, entre aspas, sobre a cena dela. Resposta s
 - Adaptar com fundo preto, traço creme e dourado, palavras estoicas do glossário. Nunca copiar o traço ou os personagens do criador.
 [Registro](registros/2026-12-26-explicador-animado-em-desenho.md)
 
+
+### 074. Gancho sem espantar: aproveitar a vida, não pensar na morte (27/12)
+**Classificação:** regra da Simone (tom), não medida ainda.
+- Tema de finitude abre com curiosidade ou número, nunca com a palavra morte.
+- A reflexão entra como "estamos de passagem, aproveite"; morte só no meio, já explicada.
+- Pedido final ligado à vida, não ao medo.
+[Registro](registros/2026-12-27-gancho-sem-espantar-memento-mori.md)
