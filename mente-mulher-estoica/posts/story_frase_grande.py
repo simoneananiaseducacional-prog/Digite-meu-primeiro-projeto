@@ -2,7 +2,7 @@
 Fundo preto, "MENTE MULHER ESTOICA" espaçado em dourado com traço, frase grande em EB Garamond creme,
 centralizada, e rodapé "Siga e seja uma mulher estoica." em itálico dourado + @.
 Uso: python3 story_frase_grande.py saida.png "linha 1|linha 2|*linha dourada*"
-     (linha entre * sai em dourado; || deixa um espaço entre blocos)
+     (frase toda em branco e traço fino, EBGaramond-Regular: pedido da Simone em 27/12/2026; || deixa um espaço)
 """
 import sys
 from PIL import Image, ImageDraw, ImageFont
@@ -17,7 +17,7 @@ larg = sum(d.textlength(c, font=mont) for c in cab) + esp * (len(cab) - 1); x = 
 for c in cab:
     d.text((x, 298), c, font=mont, fill=OURO, anchor='ls'); x += d.textlength(c, font=mont) + esp
 d.line((W / 2 - 80, 330, W / 2 + 80, 330), fill=OURO, width=2)
-f = ImageFont.truetype(FD + 'EBGaramond-Medium.ttf', 104); fi = ImageFont.truetype(FD + 'EBGaramond-Italic.ttf', 104)
+f = ImageFont.truetype(FD + 'EBGaramond-Regular.ttf', 104); fi = ImageFont.truetype(FD + 'EBGaramond-Italic.ttf', 104)
 linhas = texto.split('|'); PASSO = 125
 y = 960 - (len(linhas) - 1) * PASSO / 2
 for l in linhas:
