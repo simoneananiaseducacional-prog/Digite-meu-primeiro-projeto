@@ -1,7 +1,8 @@
 """Story/Reel de frase grande (modelo "Meu lado tóxico", que a Simone chama de "o de fonte maior").
 Fundo preto, "MENTE MULHER ESTOICA" espaçado em dourado com traço, frase grande em EB Garamond creme,
 centralizada, e rodapé "Siga e seja uma mulher estoica." em itálico dourado + @.
-Uso: python3 story_frase_grande.py saida.png "linha 1|linha 2|*linha dourada*"
+Uso: python3 story_frase_grande.py saida.png "linha 1|linha 2" [--impacto]
+     --impacto: Bebas Neue 150 em maiúsculas, empilhado (escolha da Simone em 27/12/2026, "Ser desejada é fácil...")
      (frase toda em branco e traço fino, EBGaramond-Regular: pedido da Simone em 27/12/2026; || deixa um espaço)
 """
 import sys
@@ -18,7 +19,10 @@ for c in cab:
     d.text((x, 298), c, font=mont, fill=OURO, anchor='ls'); x += d.textlength(c, font=mont) + esp
 d.line((W / 2 - 80, 330, W / 2 + 80, 330), fill=OURO, width=2)
 f = ImageFont.truetype(FD + 'EBGaramond-Regular.ttf', 104); fi = ImageFont.truetype(FD + 'EBGaramond-Italic.ttf', 104)
-linhas = texto.split('|'); PASSO = 125
+impacto = '--impacto' in sys.argv
+if impacto:
+    f = fi = ImageFont.truetype(FD + 'BebasNeue-Regular.ttf', 150); texto = texto.upper()
+linhas = texto.split('|'); PASSO = 150 if impacto else 125
 y = 960 - (len(linhas) - 1) * PASSO / 2
 for l in linhas:
     if l:
