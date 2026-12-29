@@ -654,3 +654,10 @@ Gancho: a crítica que a pessoa ouve, entre aspas, sobre a cena dela. Resposta s
 - A reflexão entra como "estamos de passagem, aproveite"; morte só no meio, já explicada.
 - Pedido final ligado à vida, não ao medo.
 [Registro](registros/2026-12-27-gancho-sem-espantar-memento-mori.md)
+
+### 075. Carrossel de frases prontas para a virada, com pedido no meio (@paulodygital, 29/12)
+**Classificação:** referência de terceiro (125 curtidas, 28 envios em 2 dias, no print), não medida por nós.
+- Tema numerado por card e 3 frases prontas para a pessoa usar: conteúdo útil e salvável.
+- Pedido no meio, antes do último card ("antes da última parte, salve").
+- Na página: perguntas estoicas para fechar o ano, sem venda no final, pedido de envio.
+[Registro](registros/2026-12-29-carrossel-ideias-virada-de-ano.md)

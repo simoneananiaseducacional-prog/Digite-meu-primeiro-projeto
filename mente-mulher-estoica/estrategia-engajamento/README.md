@@ -177,6 +177,7 @@ Dica arquivada em 24/11/2026 a partir de um vídeo de referência de 30 segundos
 - [26/12/2026: pergunta-elogio e resposta-meme (@samaanthack); gancho que tira a culpa (anúncio @segueadi)](registros/2026-12-26-pergunta-e-resposta-meme-e-anuncio-entrega.md)
 - [26/12/2026: explicador animado em desenho, uma palavra por cena](registros/2026-12-26-explicador-animado-em-desenho.md)
 - [27/12/2026: gancho sem espantar, aproveitar a vida em vez de falar de morte](registros/2026-12-27-gancho-sem-espantar-memento-mori.md)
+- [29/12/2026: carrossel de frases prontas para a virada, com pedido no meio (@paulodygital)](registros/2026-12-29-carrossel-ideias-virada-de-ano.md)
 - [02/11/2026: curiosidade genuína (@giportugaldesigner)](registros/2026-11-02-curiosidade-genuina.md)
 
 ## Auditoria das configurações do Instagram
