@@ -1,0 +1,11 @@
+{"fundo": [22, 30, 28], "creme": [236, 230, 218], "cinza": [150, 156, 150],
+ "credito_foto": "Estátua equestre de Marco Aurélio · Museus Capitolinos, Roma",
+ "capa_foto": ["Ele não queria ser lembrado.", "O tempo guardou a estátua dele."],
+ "capa": ["Ele não queria", "ser lembrado.", "", "O tempo guardou", "a estátua dele."],
+ "laminas": [
+  {"texto": ["Marco Aurélio foi imperador", "de Roma de 161 a 180 d.C.", "", "Tinha poder para exigir", "que todos o admirassem."]},
+  {"texto": ["Mas, à noite, escrevia", "lembretes só para si mesmo.", "", "Um deles dizia:"]},
+  {"citacao": true, "tam": 62, "texto": ["“Em breve você terá", "esquecido tudo.", "Em breve, tudo terá", "esquecido você.”"], "fonte": "Marco Aurélio, Meditações, 7.21"},
+  {"texto": ["Você não precisa do", "aplauso de todos.", "", "Precisa conseguir dormir", "em paz com quem você é."]},
+  {"tam": 54, "texto": ["Salve para lembrar", "no dia em que a opinião", "dos outros pesar demais."]}
+ ]}

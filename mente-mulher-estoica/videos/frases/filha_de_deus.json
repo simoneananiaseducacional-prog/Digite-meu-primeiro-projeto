@@ -1,0 +1,7 @@
+{
+  "linhas": [["“Fulano não gosta de você.”", "C"], ["", "B"],
+             ["Tudo bem.", "B"], ["Eu sei de quem eu sou filha.", "B"], ["", "B"],
+             ["A opinião dos outros", "G"], ["não muda o que", "G"], ["Deus vê em mim.", "G"]],
+  "entradas": [0.15, null, 1.6, 2.3, null, 3.9, 4.3, 4.7, 6.2],
+  "fonte": "Inspirado em Epicteto, Diatribes, 1.3"
+}

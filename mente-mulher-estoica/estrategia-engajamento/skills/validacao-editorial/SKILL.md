@@ -34,7 +34,7 @@ Para pedidos de configuração e auditoria do Instagram, combinar esta skill com
 
 **F. Execução e formato.** Selecionar formato em função do conteúdo, não de promessas algorítmicas. Priorizar leitura sem som, contraste, respiro e mensagem sequencial; estética editorial preto/grafite/off-white, acentos discretos; 9:16 para Reels/Stories e 4:5 para feed, salvo pedido diferente. Observar áreas cobertas pela interface. Em fotos da autora, preservar sua identidade e proporções reais.
 
-**G. Legenda, CTA e mensuração.** Antes de escrever ou revisar uma legenda, verificar novamente o posicionamento e as hashtags pertinentes, sem inserir automaticamente #mulheresestoicas. A legenda acrescenta contexto em vez de repetir literalmente o vídeo. CTA apenas quando orgânico e legítimo, sem pedir números nem automatizar DMs. Indicar o indicador que melhor avalia o objetivo e, se for teste, uma janela comparável de 24 h e 72 h, sem afirmar resultados antes da publicação.
+**G. Legenda, CTA e mensuração.** Antes de escrever ou revisar uma legenda, verificar novamente o posicionamento e aplicar a regra de legenda: palavras de busca na primeira linha, nenhuma hashtag e uma linha de palavras-chave no fim (decisão de 15/12/2026). A legenda acrescenta contexto em vez de repetir literalmente o vídeo. CTA apenas quando orgânico e legítimo, sem pedir números nem automatizar DMs. Indicar o indicador que melhor avalia o objetivo e, se for teste, uma janela comparável de 24 h e 72 h, sem afirmar resultados antes da publicação.
 
 ## 4. Tabela de auditoria obrigatória em cada entrega
 

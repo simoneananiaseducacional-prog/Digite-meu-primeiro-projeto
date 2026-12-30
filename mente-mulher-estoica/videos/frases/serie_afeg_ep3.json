@@ -1,0 +1,13 @@
+{"T": 38.5,
+ "_nota": "Ep. 3 'Onde está escrito?' Pesquisa: pesquisas/2026-11-30-onde-esta-escrito-apagamento.md. 'Quem interpreta o texto disputa o poder' é leitura da página, sem fonte atribuída.",
+ "telas": [
+  {"t0": -1, "t1": 3.5, "y0": 360, "linhas": [["Onde está escrito", "titulo", 0], ["que a menina", "titulo_g", 0], ["não pode estudar?", "titulo_g", 0]]},
+  {"t0": 3.5, "t1": 7.5, "y0": 340, "linhas": [["No Corão, a primeira", "b", 0], ["palavra revelada é:", "b", 0], ["“Lê.”", "destaque", 0.8]], "fonte": "Corão, surata 96:1"},
+  {"t0": 7.5, "t1": 11.0, "y0": 340, "linhas": [["Não há versículo", "g", 0], ["que proíba a menina", "g", 0], ["de estudar.", "g", 0]], "fonte": "al-Hibri, 2000 · Nadiry, 2025"},
+  {"t0": 11.0, "t1": 17.5, "y0": 280, "linhas": [["Há decretos.", "destaque", 0], ["Set. 2021: secundário", "b", 0.8], ["só para meninos.", "b", 0.8], ["Mar. 2022: escolas fechadas", "b", 1.8], ["no mesmo dia.", "b", 1.8], ["Dez. 2022: universidade", "b", 2.8], ["proibida.", "b", 2.8]], "fonte": "ONU · AFP · Nasiri, 2026"},
+  {"t0": 17.5, "t1": 22.0, "y0": 300, "linhas": [["Mais de 60 decretos.", "b", 0], ["O Ministério da Mulher", "b", 0.6], ["virou Ministério", "g", 0.6], ["da Virtude e do Vício.", "g", 0.6]], "fonte": "Abu-Ras et al., 2026 · Bennoune, 2024"},
+  {"t0": 22.0, "t1": 26.5, "y0": 320, "linhas": [["Podem decorar o texto.", "b", 0], ["São impedidas de", "b", 0.8], ["se aprofundar e de", "g", 0.8], ["pensar criticamente.", "g", 0.8]], "fonte": "Ahmadi, 2024"},
+  {"t0": 26.5, "t1": 30.0, "y0": 380, "linhas": [["Quem interpreta o texto", "b", 0], ["disputa o poder.", "destaque", 0.6]]},
+  {"t0": 30.0, "t1": 34.5, "y0": 320, "linhas": [["E ainda assim,", "b", 0], ["elas estudam:", "g", 0.4], ["em casas e pequenas", "b", 1.0], ["mesquitas, às escondidas.", "b", 1.0]], "fonte": "Nasir e Putra, 2026"},
+  {"t0": 34.5, "t1": "fim", "y0": 360, "linhas": [["Decreto se revoga.", "b", 0], ["O que se aprende,", "g", 0.6], ["fica.", "destaque", 0.6]]}
+ ]}

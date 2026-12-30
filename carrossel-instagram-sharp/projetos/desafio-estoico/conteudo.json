@@ -1,0 +1,69 @@
+{
+  "projeto": "Divulgação do Desafio Estoico",
+  "data": "2026-12-15",
+  "formato": [1080, 1350],
+  "marca": "MENTE MULHER ESTOICA",
+  "assinatura": "@mente_mulher_estoica",
+  "fatos_do_desafio": {
+    "fonte": "Código do app no Lovable (projeto 0b7d516d), conferido em 15/12/2026: src/routes/index.tsx e src/lib/quiz.ts",
+    "situacoes": 5,
+    "duracao": "2 minutos",
+    "final": "reflexão personalizada e botão 'Quero meu guia' (guia de boas-vindas gratuito, link no Google Drive)",
+    "link": "desafio-estoico.lovable.app (conferir se está na bio antes de postar)"
+  },
+  "cards": [
+    {"n":1,"tipo":"foto","linhas":[
+      {"t":"Amiga,","f":"serifI","s":64,"c":"cinza"},
+      {"t":"você já teve","f":"serif","s":78,"c":"off","gap":22},
+      {"t":"um tempinho","f":"serif","s":78,"c":"off"},
+      {"t":"pra você","f":"serifI","s":92,"c":"ouro"},
+      {"t":"hoje?","f":"serif","s":78,"c":"off"}],
+      "nota":"arraste ›"},
+    {"n":2,"tipo":"escuro","linhas":[
+      {"t":"Você cuida","f":"serif","s":112,"c":"off"},
+      {"t":"de tanta coisa.","f":"serif","s":112,"c":"off"},
+      {"filete":true},
+      {"t":"Mas como anda","f":"serif","s":76,"c":"cinza"},
+      {"t":"o cuidado com","f":"serif","s":76,"c":"cinza"},
+      {"t":"você mesma?","f":"serifI","s":88,"c":"ouro"}]},
+    {"n":3,"tipo":"papel","linhas":[
+      {"t":"Como você","f":"serif","s":96,"c":"tinta"},
+      {"t":"tem lidado com","f":"serif","s":96,"c":"tinta"},
+      {"filete":true},
+      {"t":"suas emoções,","f":"serifI","s":72,"c":"tinta","num":"01"},
+      {"t":"suas escolhas","f":"serifI","s":72,"c":"tinta","num":"02"},
+      {"t":"e os desafios","f":"serifI","s":72,"c":"tinta","num":"03"},
+      {"t":"do cotidiano?","f":"serifI","s":72,"c":"tinta"}]},
+    {"n":4,"tipo":"contraste","titulo":[
+      {"t":"Você consegue distinguir","f":"sans","s":34,"c":"cinza"},
+      {"t":"o que depende de você","f":"serif","s":80,"c":"off","gap":18},
+      {"t":"do que não depende?","f":"serifI","s":80,"c":"ouro"}],
+      "colunas":[
+        {"rotulo":"DEPENDE DE VOCÊ","itens":["seus julgamentos","suas escolhas","suas atitudes"]},
+        {"rotulo":"NÃO DEPENDE","itens":["o que pensam de você","as escolhas dos outros","o que já aconteceu"]}],
+      "credito":"A DICOTOMIA DO CONTROLE · EPICTETO, MANUAL, 1"},
+    {"n":5,"tipo":"papel","linhas":[
+      {"t":"Pensando nisso,","f":"serifI","s":64,"c":"cinzaEsc"},
+      {"t":"preparei o","f":"serif","s":64,"c":"cinzaEsc"},
+      {"t":"Desafio","f":"serifB","s":168,"c":"tinta","gap":30},
+      {"t":"Estoico.","f":"serifB","s":168,"c":"tinta"},
+      {"filete":true}],
+      "fatos":["5 SITUAÇÕES DO COTIDIANO","2 MINUTOS","UMA REFLEXÃO NO FINAL"]},
+    {"n":6,"tipo":"escuro","linhas":[
+      {"t":"Uma oportunidade","f":"serif","s":92,"c":"off"},
+      {"t":"de refletir sobre","f":"serif","s":92,"c":"off"},
+      {"t":"suas atitudes.","f":"serifI","s":100,"c":"ouro"},
+      {"filete":true},
+      {"t":"Ao concluir, você recebe","f":"serif","s":60,"c":"cinza"},
+      {"t":"meu guia gratuito.","f":"serifI","s":66,"c":"off"}],
+      "nota2":"Guia de boas-vindas da Mente Mulher Estoica"},
+    {"n":7,"tipo":"foto","linhas":[
+      {"t":"Reserve","f":"serif","s":88,"c":"off"},
+      {"t":"alguns","f":"serif","s":88,"c":"off"},
+      {"t":"minutinhos","f":"serif","s":88,"c":"off"},
+      {"t":"para você.","f":"serifI","s":92,"c":"ouro"},
+      {"t":"Acesse o desafio","f":"sans","s":32,"c":"off","gap":40},
+      {"t":"pelo link da bio.","f":"sans","s":32,"c":"off"}],
+      "botao":"LINK NA BIO"}
+  ]
+}

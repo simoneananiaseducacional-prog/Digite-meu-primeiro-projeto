@@ -1,0 +1,15 @@
+{"T": 46.0,
+ "_nota": "Vídeo único 'Quem decide pela mulher?' (substitui a série). Hoje + apagamento + não há versículo, há decreto. Pesquisas: pesquisas/2026-11-30-quem-decide-pela-mulher-taliba.md e pesquisas/2026-11-30-onde-esta-escrito-apagamento.md",
+ "telas": [
+  {"t0": -1, "t1": 3.5, "y0": 400, "linhas": [["Quem decide", "titulo", 0], ["pela mulher?", "titulo_g", 0]]},
+  {"t0": 3.5, "t1": 9.0, "y0": 300, "linhas": [["Afeganistão, hoje:", "b", 0], ["o único país do mundo", "g", 0.5], ["que proíbe meninas", "g", 0.5], ["no ensino médio", "g", 0.5], ["e na universidade.", "g", 0.5], ["1,4 milhão fora da escola.", "b", 1.8]], "fonte": "UNESCO, 2024"},
+  {"t0": 9.0, "t1": 13.5, "y0": 300, "linhas": [["Mulheres são presas", "b", 0], ["pela roupa: pelo menos", "b", 0], ["52 mulheres e uma menina", "g", 0.6], ["de julho a setembro de 2026.", "b", 1.2]], "fonte": "ONU (UNAMA), out. 2026"},
+  {"t0": 13.5, "t1": 19.0, "y0": 280, "linhas": [["É um apagamento.", "destaque", 0], ["O Ministério da Mulher", "b", 0.8], ["virou Ministério", "g", 0.8], ["da Virtude e do Vício.", "g", 0.8], ["A lei de 2024 manda", "b", 2.0], ["esconder até a voz feminina.", "b", 2.0]], "fonte": "Bennoune, 2024 · ONU, ago. 2024"},
+  {"t0": 19.0, "t1": 23.0, "y0": 330, "linhas": [["Mas onde está escrito?", "destaque", 0], ["No Corão, a primeira", "b", 0.8], ["palavra revelada é:", "b", 0.8], ["“Lê.”", "destaque", 1.6]], "fonte": "Corão, surata 96:1"},
+  {"t0": 23.0, "t1": 27.0, "y0": 340, "linhas": [["Não há versículo.", "g", 0], ["Há decretos:", "destaque", 0.6], ["mais de 60 desde 2021.", "b", 1.2]], "fonte": "al-Hibri, 2000 · Abu-Ras et al., 2026"},
+  {"t0": 27.0, "t1": 31.0, "y0": 320, "linhas": [["Podem decorar o texto.", "b", 0], ["São impedidas de", "b", 0.8], ["se aprofundar e de", "g", 0.8], ["pensar criticamente.", "g", 0.8]], "fonte": "Ahmadi, 2024"},
+  {"t0": 31.0, "t1": 34.0, "y0": 380, "linhas": [["Quem interpreta o texto", "b", 0], ["disputa o poder.", "destaque", 0.6]]},
+  {"t0": 34.0, "t1": 37.5, "y0": 360, "linhas": [["Mas 92% dos afegãos", "g", 0], ["entrevistados querem", "b", 0], ["as meninas na escola.", "b", 0]], "fonte": "ONU Mulheres, ago. 2025"},
+  {"t0": 37.5, "t1": 41.5, "y0": 330, "linhas": [["Para o Tribunal", "b", 0], ["Penal Internacional, é", "b", 0], ["crime contra a humanidade:", "g", 0.5], ["perseguição por gênero.", "g", 0.5]], "fonte": "Tribunal Penal Internacional, jul. 2025"},
+  {"t0": 41.5, "t1": "fim", "y0": 330, "linhas": [["E elas seguem estudando,", "b", 0], ["às escondidas.", "b", 0], ["Decreto se revoga.", "g", 1.0], ["O que se aprende, fica.", "destaque", 1.6]], "fonte": "Nasir e Putra, 2026"}
+ ]}
